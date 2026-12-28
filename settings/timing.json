@@ -1,0 +1,19 @@
+{
+ "pages": {
+  "sources": [
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 2
+ },
+ "runs": [
+  {
+   "name": "base",
+   "halves": true
+  }
+ ]
+}

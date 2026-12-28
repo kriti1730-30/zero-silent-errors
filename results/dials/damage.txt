@@ -1,0 +1,37 @@
+left out 2 pages that are not in labels/receiptbench_split.jsonl any more
+
+blur (56 pages, 1605 values)
+                                         0         1         2         3         4    change         95% range
+read right                            89.5      86.4      76.4      59.3      44.6     -45.0    -57.3 to -33.0
+accepted                              55.0      45.7      37.6      29.5      25.6     -29.5    -38.0 to -21.7
+wrong per 1,000 accepted              47.6      48.4      58.3      97.6     123.3     +75.7   +13.5 to +153.4
+silent errors per 1,000 values        21.8      18.7      18.7      24.9      28.0      +6.2    -13.6 to +28.1
+seconds a page                        15.7      16.0      16.0      15.3      17.0      +1.3      -0.1 to +3.0
+  No trade-off. Turning up blur only worsens read right, accepted, wrong per 1,000 accepted.
+
+dark (56 pages, 1605 values)
+                                         0         1         2         3         4    change         95% range
+read right                            89.5      87.2      87.6      87.2      84.5      -5.0      -9.6 to -1.2
+accepted                              55.0      48.8      45.7      43.4      41.1     -14.0     -18.9 to -9.6
+wrong per 1,000 accepted              47.6      38.2      40.7      26.1      36.7     -10.9    -47.9 to +23.5
+silent errors per 1,000 values        21.8      15.6      15.6       9.3      12.5      -9.3     -26.5 to +6.1
+seconds a page                        15.7      16.1      16.1      16.3      15.9      +0.2      -0.3 to +0.7
+  No trade-off. Turning up dark only worsens read right, accepted.
+
+lowres (56 pages, 1605 values)
+                                         0         1         2         3         4    change         95% range
+read right                            89.5      89.1      78.3      67.1      48.8     -40.7    -52.0 to -30.2
+accepted                              55.0      47.7      40.7      31.0      22.1     -32.9    -41.2 to -25.2
+wrong per 1,000 accepted              47.6      54.3      54.1      58.8     125.0     +77.4    +4.2 to +157.5
+silent errors per 1,000 values        21.8      21.8      18.7      15.6      24.9      +3.1    -12.4 to +21.2
+seconds a page                        15.7      15.7      15.5      15.2      15.6      -0.1      -1.2 to +1.2
+  No trade-off. Turning up lowres only worsens read right, accepted, wrong per 1,000 accepted.
+
+photocopy (56 pages, 1605 values)
+                                         0         1         2         3         4    change         95% range
+read right                            89.5      83.7      78.3      73.3      57.0     -32.6    -41.3 to -23.4
+accepted                              55.0      45.3      39.9      31.8      23.3     -31.8    -40.2 to -23.4
+wrong per 1,000 accepted              47.6      49.6      55.6      58.1      47.6      +0.0    -50.7 to +48.5
+silent errors per 1,000 values        21.8      18.7      18.7      15.6       9.3     -12.5     -30.8 to +3.1
+seconds a page                        15.7      15.9      15.6      14.6      14.2      -1.5      -2.3 to -0.8
+  TRADE-OFF. Turning up photocopy improves seconds a page and worsens read right, accepted.

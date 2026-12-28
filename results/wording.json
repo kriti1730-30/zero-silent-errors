@@ -1,0 +1,282 @@
+{
+ "pages": [
+  "receiptbench_1_AirTicket_58",
+  "receiptbench_1_PurchaseTicket_1995",
+  "receiptbench_1_PurchaseTicket_485",
+  "receiptbench_1_PurchaseTicket_886",
+  "receiptbench_1_PurchaseTicket_915",
+  "receiptbench_1_Taxi_03",
+  "receiptbench_1_Taxi_05",
+  "receiptbench_1_Taxi_10",
+  "receiptbench_2_CarBusTicket_117",
+  "receiptbench_2_FlightTicket_162",
+  "receiptbench_2_FuelFee_84",
+  "receiptbench_2_HotelBill_333",
+  "receiptbench_2_HotelBill_418",
+  "receiptbench_2_HotelBill_684",
+  "receiptbench_2_PhoneFee_06",
+  "receiptbench_2_PurchaseTicket_47",
+  "receiptbench_2_TaxiTicket_139",
+  "receiptbench_2_TaxiTicket_75",
+  "receiptbench_2_TollFee_19",
+  "receiptbench_2_TollFee_53",
+  "receiptbench_2_TrainTicket_143",
+  "receiptbench_2_TrainTicket_57",
+  "receiptbench_3_DiningPurchaseTicket_1181",
+  "receiptbench_3_FlightItinerary_282",
+  "receiptbench_3_FlightItinerary_540",
+  "receiptbench_3_FlightItinerary_682",
+  "receiptbench_3_TaxiTicket_04",
+  "receiptbench_3_TaxiTicket_05",
+  "receiptbench_3_TaxiTicket_192",
+  "receiptbench_3_TaxiTicket_57",
+  "receiptbench_3_TaxiTicket_96"
+ ],
+ "split": "fit",
+ "31 pages": {
+  "list, old descriptions": {
+   "values": 158,
+   "right": 136,
+   "read, but wrong": 11,
+   "left out, but there": 11
+  },
+  "list, new descriptions": {
+   "values": 158,
+   "right": 135,
+   "read, but wrong": 16,
+   "left out, but there": 7
+  },
+  "list, new descriptions, day of the trip first": {
+   "values": 158,
+   "right": 137,
+   "read, but wrong": 13,
+   "left out, but there": 8
+  },
+  "form to fill in": {
+   "values": 158,
+   "right": 139,
+   "read, but wrong": 13,
+   "left out, but there": 6
+  },
+  "form with a confidence for each value": {
+   "values": 158,
+   "right": 135,
+   "read, but wrong": 16,
+   "left out, but there": 7,
+   "says high": 118,
+   "says high, and right": 104,
+   "says None": 11,
+   "says None, and right": 9
+  }
+ },
+ "11 pages": {
+  "list, old descriptions": {
+   "values": 55,
+   "right": 51,
+   "read, but wrong": 2,
+   "left out, but there": 2
+  },
+  "list, new descriptions": {
+   "values": 55,
+   "right": 50,
+   "read, but wrong": 3,
+   "left out, but there": 2
+  },
+  "list, new descriptions, day of the trip first": {
+   "values": 55,
+   "right": 51,
+   "read, but wrong": 2,
+   "left out, but there": 2
+  },
+  "form to fill in": {
+   "values": 55,
+   "right": 51,
+   "read, but wrong": 2,
+   "left out, but there": 2
+  },
+  "copy, any mark": {
+   "values": 55,
+   "right": 49,
+   "read, but wrong": 2,
+   "left out, but there": 4
+  },
+  "copy, the makers' form with a list of unclear keys": {
+   "values": 55,
+   "right": 48,
+   "read, but wrong": 1,
+   "left out, but there": 6,
+   "marked as unclear": 2,
+   "marked, and wrong": 1
+  },
+  "copy, with Patram's own marks": {
+   "values": 55,
+   "right": 50,
+   "read, but wrong": 1,
+   "left out, but there": 4
+  },
+  "form with a confidence for each value": {
+   "values": 55,
+   "right": 52,
+   "read, but wrong": 2,
+   "left out, but there": 1,
+   "says high": 41,
+   "says high, and right": 39,
+   "says None": 2,
+   "says None, and right": 2
+  },
+  "list with high, medium or low after each value": {
+   "values": 55,
+   "right": 50,
+   "read, but wrong": 3,
+   "left out, but there": 2,
+   "says high": 42,
+   "says high, and right": 39
+  },
+  "list with 0 to 100 after each value": {
+   "values": 55,
+   "right": 50,
+   "read, but wrong": 3,
+   "left out, but there": 2,
+   "says 100": 40,
+   "says 100, and right": 37,
+   "says null": 2,
+   "says null, and right": 2
+  }
+ },
+ "6 pages blurred at strength 3": {
+  "copy, any mark": {
+   "values": 30,
+   "right": 27,
+   "read, but wrong": 2,
+   "left out, but there": 1
+  },
+  "copy, the makers' form with a list of unclear keys": {
+   "values": 30,
+   "right": 26,
+   "read, but wrong": 1,
+   "left out, but there": 3,
+   "marked as unclear": 1,
+   "marked, and wrong": 1
+  },
+  "copy, with Patram's own marks": {
+   "values": 30,
+   "right": 28,
+   "read, but wrong": 1,
+   "left out, but there": 1
+  }
+ },
+ "6 pages blurred at strength 4": {
+  "copy, the makers' form with a list of unclear keys": {
+   "values": 31,
+   "right": 20,
+   "read, but wrong": 6,
+   "left out, but there": 5,
+   "marked as unclear": 3,
+   "marked, and wrong": 1
+  },
+  "copy, with Patram's own marks": {
+   "values": 31,
+   "right": 20,
+   "read, but wrong": 5,
+   "left out, but there": 6,
+   "marked as unclear": 1,
+   "marked, and wrong": 1
+  }
+ },
+ "does the second reading expose mistakes": {
+  "list, new descriptions / form with a confidence for each value": {
+   "right, second reading agrees": 107,
+   "wrong, second reading differs": 6,
+   "wrong, second reading agrees": 10,
+   "right, second reading differs": 4
+  },
+  "list, new descriptions, day of the trip first / form with a confidence for each value": {
+   "right, second reading agrees": 107,
+   "wrong, second reading differs": 6,
+   "right, second reading differs": 5,
+   "wrong, second reading agrees": 7
+  },
+  "form to fill in / form with a confidence for each value": {
+   "right, second reading agrees": 112,
+   "wrong, second reading agrees": 12,
+   "right, second reading differs": 3,
+   "wrong, second reading differs": 1
+  },
+  "form to fill in / list, new descriptions, day of the trip first": {
+   "right, second reading agrees": 107,
+   "right, second reading differs": 8,
+   "wrong, second reading differs": 6,
+   "wrong, second reading agrees": 7
+  }
+ },
+ "yes or no question, chance that a right value gets the better answer than a wrong one": {
+  "the label against the label with one character changed": {
+   "y0": {
+    "right values": 131,
+    "wrong values": 131,
+    "yes alone": 0.923,
+    "yes against a lookalike": 0.874,
+    "both added": 0.931,
+    "both added minus yes alone, 95% range": [
+     -0.005,
+     0.02
+    ],
+    "against a lookalike minus yes alone, 95% range": [
+     -0.08,
+     -0.02
+    ]
+   },
+   "y1": {
+    "right values": 131,
+    "wrong values": 131,
+    "yes alone": 0.928,
+    "yes against a lookalike": 0.91,
+    "both added": 0.945,
+    "both added minus yes alone, 95% range": [
+     0.005,
+     0.031
+    ],
+    "against a lookalike minus yes alone, 95% range": [
+     -0.046,
+     0.012
+    ]
+   }
+  },
+  "Patram's own readings, right against wrong": {
+   "y0": {
+    "right values": 115,
+    "wrong values": 12,
+    "yes alone": 0.785,
+    "yes against a lookalike": 0.808,
+    "both added": 0.8,
+    "both added minus yes alone, 95% range": [
+     -0.044,
+     0.071
+    ],
+    "against a lookalike minus yes alone, 95% range": [
+     -0.102,
+     0.129
+    ]
+   },
+   "y1": {
+    "right values": 115,
+    "wrong values": 12,
+    "yes alone": 0.773,
+    "yes against a lookalike": 0.826,
+    "both added": 0.807,
+    "both added minus yes alone, 95% range": [
+     -0.016,
+     0.084
+    ],
+    "against a lookalike minus yes alone, 95% range": [
+     -0.037,
+     0.141
+    ]
+   }
+  }
+ },
+ "the two questions": {
+  "y0": "Look at the page again. Is the <field> printed as \"<value>\"? Answer yes or no.",
+  "y1": "The <field> on this page is \"<value>\". Is that right? Answer yes or no."
+ }
+}

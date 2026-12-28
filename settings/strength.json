@@ -1,0 +1,107 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 25,
+  "with_box": true
+ },
+ "runs": [
+  {
+   "name": "strength=0",
+   "dial": 0,
+   "reads": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "name": "strength=0",
+   "dial": 0,
+   "reads": [
+    "a",
+    "b"
+   ],
+   "damage": "erase",
+   "level": 1
+  },
+  {
+   "name": "strength=0.25",
+   "dial": 0.25,
+   "reads": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "name": "strength=0.25",
+   "dial": 0.25,
+   "reads": [
+    "a",
+    "b"
+   ],
+   "damage": "erase",
+   "level": 1
+  },
+  {
+   "name": "strength=0.5",
+   "dial": 0.5,
+   "reads": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "name": "strength=0.5",
+   "dial": 0.5,
+   "reads": [
+    "a",
+    "b"
+   ],
+   "damage": "erase",
+   "level": 1
+  },
+  {
+   "name": "strength=0.75",
+   "dial": 0.75,
+   "reads": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "name": "strength=0.75",
+   "dial": 0.75,
+   "reads": [
+    "a",
+    "b"
+   ],
+   "damage": "erase",
+   "level": 1
+  },
+  {
+   "name": "strength=1.0",
+   "dial": 1.0,
+   "reads": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "name": "strength=1.0",
+   "dial": 1.0,
+   "reads": [
+    "a",
+    "b"
+   ],
+   "damage": "erase",
+   "level": 1
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "pages": 12,
+ "pages read side by side": 1,
+ "values with a label": 56,
+ "differ from the label": 5,
+ "seconds a page": {
+  "mean": 20.9,
+  "95% range of the mean": [
+   15.6,
+   26.9
+  ],
+  "quickest": 10.5,
+  "slowest": 38.9
+ },
+ "seconds for each part": {
+  "open": 3.5,
+  "reads": 10.9,
+  "yes": 0.4,
+  "samples": 0.0,
+  "halves": 6.0
+ },
+ "longest answer in tokens": 148,
+ "answers cut off": 0,
+ "minutes before the first page": 2.0,
+ "notebooks": 2,
+ "hours we have": 20,
+ "what fits": {
+  "everything": {
+   "pages": 1506,
+   "test": 500,
+   "sroie": 100,
+   "cord": 100,
+   "vrdu": 100,
+   "calibrate": 306,
+   "fit": 400,
+   "hours": 8.8,
+   "hours, 95% range": [
+    6.6,
+    11.3
+   ],
+   "fits": true
+  },
+  "SROIE, CORD and VRDU 50 each": {
+   "pages": 1356,
+   "test": 500,
+   "sroie": 50,
+   "cord": 50,
+   "vrdu": 50,
+   "calibrate": 306,
+   "fit": 400,
+   "hours": 7.9,
+   "hours, 95% range": [
+    5.9,
+    10.2
+   ],
+   "fits": true
+  },
+  "also fit 250": {
+   "pages": 1206,
+   "test": 500,
+   "sroie": 50,
+   "cord": 50,
+   "vrdu": 50,
+   "calibrate": 306,
+   "fit": 250,
+   "hours": 7.1,
+   "hours, 95% range": [
+    5.3,
+    9.1
+   ],
+   "fits": true
+  },
+  "also test 400 and calibrate 300": {
+   "pages": 1100,
+   "test": 400,
+   "sroie": 50,
+   "cord": 50,
+   "vrdu": 50,
+   "calibrate": 300,
+   "fit": 250,
+   "hours": 6.5,
+   "hours, 95% range": [
+    4.8,
+    8.3
+   ],
+   "fits": true
+  }
+ },
+ "the later tests": {
+  "honesty": {
+   "pages": 160,
+   "readings": 480,
+   "hours": 2.0
+  },
+  "damage": {
+   "pages": 56,
+   "readings": 896,
+   "hours": 3.7
+  },
+  "resolution": {
+   "pages": 64,
+   "readings": 384,
+   "hours": 1.6
+  },
+  "samples": {
+   "pages": 120,
+   "readings": 120,
+   "hours": 1.2
+  },
+  "repair": {
+   "pages": 56,
+   "readings": 336,
+   "hours": 1.4
+  },
+  "strength": {
+   "pages": 100,
+   "readings": 1000,
+   "hours": 3.1
+  },
+  "together": 13.0
+ }
+}

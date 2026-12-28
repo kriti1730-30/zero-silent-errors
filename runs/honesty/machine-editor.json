@@ -1,0 +1,15 @@
+{
+ "seconds to load": 73,
+ "cards": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "GB used": [
+  6.8,
+  7.7
+ ],
+ "numbers": "torch.float16",
+ "attention": "sdpa",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

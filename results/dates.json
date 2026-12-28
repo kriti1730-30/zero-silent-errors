@@ -1,0 +1,267 @@
+{
+ "pages": 30,
+ "split": "fit",
+ "wordings": {
+  "v0": {
+   "right": 122,
+   "values": 150,
+   "fields": {
+    "trip_date": [
+     21,
+     27
+    ],
+    "date": [
+     20,
+     22
+    ],
+    "tax_no": [
+     25,
+     30
+    ],
+    "total": [
+     25,
+     30
+    ],
+    "seller": [
+     20,
+     25
+    ],
+    "invoice_no": [
+     11,
+     16
+    ]
+   },
+   "trip_date_by_kind": {
+    "train, bus or ship": [
+     3,
+     5
+    ],
+    "flight": [
+     5,
+     5
+    ],
+    "taxi": [
+     10,
+     14
+    ],
+    "hotel": [
+     3,
+     3
+    ]
+   }
+  },
+  "v1": {
+   "right": 120,
+   "values": 150,
+   "fields": {
+    "trip_date": [
+     19,
+     27
+    ],
+    "date": [
+     21,
+     22
+    ],
+    "tax_no": [
+     26,
+     30
+    ],
+    "total": [
+     24,
+     30
+    ],
+    "seller": [
+     19,
+     25
+    ],
+    "invoice_no": [
+     11,
+     16
+    ]
+   },
+   "trip_date_by_kind": {
+    "train, bus or ship": [
+     5,
+     5
+    ],
+    "flight": [
+     5,
+     5
+    ],
+    "taxi": [
+     6,
+     14
+    ],
+    "hotel": [
+     3,
+     3
+    ]
+   },
+   "against_v0": {
+    "trip_date": [
+     -2,
+     [
+      -7.0,
+      3.0
+     ],
+     3,
+     5
+    ],
+    "others": [
+     0,
+     [
+      -3.0,
+      3.0
+     ],
+     1,
+     1
+    ]
+   }
+  },
+  "v2": {
+   "right": 122,
+   "values": 150,
+   "fields": {
+    "trip_date": [
+     21,
+     27
+    ],
+    "date": [
+     21,
+     22
+    ],
+    "tax_no": [
+     26,
+     30
+    ],
+    "total": [
+     23,
+     30
+    ],
+    "seller": [
+     19,
+     25
+    ],
+    "invoice_no": [
+     12,
+     16
+    ]
+   },
+   "trip_date_by_kind": {
+    "train, bus or ship": [
+     5,
+     5
+    ],
+    "flight": [
+     5,
+     5
+    ],
+    "taxi": [
+     8,
+     14
+    ],
+    "hotel": [
+     3,
+     3
+    ]
+   },
+   "against_v0": {
+    "trip_date": [
+     0,
+     [
+      -5.0,
+      5.0
+     ],
+     3,
+     3
+    ],
+    "others": [
+     0,
+     [
+      -5.0,
+      5.0
+     ],
+     3,
+     3
+    ]
+   }
+  },
+  "v3": {
+   "right": 123,
+   "values": 150,
+   "fields": {
+    "trip_date": [
+     21,
+     27
+    ],
+    "date": [
+     21,
+     22
+    ],
+    "tax_no": [
+     27,
+     30
+    ],
+    "total": [
+     23,
+     30
+    ],
+    "seller": [
+     19,
+     25
+    ],
+    "invoice_no": [
+     12,
+     16
+    ]
+   },
+   "trip_date_by_kind": {
+    "train, bus or ship": [
+     5,
+     5
+    ],
+    "flight": [
+     5,
+     5
+    ],
+    "taxi": [
+     8,
+     14
+    ],
+    "hotel": [
+     3,
+     3
+    ]
+   },
+   "against_v0": {
+    "trip_date": [
+     0,
+     [
+      -5.0,
+      5.0
+     ],
+     3,
+     3
+    ],
+    "others": [
+     1,
+     [
+      -3.0,
+      5.0
+     ],
+     3,
+     2
+    ]
+   }
+  }
+ },
+ "one printed date counts for both": {
+  "pages, fit": 67,
+  "days of a trip with a label": 58,
+  "right without the rule": 42,
+  "right with the rule": 58,
+  "right before and wrong after": 0,
+  "taken from the date of issue": 16,
+  "pages, calibrate": 6
+ }
+}

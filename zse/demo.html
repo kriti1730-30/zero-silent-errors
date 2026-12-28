@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero silent errors</title>
+<style>
+:root{--ink:#1b1b18;--soft:#63635c;--line:#dfddd5;--paper:#fbfaf7;--desk:#e9e6de;--go:#1f7a3d;--gobg:#e6f3ea;--ask:#a85b00;--askbg:#fdf1de;--no:#57534e;--nobg:#ecebe7;--bad:#b3261e;--badbg:#fbe9e7;--act:#1d4f91}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:grid;grid-template:auto minmax(0,1fr)/236px minmax(0,1fr) 430px;font:15px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:12px 20px;border-bottom:1px solid var(--line);background:#fff;flex-wrap:wrap}
+h1{font-size:19px;margin:0;letter-spacing:-.01em}
+header p{margin:0;color:var(--soft);font-size:13.5px}
+.budget{margin-left:auto;display:flex;align-items:center;gap:12px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-right:1px solid var(--line);background:#fff;padding:7px 12px;font:inherit;cursor:pointer}
+.seg button:last-child{border:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+#effect{font-size:13.5px;max-width:330px;color:var(--soft)}
+#effect b{color:var(--ink)}
+nav{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;padding:10px;background:#fff}
+.bills{overflow:auto;flex:1}
+nav button.bill{display:block;width:100%;text-align:left;border:1px solid transparent;background:none;border-radius:8px;padding:9px 10px;font:inherit;cursor:pointer;margin-bottom:2px}
+nav button.bill:hover{background:var(--paper)}
+nav button.bill[aria-current=true]{background:var(--paper);border-color:var(--line)}
+nav .t{display:block;font-weight:600;font-size:14px}
+nav .c{font-size:12.5px;color:var(--soft)}
+.all{border-top:1px solid var(--line);margin-top:8px;padding:12px 10px 2px;font-size:13.5px;color:var(--soft)}
+.all b{display:block;font-size:26px;color:var(--ink);line-height:1.15;font-variant-numeric:tabular-nums}
+.all .seat{margin-bottom:10px}
+main{display:flex;flex-direction:column;min-width:0;background:var(--desk)}
+.cases{display:flex;gap:6px;padding:10px 14px;flex-wrap:wrap;min-height:52px;align-items:center;font-size:13.5px;color:var(--soft)}
+.cases button{border:1px solid #cfccc2;background:#fff;border-radius:999px;padding:5px 13px;font:inherit;color:var(--ink);cursor:pointer}
+.cases button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+#view{flex:1;overflow:auto;padding:0 14px 14px;cursor:grab}
+#view:active{cursor:grabbing}
+#shot{position:relative;margin:0 auto;box-shadow:0 1px 5px #0003;background:#fff}
+#shot img{display:block;width:100%;user-select:none}
+.f{position:absolute;border:3px solid;border-radius:4px;pointer-events:none;box-shadow:0 0 0 1px #fffb}
+.f span{position:absolute;left:-3px;bottom:100%;font-size:12px;font-weight:600;color:#fff;padding:1px 7px;border-radius:4px 4px 0 0;white-space:nowrap}
+.f.accept{border-color:var(--go)}.f.accept span{background:var(--go)}
+.f.review{border-color:#d97a00}.f.review span{background:var(--ask)}
+.f.on{outline:4px solid #1d4f9166;outline-offset:3px}
+aside{border-left:1px solid var(--line);overflow:auto;padding:14px 16px 30px;background:var(--paper)}
+aside h2{font-size:16px;margin:0 0 2px}
+.sum{color:var(--soft);font-size:13.5px;margin:0 0 12px}
+.v{background:#fff;border:1px solid var(--line);border-left:5px solid;border-radius:9px;padding:10px 12px 11px;margin-bottom:9px}
+.v.accept{border-left-color:var(--go)}.v.review{border-left-color:#d97a00}.v.abstain{border-left-color:#8a857c}
+.v .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.v .n{font-weight:600}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.tag.accept{color:var(--go);background:var(--gobg)}.tag.review{color:var(--ask);background:var(--askbg)}.tag.abstain{color:var(--no);background:var(--nobg)}.tag.done{color:var(--act);background:#e7eef8}
+.val{font:16px/1.35 Consolas,ui-monospace,monospace;margin:4px 0 1px;overflow-wrap:anywhere}
+.why{font-size:12.5px;color:var(--soft);margin-top:5px}.why b{color:var(--ink);font-weight:600}
+.say{font-size:13.5px;margin:4px 0 6px}
+.do{display:flex;gap:7px;margin-top:7px;flex-wrap:wrap}
+.do input{flex:1;min-width:150px;font:15px Consolas,ui-monospace,monospace;padding:7px 9px;border:1px solid #bdb9ae;border-radius:7px;background:#fff}
+button.b{border:1px solid #bdb9ae;background:#fff;border-radius:7px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+button.p{background:var(--act);border-color:var(--act);color:#fff}
+button.l{border:0;background:none;color:var(--act);padding:0;font:inherit;font-size:12.5px;cursor:pointer;text-decoration:underline}
+.truth{margin-top:7px;font-size:13.5px;padding:6px 9px;border-radius:7px}
+.truth.ok{background:var(--gobg);color:var(--go)}.truth.miss{background:var(--badbg);color:var(--bad);font-weight:600}.truth.held{background:var(--nobg);color:var(--no)}
+.foot{margin:-4px 0 12px}
+.foot label{display:flex;gap:7px;align-items:center;font-size:13.5px;width:100%}
+#msg{font-size:13.5px;color:var(--bad);min-height:1.3em;margin-top:8px}
+:focus-visible{outline:3px solid #1d4f91;outline-offset:2px}
+@media(max-width:1150px){
+body{grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) 370px}
+nav{grid-column:1/-1;flex-direction:row;gap:4px;border-right:0;border-bottom:1px solid var(--line);align-items:center;padding:6px 10px}
+nav button.bill{width:auto;min-width:176px;margin:0;padding:6px 9px}
+.bills{display:flex}.all{border:0;margin:0;padding:0 8px;display:flex;gap:14px;align-items:center;white-space:nowrap}
+.all b{display:inline;font-size:16px}.all .seat{margin:0}
+.budget{margin-left:0;flex-wrap:wrap}}
+@media(max-width:720px){body{display:block;height:auto}#view{height:60vh}aside{border-left:0}}
+</style>
+<header>
+  <div><h1>Zero silent errors</h1><p>Patram reads the bill. The checks decide what you still have to look at.</p></div>
+  <div class="budget"><span id="lab">Silent errors allowed</span><div class="seg" id="seg" role="group" aria-labelledby="lab"></div><div id="effect"></div></div>
+</header>
+<nav id="nav" aria-label="Bills"></nav>
+<main><div class="cases" id="cases"></div><div id="view"><div id="shot"></div></div></main>
+<aside id="side" aria-live="polite"></aside>
+<script>
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WORD={accept:'✓ Passed',review:'? Please check',abstain:'– Read it yourself'};
+let D,budget,at=0,kase=0,zoom=1,truth=false,shown=new Set(),on=null;
+const bill=()=>D.bills[at],stat=v=>v.status[budget],said=(b,f)=>D.checked.find(c=>c.bill==b.id&&c.field==f);
+const pct=x=>(100*x).toFixed(x<.01?1:0)+'%';
+function count(b){const c={accept:0,review:0,abstain:0,open:0};b.cases[0].values.forEach(v=>{c[stat(v)]++;if(stat(v)!='accept'&&!said(b,v.field))c.open++});return c}
+function head(){
+  $('seg').innerHTML=D.budgets.map(b=>`<button aria-pressed="${b.budget==budget}" data-b="${b.budget}">${(100*b.budget).toFixed(b.budget<.01?1:0)}%</button>`).join('');
+  $('seg').querySelectorAll('button').forEach(e=>e.onclick=()=>{budget=String(+e.dataset.b);all()});
+  const b=D.budgets.find(b=>b.budget==budget);
+  $('effect').innerHTML=b&&b.coverage!=null?`Measured on 500 Indian receipts: <b>${pct(b.coverage)}</b> of the printed values pass without a person, <b>${Math.round(b.per_1000)}</b> in 1,000 of them wrong.`:''}
+function list(){
+  let n=0,p=0,o=0;
+  $('nav').innerHTML='<div class="bills">'+D.bills.map((b,i)=>{const c=count(b);n+=b.cases[0].values.length;p+=c.accept;o+=c.open;
+    return `<button class="bill" aria-current="${i==at}" data-i="${i}"><span class="t">${esc(b.title)}</span><span class="c">${c.accept} passed, ${c.open?c.open+' for you':'done'}</span></button>`}).join('')
+    +`</div><div class="all"><div class="seat"><b>${p} of ${n}</b>values passed by themselves</div><div class="seat"><b>${o}</b>still wait for you</div><button class="b" id="csv">Save as table</button>${D.gpu?'<p><label class="b" style="display:inline-block;padding:7px 12px;border:1px solid #bdb9ae;border-radius:7px;cursor:pointer">Add a bill<input type="file" id="file" accept="image/*,.pdf" hidden></label></p>':''}<div id="msg"></div></div>`;
+  $('nav').querySelectorAll('.bill').forEach(e=>e.onclick=()=>{at=+e.dataset.i;kase=0;zoom=1;on=null;shown.clear();all(true)});
+  $('csv').onclick=()=>location.href='/table.csv?budget='+budget;
+  if($('file'))$('file').onchange=add}
+async function add(e){const f=e.target.files[0];if(!f)return;$('msg').style.color='inherit';$('msg').textContent='Patram is reading, about 20 seconds …';
+  const r=await fetch('/new?name='+encodeURIComponent(f.name),{method:'POST',body:f}),j=await r.json();
+  if(!r.ok){$('msg').style.color='';$('msg').textContent=j.error;return}
+  D=await(await fetch('/pile')).json();at=D.bills.findIndex(b=>b.id==j.id);kase=0;all(true)}
+function cases(){const c=bill().cases;
+  $('cases').innerHTML=(c.length>1?'<span>The same page:</span>'+c.map((x,i)=>`<button aria-pressed="${i==kase}" data-i="${i}">${esc(x.name)}</button>`).join(''):`<span>Read by Patram in ${Math.round(c[0].seconds)} seconds</span>`);
+  $('cases').querySelectorAll('button').forEach(e=>e.onclick=()=>{kase=+e.dataset.i;on=null;shown.clear();all(true)})}
+function shot(fresh){
+  if(fresh)$('shot').innerHTML=`<img alt="${esc(bill().title)}" src="/picture?bill=${encodeURIComponent(bill().id)}&case=${kase}" draggable="false">`;
+  const im=$('shot').querySelector('img'),size=()=>{const w=$('view').clientWidth-30,h=$('view').clientHeight-16,k=im.naturalWidth/im.naturalHeight;$('shot').style.width=Math.round(Math.min(w,h*k*(k<.6?1.5:1.12))*zoom)+'px'};
+  im.complete&&im.naturalWidth?size():im.onload=size;
+  $('shot').querySelectorAll('.f').forEach(e=>e.remove());
+  bill().cases[kase].values.forEach(v=>{const s=stat(v);if(s=='abstain'&&!shown.has(v.field))return;
+    v.frames.forEach(([a,b,c,d])=>{const e=document.createElement('div');e.className=`f ${s=='abstain'?'review':s}${on==v.field?' on':''}`;e.style.cssText=`left:${100*a-.6}%;top:${100*b-.4}%;width:${100*(c-a)+1.2}%;height:${100*(d-b)+.8}%`;e.innerHTML=`<span>${esc(v.name)}</span>`;$('shot').append(e)})})}
+function tell(v){if(!truth||!v.label)return'';const l=v.label.length?v.label.join(' or '):'not on the page',s=stat(v);
+  if(v.read==null)return `<div class="truth ${v.label.length?'held':'ok'}">Label: ${esc(l)}</div>`;
+  if(v.right)return `<div class="truth ok">Label: ${esc(l)}. Patram read it right.</div>`;
+  return s=='accept'?`<div class="truth miss">Silent error. Label: ${esc(l)}</div>`:`<div class="truth held">Mistake caught. Patram read ${esc(v.read)}, label: ${esc(l)}</div>`}
+function card(v){const s=stat(v),d=kase==0&&said(bill(),v.field),k='data-f="'+v.field+'"';let x;
+  if(d)x=`<div class="val">${d.how=='missing'?'<i>not on the bill</i>':esc(d.value)}</div><button class="l" data-a="open" ${k}>change</button>`;
+  else if(s=='accept')x=`<div class="val">${esc(v.read)}</div>`;
+  else if(kase)x=s=='review'?`<div class="val">${esc(v.read)}</div>`:`<div class="say">${v.read==null?'Patram found nothing. No value is offered.':'What Patram read is more likely wrong than right, so it is not offered.'}</div>`;
+  else if(s=='review')x=`<div class="do"><input aria-label="${esc(v.name)}" ${k} value="${esc(v.read)}"><button class="b p" data-a="ok" ${k}>It is right</button></div>`;
+  else x=`<div class="say">${v.read==null?'Patram found nothing. Is it on the bill?':'What Patram read is more likely wrong than right, so it is not offered.'}</div><div class="do"><input aria-label="${esc(v.name)}" ${k} placeholder="Type what is printed"><button class="b" data-a="missing" ${k}>Not on the bill</button></div>`;
+  const hint=s=='abstain'&&v.read!=null?` <button class="l" data-a="show" ${k}>${shown.has(v.field)?'hide':'show'} what it read</button>`:'';
+  return `<div class="v ${s}" ${k}><div class="top"><span class="n">${esc(v.name)}</span><span class="tag ${d?'done':s}">${d?'✓ Checked by you':WORD[s]}</span></div>${x}${shown.has(v.field)&&s=='abstain'?`<div class="val">${esc(v.read)}</div>`:''}<div class="why">${v.read==null?'':`<b>Chance to be right ${v.chance>.995?'over 99':Math.round(100*v.chance)}%</b> · `}${s=='abstain'&&v.read!=null&&!shown.has(v.field)?'':esc(v.why).replaceAll('; ',' · ')}${hint}</div>${tell(v)}</div>`}
+function side(){const b=bill(),c=b.cases[kase],n=c.values.filter(v=>stat(v)=='accept').length,has=c.values.some(v=>v.label);
+  $('side').innerHTML=`<h2>${esc(b.title)}</h2><p class="sum">${n} of ${c.values.length} values pass without a person${kase?'. This version is only for looking.':'.'}</p>`
+    +(has?`<div class="foot"><label><input type="checkbox" id="tr" ${truth?'checked':''}> Compare with the label of the public data set</label></div>`:'')+c.values.map(card).join('');
+  if($('tr'))$('tr').onchange=e=>{truth=e.target.checked;side()};
+  $('side').querySelectorAll('[data-a]').forEach(e=>e.onclick=()=>act(e.dataset.a,e.dataset.f));
+  $('side').querySelectorAll('input[data-f]').forEach(e=>{e.onkeydown=k=>{if(k.key=='Enter')act('ok',e.dataset.f)};
+    e.oninput=()=>{const v=c.values.find(v=>v.field==e.dataset.f),p=e.parentNode.querySelector('[data-a=ok]');if(p)p.textContent=e.value.trim()==v.read?'It is right':'Save my value'}});
+  $('side').querySelectorAll('.v').forEach(e=>{e.onmouseenter=()=>{on=e.dataset.f;shot()};e.onmouseleave=()=>{on=null;shot()}})}
+async function act(a,f){
+  if(a=='show'){shown.has(f)?shown.delete(f):shown.add(f);side();shot();return}
+  const box=$('side').querySelector(`input[data-f="${f}"]`),v=bill().cases[0].values.find(v=>v.field==f),t=box?box.value.trim():'';
+  if(a=='ok'&&!t){box.focus();return}
+  const how=a=='ok'?(t==v.read?'confirmed':'corrected'):a,r={bill:bill().id,field:f,value:a=='ok'?t:null,how};
+  await fetch('/answer',{method:'POST',body:JSON.stringify(r)});
+  D.checked=D.checked.filter(c=>!(c.bill==r.bill&&c.field==f));if(how!='open')D.checked.push(r);
+  list();side();const next=$('side').querySelector('input[data-f]');if(next&&how!='open'){next.focus();next.select()}}
+function all(fresh){head();list();cases();side();shot(fresh)}
+$('view').onwheel=e=>{if(!e.ctrlKey)return;e.preventDefault();zoom=Math.min(Math.max(zoom*(e.deltaY<0?1.15:1/1.15),.5),6);shot()};
+let grab=null;$('view').onpointerdown=e=>{grab=[e.clientX+$('view').scrollLeft,e.clientY+$('view').scrollTop]};window.onpointermove=e=>{if(grab){$('view').scrollLeft=grab[0]-e.clientX;$('view').scrollTop=grab[1]-e.clientY}};window.onpointerup=()=>grab=null;
+window.onresize=()=>shot();
+(async()=>{D=await(await fetch('/pile')).json();budget=String(D.start);all(true)})();
+</script>
+</html>

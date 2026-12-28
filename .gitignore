@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+demo/pictures/
+demo/answers/
+answers/
+kaggle/out/
+adapters/
+*.pt

@@ -1,0 +1,47 @@
+{
+ "what": "Values that Patram read on the calibrate pages, by the chance the system gives them. Below 0.5 no value is offered.",
+ "pages": 303,
+ "values read": 1279,
+ "below 0.5": {
+  "values": 112,
+  "right": 44
+ },
+ "steps": [
+  {
+   "chance from": 0,
+   "to": 0.3,
+   "values": 52,
+   "right": 10
+  },
+  {
+   "chance from": 0.3,
+   "to": 0.5,
+   "values": 60,
+   "right": 34
+  },
+  {
+   "chance from": 0.5,
+   "to": 0.7,
+   "values": 98,
+   "right": 54
+  },
+  {
+   "chance from": 0.7,
+   "to": 0.9,
+   "values": 281,
+   "right": 221
+  },
+  {
+   "chance from": 0.9,
+   "to": 0.9559,
+   "values": 232,
+   "right": 214
+  },
+  {
+   "chance from": 0.9559,
+   "to": 1,
+   "values": 556,
+   "right": 547
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 14
+ },
+ "runs": [
+  {
+   "name": "repair=0",
+   "restore": null,
+   "damage": "dark",
+   "level": 3
+  },
+  {
+   "name": "repair=0",
+   "restore": null,
+   "damage": "blur",
+   "level": 2
+  },
+  {
+   "name": "repair=1",
+   "restore": "even",
+   "damage": "dark",
+   "level": 3
+  },
+  {
+   "name": "repair=1",
+   "restore": "even",
+   "damage": "blur",
+   "level": 2
+  },
+  {
+   "name": "repair=2",
+   "restore": "sharpen",
+   "damage": "dark",
+   "level": 3
+  },
+  {
+   "name": "repair=2",
+   "restore": "sharpen",
+   "damage": "blur",
+   "level": 2
+  }
+ ]
+}

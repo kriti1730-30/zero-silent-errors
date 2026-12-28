@@ -1,0 +1,112 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 14
+ },
+ "runs": [
+  {
+   "name": "base",
+   "damage": "blur",
+   "level": 1,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "blur",
+   "level": 2,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "blur",
+   "level": 3,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "blur",
+   "level": 4,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "lowres",
+   "level": 1,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "lowres",
+   "level": 2,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "lowres",
+   "level": 3,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "lowres",
+   "level": 4,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "photocopy",
+   "level": 1,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "photocopy",
+   "level": 2,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "photocopy",
+   "level": 3,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "photocopy",
+   "level": 4,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "dark",
+   "level": 1,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "dark",
+   "level": 2,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "dark",
+   "level": 3,
+   "hidden": true
+  },
+  {
+   "name": "base",
+   "damage": "dark",
+   "level": 4,
+   "hidden": true
+  }
+ ]
+}

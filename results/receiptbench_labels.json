@@ -1,0 +1,284 @@
+{
+ "receipts": 10630,
+ "Indian": 1220,
+ "Indian by kind": {
+  "taxi": 438,
+  "flight": 287,
+  "shop or restaurant": 159,
+  "train, bus or ship": 154,
+  "hotel": 94,
+  "fuel, toll or parking": 60,
+  "other service": 22,
+  "medical": 6
+ },
+ "std_total is zero": 1925,
+ "of these, a real amount in orig_total": 651,
+ "orig_total empty although std_total has an amount": 38,
+ "Indian dates that can be read two ways": 100,
+ "of these, turned month first in std_invoice_time": 15,
+ "tax numbers shaped like a GSTIN": 293,
+ "of these, check digit does not fit": [
+  "1_DiningTicket_133",
+  "1_DiningTicket_23",
+  "1_DiningTicket_24",
+  "1_DiningTicket_36",
+  "1_DiningTicket_53",
+  "1_PurchaseTicket_1046",
+  "1_PurchaseTicket_1068",
+  "1_PurchaseTicket_1090",
+  "1_PurchaseTicket_1142",
+  "1_PurchaseTicket_587",
+  "1_PurchaseTicket_907",
+  "1_PurchaseTicket_922",
+  "2_FuelFee_42",
+  "2_HotelBill_158",
+  "2_HotelBill_438",
+  "2_HotelBill_485",
+  "2_HotelBill_707",
+  "2_HotelBill_745",
+  "2_HotelBill_794",
+  "2_HotelBill_804",
+  "2_HotelBill_892",
+  "2_InternetFee_10",
+  "3_HotelBill_08",
+  "3_TaxiTicket_300",
+  "3_TaxiTicket_700",
+  "3_TaxiTicket_833",
+  "3_TaxiTicket_838",
+  "3_TaxiTicket_849",
+  "3_TaxiTicket_851",
+  "3_TrainTicket_112"
+ ],
+ "one or two characters away from the shape": [
+  "1_DiningTicket_28",
+  "1_PurchaseTicket_979",
+  "2_FuelFee_83",
+  "2_HotelBill_299",
+  "2_HotelBill_398",
+  "2_HotelBill_563",
+  "2_HotelBill_701",
+  "3_DiningPurchaseTicket_1164",
+  "3_DiningPurchaseTicket_776",
+  "3_EducationTraining_02",
+  "3_FlightItinerary_1084",
+  "3_FlightItinerary_141",
+  "3_FlightItinerary_284",
+  "3_FlightItinerary_382",
+  "3_FlightItinerary_428",
+  "3_HotelBill_21",
+  "3_HotelBill_22"
+ ],
+ "only O and 0 or I and 1 mixed up": [
+  "1_DiningTicket_23",
+  "1_DiningTicket_24",
+  "1_PurchaseTicket_587",
+  "1_PurchaseTicket_907",
+  "1_PurchaseTicket_922",
+  "2_HotelBill_398",
+  "2_HotelBill_438",
+  "2_HotelBill_485",
+  "2_HotelBill_563",
+  "2_HotelBill_701",
+  "2_HotelBill_794",
+  "2_HotelBill_804",
+  "3_DiningPurchaseTicket_776",
+  "3_EducationTraining_02",
+  "3_FlightItinerary_1084",
+  "3_FlightItinerary_141",
+  "3_FlightItinerary_284",
+  "3_FlightItinerary_428",
+  "3_HotelBill_21",
+  "3_TaxiTicket_700",
+  "3_TaxiTicket_833",
+  "3_TaxiTicket_838"
+ ],
+ "groups with the same date, total, currency and line amounts": 538,
+ "pages in these groups": 1168,
+ "Indian receipts without an invoice date": 516,
+ "of these, with the day of a trip or stay": 508,
+ "Indian flight tickets with both dates, issued": {
+  "before the flight": 79,
+  "same day": 23
+ },
+ "labels that hold several names": 144,
+ "pictures that are in the set twice, byte for byte": 384,
+ "two people labelling one picture": {
+  "total": {
+   "agree": 383,
+   "of": 384,
+   "left empty": 28,
+   "but the other person found a value": 0,
+   "both wrote one": 370,
+   "and it is the same": 369
+  },
+  "tax number": {
+   "agree": 358,
+   "of": 384,
+   "left empty": 519,
+   "but the other person found a value": 9,
+   "both wrote one": 120,
+   "and it is the same": 103
+  },
+  "invoice number": {
+   "agree": 259,
+   "of": 384,
+   "left empty": 301,
+   "but the other person found a value": 111,
+   "both wrote one": 178,
+   "and it is the same": 164
+  },
+  "invoice date": {
+   "agree": 377,
+   "of": 384,
+   "left empty": 41,
+   "but the other person found a value": 5,
+   "both wrote one": 361,
+   "and it is the same": 359
+  },
+  "invoice, trip or stay date": {
+   "agree": 380,
+   "of": 384,
+   "left empty": 29,
+   "but the other person found a value": 1,
+   "both wrote one": 369,
+   "and it is the same": 366
+  },
+  "seller": {
+   "agree": 339,
+   "of": 384,
+   "left empty": 11,
+   "but the other person found a value": 3,
+   "both wrote one": 377,
+   "and it is the same": 335,
+   "the same if words left out or added are forgiven": 357
+  },
+  "day the trip or stay starts": {
+   "agree": 23,
+   "of": 23,
+   "left empty": 0,
+   "but the other person found a value": 0,
+   "both wrote one": 23,
+   "and it is the same": 23
+  }
+ },
+ "names of different sellers, drawn by chance": {
+  "pairs": 397843,
+  "taken for one shop": 18
+ },
+ "repeats": {
+  "receipts": 10630,
+  "pictures that cannot be opened": 17,
+  "pairs of pictures that show the same receipt": 1311,
+  "receipts that are also in SROIE": 182,
+  "receipts that are also in CORD": 0,
+  "receipts left without repeats": 9471,
+  "of these, with a picture that can be opened": 9455,
+  "of these, Indian": 1135
+ },
+ "splits": {
+  "test": {
+   "pages": 500,
+   "sellers": 202,
+   "kinds": {
+    "taxi": 124,
+    "flight": 119,
+    "train, bus or ship": 85,
+    "shop or restaurant": 68,
+    "hotel": 55,
+    "fuel, toll or parking": 35,
+    "other service": 14
+   },
+   "values": {
+    "seller": 488,
+    "date": 312,
+    "invoice_no": 354,
+    "tax_no": 499,
+    "total": 500,
+    "trip_date": 331
+   },
+   "of these, not on the page": {
+    "tax_no": 320,
+    "total": 13,
+    "date": 4
+   }
+  },
+  "calibrate": {
+   "pages": 304,
+   "sellers": 149,
+   "kinds": {
+    "taxi": 85,
+    "flight": 69,
+    "train, bus or ship": 51,
+    "shop or restaurant": 41,
+    "hotel": 34,
+    "fuel, toll or parking": 18,
+    "other service": 6
+   },
+   "values": {
+    "seller": 298,
+    "trip_date": 195,
+    "date": 172,
+    "invoice_no": 176,
+    "tax_no": 304,
+    "total": 304
+   },
+   "of these, not on the page": {
+    "tax_no": 161,
+    "total": 10,
+    "date": 4
+   }
+  },
+  "fit": {
+   "pages": 400,
+   "sellers": 281,
+   "kinds": {
+    "taxi": 109,
+    "flight": 90,
+    "train, bus or ship": 67,
+    "shop or restaurant": 54,
+    "hotel": 46,
+    "fuel, toll or parking": 26,
+    "other service": 8
+   },
+   "values": {
+    "seller": 366,
+    "invoice_no": 246,
+    "tax_no": 400,
+    "total": 400,
+    "trip_date": 257,
+    "date": 298
+   },
+   "of these, not on the page": {
+    "tax_no": 322,
+    "total": 71,
+    "date": 11
+   }
+  },
+  "train": {
+   "pages": 2918,
+   "sellers": 2137,
+   "kinds": {
+    "shop or restaurant": 1509,
+    "hotel": 629,
+    "flight": 294,
+    "train, bus or ship": 240,
+    "other service": 123,
+    "fuel, toll or parking": 121,
+    "taxi": 2
+   },
+   "values": {
+    "seller": 2664,
+    "trip_date": 972,
+    "date": 2422,
+    "tax_no": 2918,
+    "total": 2896,
+    "invoice_no": 1925
+   },
+   "of these, not on the page": {
+    "tax_no": 2269,
+    "date": 165,
+    "total": 337
+   }
+  }
+ }
+}

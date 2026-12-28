@@ -1,0 +1,685 @@
+{"id": "receiptbench_2_TollFee_45", "field": "date", "value": "11/11/2016", "truth": ["12/11/2016"], "score": 0.9984, "accepted": true, "reach": 0.025}
+{"id": "receiptbench_3_DiningPurchaseTicket_1015", "field": "date", "value": "10-10-2024", "truth": [], "score": 0.9983, "accepted": true, "reach": 0.028}
+{"id": "receiptbench_3_TaxiTicket_458", "field": "trip_date", "value": "22-Feb-2025", "truth": ["10-Feb-2025"], "score": 0.9979, "accepted": true, "reach": 0.044}
+{"id": "receiptbench_3_TaxiTicket_459", "field": "trip_date", "value": "07-Mar-2025", "truth": ["05-Mar-2025"], "score": 0.9976, "accepted": true, "reach": 0.057}
+{"id": "receiptbench_2_PurchaseTicket_102", "field": "total", "value": "464.00", "truth": ["464.28"], "score": 0.9971, "accepted": true, "reach": 0.078}
+{"id": "cord_test_82", "field": "cash", "value": "385,000", "truth": [], "score": 0.9969, "accepted": true, "reach": 0.157}
+{"id": "cord_test_37", "field": "total", "value": "20.000", "truth": [], "score": 0.9968, "accepted": true, "reach": 0.171}
+{"id": "cord_test_73", "field": "subtotal", "value": "22.000", "truth": [], "score": 0.9968, "accepted": true, "reach": 0.176}
+{"id": "cord_test_37", "field": "subtotal", "value": "20.000", "truth": [], "score": 0.9957, "accepted": true, "reach": 0.248}
+{"id": "cord_test_79", "field": "subtotal", "value": "22.000", "truth": [], "score": 0.9957, "accepted": true, "reach": 0.251}
+{"id": "receiptbench_3_TaxiTicket_804", "field": "trip_date", "value": "December 1, 2024", "truth": ["12/1/24"], "score": 0.9957, "accepted": true, "reach": 0.133}
+{"id": "cord_test_88", "field": "cash", "value": "47,000", "truth": [], "score": 0.9936, "accepted": true, "reach": 0.25}
+{"id": "cord_test_62", "field": "subtotal", "value": "48.000", "truth": [], "score": 0.9916, "accepted": true, "reach": 0.479}
+{"id": "receiptbench_2_PurchaseTicket_10", "field": "date", "value": "08/24/2018", "truth": ["11/10/2023"], "score": 0.9907, "accepted": true, "reach": 0.37}
+{"id": "receiptbench_2_HotelBill_549", "field": "trip_date", "value": "15-01-2021", "truth": ["13-Jan-2021"], "score": 0.9903, "accepted": true, "reach": 0.381}
+{"id": "receiptbench_2_HotelBill_822", "field": "trip_date", "value": "26-11-2020", "truth": ["24-Nov-2020"], "score": 0.9895, "accepted": true, "reach": 0.399}
+{"id": "cord_test_12", "field": "subtotal", "value": "120,000", "truth": [], "score": 0.9892, "accepted": true, "reach": 0.542}
+{"id": "cord_test_44", "field": "subtotal", "value": "30.000", "truth": [], "score": 0.9886, "accepted": true, "reach": 0.568}
+{"id": "vrdu_463900-kovr-afscme-d-issue-ord33778-fed-natl-invoice", "field": "flight_to", "value": "09/30/2012", "truth": ["10/07/2012"], "score": 0.9872, "accepted": true, "reach": 0.26}
+{"id": "receiptbench_2_HotelBill_255", "field": "trip_date", "value": "03/03/2017", "truth": ["01/03/2017"], "score": 0.9867, "accepted": true, "reach": 0.496}
+{"id": "cord_test_99", "field": "cash", "value": "75,000", "truth": ["0"], "score": 0.9854, "accepted": true, "reach": 0.65}
+{"id": "cord_test_67", "field": "subtotal", "value": "9.500,00", "truth": [], "score": 0.9841, "accepted": true, "reach": 0.681}
+{"id": "receiptbench_2_HotelBill_703", "field": "invoice_no", "value": "16937", "truth": ["India-Kadapa"], "score": 0.9834, "accepted": true, "reach": 0.249}
+{"id": "receiptbench_2_HotelBill_749", "field": "seller", "value": "The City Grand", "truth": ["The City Grand HOTEL"], "score": 0.9825, "accepted": true, "reach": 0.601}
+{"id": "receiptbench_2_HotelBill_827", "field": "invoice_no", "value": "191331", "truth": ["1009982"], "score": 0.9823, "accepted": true, "reach": 0.337}
+{"id": "cord_test_12", "field": "cash", "value": "120,000", "truth": [], "score": 0.9813, "accepted": true, "reach": 0.719}
+{"id": "receiptbench_3_HotelBill_42", "field": "trip_date", "value": "09/08/2025", "truth": ["24/08/2025"], "score": 0.9811, "accepted": true, "reach": 0.628}
+{"id": "receiptbench_2_TrainTicket_122", "field": "date", "value": "05-NOV-24", "truth": [], "score": 0.9808, "accepted": true, "reach": 0.468}
+{"id": "cord_test_24", "field": "subtotal", "value": "Rp.118.000", "truth": [], "score": 0.979, "accepted": true, "reach": 0.75}
+{"id": "cord_test_8", "field": "cash", "value": "50,000", "truth": [], "score": 0.977, "accepted": true, "reach": 0.577}
+{"id": "receiptbench_2_TrainTicket_122", "field": "total", "value": "£30.60", "truth": ["1751.80"], "score": 0.9718, "accepted": true, "reach": 0.824}
+{"id": "receiptbench_2_HotelBill_261", "field": "trip_date", "value": "03/03/2017", "truth": ["02/03/2017"], "score": 0.9693, "accepted": true, "reach": 0.82}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "agency", "value": "MAY PLACEMENT GROUP", "truth": ["MAY PLACEMENT GROUP (1854)"], "score": 0.9686, "accepted": true, "reach": 0.272}
+{"id": "receiptbench_2_HotelBill_649", "field": "trip_date", "value": "03/03/2017", "truth": ["02/03/2017"], "score": 0.9682, "accepted": true, "reach": 0.837}
+{"id": "receiptbench_2_HotelBill_75", "field": "trip_date", "value": "03/03/2017", "truth": ["01/03/2017"], "score": 0.968, "accepted": true, "reach": 0.839}
+{"id": "receiptbench_2_HotelBill_105", "field": "trip_date", "value": "03/03/2017", "truth": ["28/02/2017"], "score": 0.9671, "accepted": true, "reach": 0.854}
+{"id": "receiptbench_3_FlightItinerary_1111", "field": "date", "value": "27-06-2025", "truth": ["09-06-2025"], "score": 0.967, "accepted": true, "reach": 0.464}
+{"id": "receiptbench_2_HotelBill_557", "field": "invoice_no", "value": "146", "truth": ["146 CC"], "score": 0.9662, "accepted": true, "reach": 0.407}
+{"id": "receiptbench_2_HotelBill_822", "field": "invoice_no", "value": "SKY/183", "truth": ["SkV/183"], "score": 0.9661, "accepted": true, "reach": 0.325}
+{"id": "receiptbench_3_DiningPurchaseTicket_1036", "field": "total", "value": "510.02", "truth": ["510.00"], "score": 0.9657, "accepted": true, "reach": 0.878}
+{"id": "cord_test_71", "field": "subtotal", "value": "198000", "truth": [], "score": 0.9657, "accepted": true, "reach": 0.891}
+{"id": "receiptbench_2_HotelBill_135", "field": "trip_date", "value": "03/03/2017", "truth": ["28/02/2017"], "score": 0.9654, "accepted": true, "reach": 0.879}
+{"id": "cord_test_71", "field": "service", "value": "22000", "truth": [], "score": 0.9653, "accepted": true, "reach": 0.472}
+{"id": "receiptbench_3_BusTicket_110", "field": "seller", "value": "Dolphin Tours & Travels", "truth": ["Via.com"], "score": 0.9653, "accepted": true, "reach": 0.69}
+{"id": "receiptbench_2_HotelBill_152", "field": "trip_date", "value": "03/03/2017", "truth": ["02/03/2017"], "score": 0.9631, "accepted": true, "reach": 0.911}
+{"id": "cord_test_18", "field": "tax", "value": "156000", "truth": [], "score": 0.9629, "accepted": true, "reach": 0.935}
+{"id": "receiptbench_1_PurchaseTicket_1089", "field": "date", "value": "19-06-2016", "truth": ["19-08-2016"], "score": 0.9615, "accepted": true, "reach": 0.941}
+{"id": "receiptbench_3_TaxiTicket_671", "field": "trip_date", "value": "14 July 2024", "truth": ["24 Jul 2024"], "score": 0.9612, "accepted": true, "reach": 0.939}
+{"id": "cord_test_99", "field": "service", "value": "2", "truth": [], "score": 0.9602, "accepted": true, "reach": 0.972}
+{"id": "receiptbench_3_FlightItinerary_543", "field": "trip_date", "value": "25 Mar '20", "truth": ["5 MAR '20"], "score": 0.9597, "accepted": true, "reach": 0.301}
+{"id": "receiptbench_3_TaxiTicket_425", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["inDrive"], "score": 0.9581, "accepted": true, "reach": 0.98}
+{"id": "receiptbench_3_DiningPurchaseTicket_1062", "field": "seller", "value": "RAINBOW RESTURANT", "truth": ["RAINBOW RESTAURANT"], "score": 0.9576, "accepted": true, "reach": 0.77}
+{"id": "receiptbench_1_DiningTicket_41", "field": "total", "value": "7,505.00", "truth": ["881.00"], "score": 0.957, "accepted": true, "reach": 0.638}
+{"id": "receiptbench_3_TrainTicket_112", "field": "tax_no", "value": "07AAAGM0289C1ZL", "truth": ["07AAAGM0298C1ZL"], "score": 0.9566, "accepted": true, "reach": 0.945}
+{"id": "receiptbench_3_TaxiTicket_429", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["indrive"], "score": 0.9558, "accepted": false, "reach": 0.839}
+{"id": "receiptbench_2_HotelBill_440", "field": "trip_date", "value": "03/03/2017", "truth": ["02/03/2017"], "score": 0.9545, "accepted": false, "reach": 0.962}
+{"id": "receiptbench_2_HotelBill_296", "field": "trip_date", "value": "19-DEC-22", "truth": ["05/17/22"], "score": 0.9542, "accepted": false, "reach": 0.379}
+{"id": "receiptbench_3_FlightItinerary_289", "field": "invoice_no", "value": "EMT115583257", "truth": ["U1CT8U/1/1", "U1CT8U/2/1", "U1CT8U/3/1", "U1CT8U/4/1"], "score": 0.9529, "accepted": false, "reach": 0.658}
+{"id": "cord_test_9", "field": "discount", "value": "0 %", "truth": [], "score": 0.9516, "accepted": false, "reach": 0.137}
+{"id": "cord_test_51", "field": "cash", "value": "334,000", "truth": [], "score": 0.951, "accepted": false, "reach": 1.035}
+{"id": "receiptbench_3_TaxiTicket_426", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["indrive"], "score": 0.9509, "accepted": false, "reach": 1.059}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "advertiser", "value": "ATKINSON FOR CONGRESS", "truth": ["ATKINSON FOR CONGRESS (5651)"], "score": 0.949, "accepted": false, "reach": 1.066}
+{"id": "cord_test_9", "field": "tax", "value": "50000", "truth": [], "score": 0.9487, "accepted": false, "reach": 1.068}
+{"id": "receiptbench_3_TaxiTicket_424", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["inDrive"], "score": 0.9486, "accepted": false, "reach": 1.085}
+{"id": "receiptbench_3_TaxiTicket_420", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["in Drive"], "score": 0.9471, "accepted": false, "reach": 1.086}
+{"id": "receiptbench_3_TaxiTicket_421", "field": "seller", "value": "Indsystems IT Private Limited", "truth": ["inDrive"], "score": 0.9444, "accepted": false, "reach": 1.086}
+{"id": "cord_test_18", "field": "service", "value": "Rp. 0", "truth": [], "score": 0.9443, "accepted": false, "reach": 0.337}
+{"id": "receiptbench_2_FuelFee_55", "field": "total", "value": "0001830843.920", "truth": ["4441.38"], "score": 0.9438, "accepted": false, "reach": 1.105}
+{"id": "receiptbench_2_HotelBill_78", "field": "trip_date", "value": "03/03/2017", "truth": ["01/03/2017"], "score": 0.9428, "accepted": false, "reach": 1.117}
+{"id": "receiptbench_3_FlightItinerary_595", "field": "seller", "value": "IndiGo", "truth": ["Prime Expat Infra Pvt Ltd"], "score": 0.9415, "accepted": false, "reach": 0.857}
+{"id": "receiptbench_3_FlightItinerary_382", "field": "tax_no", "value": "06AADCM5146R1ZZ", "truth": ["06AADCMS146R1ZZ"], "score": 0.9413, "accepted": false, "reach": 0.935}
+{"id": "receiptbench_3_TaxiTicket_696", "field": "seller", "value": "DEEPAM TAXI", "truth": ["DEPAM TAXI"], "score": 0.9407, "accepted": false, "reach": 1.137}
+{"id": "receiptbench_3_FlightItinerary_1036", "field": "seller", "value": "MAYUR TRAVEL'S", "truth": ["Air India Express"], "score": 0.9406, "accepted": false, "reach": 0.869}
+{"id": "cord_test_18", "field": "subtotal", "value": "156000", "truth": [], "score": 0.9389, "accepted": false, "reach": 1.136}
+{"id": "cord_test_9", "field": "service", "value": "14000", "truth": [], "score": 0.9377, "accepted": false, "reach": 0.975}
+{"id": "receiptbench_2_PurchaseTicket_31", "field": "total", "value": "Rs.135.00", "truth": ["134.96"], "score": 0.9323, "accepted": false, "reach": 1.239}
+{"id": "receiptbench_3_TaxiTicket_432", "field": "seller", "value": "Vanshiwal Tours & Travels", "truth": ["Vanishwal Tours & Travels"], "score": 0.9311, "accepted": false, "reach": 1.211}
+{"id": "cord_test_27", "field": "service", "value": "61,600", "truth": [], "score": 0.9281, "accepted": false, "reach": 0.95}
+{"id": "receiptbench_2_FuelFee_111", "field": "tax_no", "value": "2710701590", "truth": ["2710701550"], "score": 0.927, "accepted": false, "reach": 0.757}
+{"id": "receiptbench_2_HotelBill_293", "field": "invoice_no", "value": "IBNV - 54799", "truth": ["5425548"], "score": 0.9264, "accepted": false, "reach": 0.846}
+{"id": "receiptbench_3_TaxiTicket_302", "field": "tax_no", "value": "996412", "truth": [], "score": 0.9259, "accepted": false, "reach": 1.249}
+{"id": "cord_test_12", "field": "discount", "value": "0", "truth": [], "score": 0.9253, "accepted": false, "reach": 1.241}
+{"id": "receiptbench_2_HotelBill_489", "field": "tax_no", "value": "37AAACU4776A1ZE", "truth": [], "score": 0.9246, "accepted": false, "reach": 0.645}
+{"id": "receiptbench_2_HotelBill_298", "field": "tax_no", "value": "06AADCM5146R1ZZ", "truth": ["06AAADCM5146R1ZZ"], "score": 0.9242, "accepted": false, "reach": 1.291}
+{"id": "receiptbench_2_HotelBill_243", "field": "seller", "value": "Pride Hotels Limited", "truth": ["PRIDE PLAZA HOTEL"], "score": 0.9232, "accepted": false, "reach": 1.267}
+{"id": "receiptbench_2_HotelBill_649", "field": "total", "value": "12615.00", "truth": [], "score": 0.9226, "accepted": false, "reach": 0.677}
+{"id": "receiptbench_2_FuelFee_83", "field": "seller", "value": "NANDAMBAKKAM PETROLEUM", "truth": ["Bhart Petroleum"], "score": 0.9214, "accepted": false, "reach": 1.313}
+{"id": "receiptbench_3_TaxiTicket_455", "field": "seller", "value": "Baroda Taxi Cabs Pvt. Ltd.", "truth": ["Oneway.cab"], "score": 0.9213, "accepted": false, "reach": 0.941}
+{"id": "receiptbench_2_HotelBill_155", "field": "trip_date", "value": "03/03/2017", "truth": ["02/03/2017"], "score": 0.9205, "accepted": false, "reach": 1.288}
+{"id": "cord_test_12", "field": "tax", "value": "0", "truth": [], "score": 0.9204, "accepted": false, "reach": 1.271}
+{"id": "receiptbench_2_HotelBill_261", "field": "seller", "value": "HOTEL IRIS PARK", "truth": ["A UNIT OF IRIS PARK LEISURES PVT.LTD."], "score": 0.9201, "accepted": false, "reach": 1.202}
+{"id": "receiptbench_3_FlightItinerary_380", "field": "invoice_no", "value": "250815977428", "truth": ["0982789795667"], "score": 0.9196, "accepted": false, "reach": 0.728}
+{"id": "receiptbench_3_TaxiTicket_518", "field": "invoice_no", "value": "CRN9230785710", "truth": ["9230785710"], "score": 0.9182, "accepted": false, "reach": 0.511}
+{"id": "receiptbench_2_HotelBill_296", "field": "invoice_no", "value": "GMB026274", "truth": ["224330"], "score": 0.9169, "accepted": false, "reach": 0.857}
+{"id": "receiptbench_2_InternetFee_10", "field": "tax_no", "value": "33AABCB5576G1ZS", "truth": ["33AABCB5576G1Z5"], "score": 0.9152, "accepted": false, "reach": 1.324}
+{"id": "receiptbench_3_TaxiTicket_303", "field": "tax_no", "value": "996412", "truth": [], "score": 0.9151, "accepted": false, "reach": 0.966}
+{"id": "sroie_X51005442322", "field": "date", "value": "03 Mar 18", "truth": ["03 MAR 19"], "score": 0.9139, "accepted": false, "reach": 1.041}
+{"id": "receiptbench_3_BusTicket_83", "field": "seller", "value": "Directorate of State Transport, Haryana", "truth": ["Haryana"], "score": 0.9127, "accepted": false, "reach": 1.319}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "product", "value": "POLITICAL-Congress", "truth": ["POLITICAL-Congress (1170)"], "score": 0.9112, "accepted": false, "reach": 1.323}
+{"id": "cord_test_12", "field": "service", "value": "0", "truth": [], "score": 0.9099, "accepted": false, "reach": 1.326}
+{"id": "cord_test_31", "field": "discount", "value": "-85,500", "truth": [], "score": 0.9092, "accepted": false, "reach": 0.963}
+{"id": "receiptbench_1_PurchaseTicket_1085", "field": "total", "value": "900.84", "truth": ["900.00"], "score": 0.9071, "accepted": false, "reach": 1.383}
+{"id": "receiptbench_3_FlightItinerary_791", "field": "seller", "value": "TRAVUNITED OF INDIA PRIVATE LIMITED", "truth": ["Air India Express"], "score": 0.9071, "accepted": false, "reach": 1.364}
+{"id": "receiptbench_2_FuelFee_109", "field": "seller", "value": "IndianOil", "truth": ["ASHOK AUTOMOBILES"], "score": 0.905, "accepted": false, "reach": 1.394}
+{"id": "cord_test_57", "field": "total", "value": ".42,000", "truth": [], "score": 0.9038, "accepted": false, "reach": 1.351}
+{"id": "receiptbench_3_FlightItinerary_662", "field": "seller", "value": "MakeMyTrip (India) Private Limited", "truth": ["goibibo"], "score": 0.9024, "accepted": false, "reach": 1.405}
+{"id": "vrdu_42d9bc09-e82c-c5e9-c59e-117a9618b38e", "field": "property", "value": "WICU", "truth": ["WICU-DT1"], "score": 0.9019, "accepted": false, "reach": 0.94}
+{"id": "vrdu_66806741-1e96-8a57-e8fb-9a33b0b22a11", "field": "property", "value": "WSIL", "truth": ["WSIL-TV"], "score": 0.9013, "accepted": false, "reach": 0.975}
+{"id": "receiptbench_3_BusTicket_90", "field": "tax_no", "value": "113896072", "truth": [], "score": 0.9, "accepted": false, "reach": 0.252}
+{"id": "cord_test_24", "field": "cash", "value": "118.000", "truth": [], "score": 0.8998, "accepted": false, "reach": 1.37}
+{"id": "receiptbench_3_FlightItinerary_466", "field": "invoice_no", "value": "241201350452", "truth": ["0983423767284"], "score": 0.8991, "accepted": false, "reach": 1.19}
+{"id": "vrdu_a92d2419-a484-64a7-b0e7-960e1f8641b0", "field": "advertiser", "value": "John Cowan for Congress-R (136024)", "truth": ["John Cowan for Congress-R (135024)"], "score": 0.8986, "accepted": false, "reach": 1.375}
+{"id": "cord_test_49", "field": "cash", "value": "30,000", "truth": ["50,000"], "score": 0.8982, "accepted": false, "reach": 0.189}
+{"id": "receiptbench_3_TaxiTicket_427", "field": "seller", "value": "SAMI TRAVELS", "truth": ["GeM Government e Marketplace"], "score": 0.8974, "accepted": false, "reach": 1.012}
+{"id": "receiptbench_3_TrainTicket_148", "field": "seller", "value": "OMER TOURS AND TRAVELS", "truth": ["OMER TRAVELS"], "score": 0.8963, "accepted": false, "reach": 1.403}
+{"id": "vrdu_f9889d44-900c-57fd-ec6d-c0e9b75f465f", "field": "advertiser", "value": "Iowa Forward (131756)", "truth": ["lowa Forward (131756)"], "score": 0.8957, "accepted": false, "reach": 1.389}
+{"id": "receiptbench_3_DiningPurchaseTicket_1034", "field": "seller", "value": "Devyani Food Street Pvt.Ltd", "truth": ["Devayani Food Street Pvt.Ltd"], "score": 0.8952, "accepted": false, "reach": 1.442}
+{"id": "vrdu_97ea6a67-cc97-803b-a2f0-b5e485517bb0", "field": "flight_from", "value": "04/27/20", "truth": ["04/29/20"], "score": 0.8946, "accepted": false, "reach": 0.692}
+{"id": "cord_test_55", "field": "cash", "value": "54,000", "truth": [], "score": 0.8941, "accepted": false, "reach": 0.768}
+{"id": "receiptbench_3_TaxiTicket_849", "field": "tax_no", "value": "07AAHCG6286C1ZJ", "truth": ["07AAHCC6286C1ZJ"], "score": 0.8935, "accepted": false, "reach": 1.317}
+{"id": "receiptbench_2_FuelFee_111", "field": "seller", "value": "GURUPRASAD SERVICES", "truth": ["Indian Oil"], "score": 0.8931, "accepted": false, "reach": 1.411}
+{"id": "receiptbench_3_FlightItinerary_714", "field": "invoice_no", "value": "231116376150", "truth": ["Z54V6R"], "score": 0.8909, "accepted": false, "reach": 1.267}
+{"id": "receiptbench_2_FuelFee_22", "field": "tax_no", "value": "27AADFN6204A1ZU", "truth": ["27120299321.V.2006"], "score": 0.8904, "accepted": false, "reach": 1.42}
+{"id": "receiptbench_3_TaxiTicket_626", "field": "seller", "value": "EASY CARS", "truth": ["EASY CABS"], "score": 0.8895, "accepted": false, "reach": 0.938}
+{"id": "cord_test_91", "field": "subtotal", "value": "21,000", "truth": [], "score": 0.8895, "accepted": false, "reach": 1.407}
+{"id": "receiptbench_2_TollFee_12", "field": "seller", "value": "Maharashtra State Yashwantrao Chavan Expressway", "truth": ["KHALAPUR TOLL PLAZA"], "score": 0.8894, "accepted": false, "reach": 1.422}
+{"id": "receiptbench_3_FlightItinerary_580", "field": "trip_date", "value": "25 Feb", "truth": ["25 Feb 2025"], "score": 0.889, "accepted": false, "reach": 0.555}
+{"id": "receiptbench_2_HotelBill_290", "field": "invoice_no", "value": "0084431458", "truth": ["HDAR000029216765"], "score": 0.8884, "accepted": false, "reach": 1.427}
+{"id": "receiptbench_1_PurchaseTicket_879", "field": "invoice_no", "value": "142", "truth": ["1954"], "score": 0.888, "accepted": false, "reach": 0.721}
+{"id": "sroie_X51007846355", "field": "date", "value": "17/06/2016", "truth": ["17/06/2018"], "score": 0.8852, "accepted": false, "reach": 1.42}
+{"id": "receiptbench_3_TaxiTicket_874", "field": "seller", "value": "rapid", "truth": ["rapido"], "score": 0.8851, "accepted": false, "reach": 1.442}
+{"id": "receiptbench_3_FlightItinerary_428", "field": "seller", "value": "One97 Communications Limited", "truth": ["Paytm Flights"], "score": 0.8832, "accepted": false, "reach": 1.495}
+{"id": "receiptbench_1_PurchaseTicket_779", "field": "total", "value": "Rs1,971.11", "truth": ["1,971.00"], "score": 0.8827, "accepted": false, "reach": 1.5}
+{"id": "receiptbench_1_DiningTicket_34", "field": "seller", "value": "DOS BY TRES", "truth": ["TRES Unit of T.K Hospitality L.L.P."], "score": 0.8822, "accepted": false, "reach": 1.453}
+{"id": "receiptbench_3_FlightItinerary_978", "field": "invoice_no", "value": "16404200", "truth": ["0983423312128"], "score": 0.8814, "accepted": false, "reach": 1.502}
+{"id": "receiptbench_3_BusTicket_86", "field": "seller", "value": "Assam State Transport Corporation (ASTC)", "truth": ["redBus"], "score": 0.8814, "accepted": false, "reach": 1.457}
+{"id": "sroie_X51007846360", "field": "company", "value": "IKEA Tebrau", "truth": ["IKANO HANDEL SDN BHD"], "score": 0.8809, "accepted": false, "reach": 1.426}
+{"id": "receiptbench_3_FlightItinerary_676", "field": "invoice_no", "value": "240514611444", "truth": ["JVLG6V"], "score": 0.8808, "accepted": false, "reach": 1.131}
+{"id": "receiptbench_3_TrainTicket_155", "field": "seller", "value": "OMER TOURS AND TRAVELS", "truth": ["OMER TRAVELS"], "score": 0.8808, "accepted": false, "reach": 1.463}
+{"id": "receiptbench_3_TrainTicket_151", "field": "seller", "value": "OMER TOURS AND TRAVELS", "truth": ["IRCTC"], "score": 0.8802, "accepted": false, "reach": 1.467}
+{"id": "receiptbench_3_FlightItinerary_412", "field": "invoice_no", "value": "251002245420", "truth": ["O53HQP"], "score": 0.8793, "accepted": false, "reach": 1.209}
+{"id": "receiptbench_2_TollFee_32", "field": "seller", "value": "SKYLARK INFRA ENGINEERING PVT. L", "truth": ["N.H.A.I."], "score": 0.8792, "accepted": false, "reach": 1.475}
+{"id": "vrdu_a92d2419-a484-64a7-b0e7-960e1f8641b0", "field": "product", "value": "POLITICAL CANDIDATE (ns) (1186)", "truth": ["POLITICAL CANDIDATE (ns) (1185)"], "score": 0.8777, "accepted": false, "reach": 1.295}
+{"id": "receiptbench_2_FuelFee_83", "field": "invoice_no", "value": "I5847", "truth": ["15847"], "score": 0.8764, "accepted": false, "reach": 1.094}
+{"id": "vrdu_416441-collect-files-72300-political-file-2012-non", "field": "property", "value": "WHNS", "truth": ["WHNS-TV"], "score": 0.8751, "accepted": false, "reach": 0.974}
+{"id": "receiptbench_2_SubwayTicket_122", "field": "invoice_no", "value": "EFO-81", "truth": ["698825608366443808"], "score": 0.8728, "accepted": false, "reach": 1.1}
+{"id": "receiptbench_2_PurchaseTicket_10", "field": "seller", "value": "Office DEPOT OfficeMax", "truth": ["Metro Railway Kolkata"], "score": 0.8724, "accepted": false, "reach": 1.492}
+{"id": "cord_test_8", "field": "service", "value": "0", "truth": [], "score": 0.8718, "accepted": false, "reach": 0.868}
+{"id": "receiptbench_3_TrainTicket_73", "field": "seller", "value": "LE TRAVENUES TECHNOLOGY LIMITED", "truth": ["IRCTC"], "score": 0.8713, "accepted": false, "reach": 1.495}
+{"id": "receiptbench_3_FlightItinerary_597", "field": "invoice_no", "value": "251019543164", "truth": ["LBP3KH"], "score": 0.8709, "accepted": false, "reach": 1.441}
+{"id": "receiptbench_1_DiningTicket_218", "field": "seller", "value": "POP TATES KORUM HALL", "truth": ["POP TATES KORUK MALL"], "score": 0.8704, "accepted": false, "reach": 1.55}
+{"id": "cord_test_71", "field": "tax", "value": "200200", "truth": [], "score": 0.8703, "accepted": false, "reach": 1.465}
+{"id": "cord_test_14", "field": "discount", "value": "100,000", "truth": [], "score": 0.8695, "accepted": false, "reach": 1.046}
+{"id": "receiptbench_3_TrainTicket_152", "field": "seller", "value": "OMER TOURS AND TRAVELS", "truth": ["OMER TRAVELS"], "score": 0.8685, "accepted": false, "reach": 1.503}
+{"id": "receiptbench_3_FlightItinerary_233", "field": "invoice_no", "value": "2012587964", "truth": ["02285103993374,02285103993375,02285103993376"], "score": 0.868, "accepted": false, "reach": 1.238}
+{"id": "receiptbench_3_FlightItinerary_948", "field": "seller", "value": "cleartrip", "truth": ["Air India Express"], "score": 0.8668, "accepted": false, "reach": 0.82}
+{"id": "receiptbench_3_TaxiTicket_851", "field": "tax_no", "value": "06AAHCG6286C1ZL", "truth": ["06AAHCC6286C1ZL"], "score": 0.8656, "accepted": false, "reach": 1.048}
+{"id": "receiptbench_3_BusTicket_98", "field": "seller", "value": "ANAND TRAVELS", "truth": ["redBus"], "score": 0.8656, "accepted": false, "reach": 1.521}
+{"id": "receiptbench_2_TollFee_50", "field": "seller", "value": "National Highways Authority Of India", "truth": ["Ranchor Infra Dev P Ltd"], "score": 0.8637, "accepted": false, "reach": 1.527}
+{"id": "sroie_X51006414532", "field": "company", "value": "The GeoVenture (Freedom Optimum Sdn Bhd)", "truth": ["FREEDOM OPTIMUM SDN BHD"], "score": 0.8618, "accepted": false, "reach": 1.328}
+{"id": "receiptbench_3_FlightItinerary_964", "field": "tax_no", "value": "06AADCM5146R1ZZ", "truth": ["06AAECK0086B1Z0"], "score": 0.8599, "accepted": false, "reach": 1.59}
+{"id": "receiptbench_1_DiningTicket_48", "field": "seller", "value": "The Park New Delhi", "truth": ["MIST"], "score": 0.8579, "accepted": false, "reach": 1.597}
+{"id": "receiptbench_1_PurchaseTicket_922", "field": "seller", "value": "EV00 EATERY AND PIZZERIA LLP", "truth": ["EVOO EATERY AND PIZZERIA LLP"], "score": 0.8578, "accepted": false, "reach": 1.537}
+{"id": "receiptbench_2_CarBusTicket_49", "field": "invoice_no", "value": "000009133", "truth": ["00009133"], "score": 0.8566, "accepted": false, "reach": 1.543}
+{"id": "vrdu_07bfa311-9fc7-c3d2-4e7a-94d7fd412599", "field": "advertiser", "value": "POL/ Martha McSally / R / US SEN / A2", "truth": ["POL/ Martha McSally / R / US SEN / AZ"], "score": 0.8562, "accepted": false, "reach": 1.342}
+{"id": "receiptbench_3_HotelBill_01", "field": "invoice_no", "value": "G06HL23100550856", "truth": ["G06HLZ3I00550856"], "score": 0.8556, "accepted": false, "reach": 1.549}
+{"id": "receiptbench_2_HotelBill_898", "field": "invoice_no", "value": "0024975246", "truth": ["HDAR000001994609"], "score": 0.8551, "accepted": false, "reach": 1.551}
+{"id": "receiptbench_3_FlightItinerary_948", "field": "invoice_no", "value": "250826565580", "truth": ["FC6JJE"], "score": 0.8548, "accepted": false, "reach": 1.348}
+{"id": "receiptbench_2_FuelFee_55", "field": "invoice_no", "value": "D2363", "truth": ["000000000491205"], "score": 0.8541, "accepted": false, "reach": 0.404}
+{"id": "sroie_X51006328967", "field": "address", "value": "LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR 03-8060 4233", "truth": ["LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR"], "score": 0.8536, "accepted": false, "reach": 1.303}
+{"id": "receiptbench_1_DiningTicket_23", "field": "seller", "value": "EV00 EATERY AND PIZZERIA LLP", "truth": ["EVOD EATERY AND PIZZERIA LLP"], "score": 0.8534, "accepted": false, "reach": 1.557}
+{"id": "receiptbench_3_FlightItinerary_1100", "field": "invoice_no", "value": "250103952738", "truth": ["KC9Y28"], "score": 0.8531, "accepted": false, "reach": 1.421}
+{"id": "receiptbench_3_HotelBill_05", "field": "invoice_no", "value": "1000000082128160", "truth": ["100000082128160"], "score": 0.8509, "accepted": false, "reach": 1.612}
+{"id": "receiptbench_3_DigitalProductPurchase_01", "field": "seller", "value": "INFINITI RETAIL LIMITED TRADING as CROMA", "truth": ["croma"], "score": 0.8505, "accepted": false, "reach": 1.617}
+{"id": "sroie_X51006334742", "field": "address", "value": "Lot L1-4 Star Avenue Mall Jalan Zuhai U5/179 Seksyen U5 Pusat Komersial Arena Bintang 40150 Shah Alam, Selangor", "truth": ["LOT L1-4 STAR AVENUE MALL JALAN ZUHAL U5/179 SEKSYEN U5 PUSAT KOMERSIAL ARENA BINTANG 40150 SHAH ALAM, SELANGOR"], "score": 0.8499, "accepted": false, "reach": 1.514}
+{"id": "receiptbench_2_HotelBill_509", "field": "total", "value": "2952.14", "truth": ["3,220.00"], "score": 0.8492, "accepted": false, "reach": 1.621}
+{"id": "sroie_X51005568894", "field": "company", "value": "VIVOPAC MARKETING SDN BHD (1070687-M)", "truth": ["VIVOPAC MARKETING SDN BHD"], "score": 0.8449, "accepted": false, "reach": 1.469}
+{"id": "receiptbench_3_TaxiTicket_942", "field": "seller", "value": "Ola Rentals", "truth": ["ANI Technologies Private Limited"], "score": 0.8445, "accepted": false, "reach": 1.585}
+{"id": "vrdu_415820-collect-files-46979-political-file-2012-non", "field": "product", "value": "PRIORITIES USA ACTION", "truth": ["PRIORITIES USA ACTI("], "score": 0.8445, "accepted": false, "reach": 1.49}
+{"id": "receiptbench_3_FlightItinerary_326", "field": "invoice_no", "value": "FF2010079046541", "truth": ["376233325"], "score": 0.844, "accepted": false, "reach": 1.46}
+{"id": "receiptbench_3_FlightItinerary_190", "field": "tax_no", "value": "09AAAC04007A1Z3", "truth": [], "score": 0.8439, "accepted": false, "reach": 1.631}
+{"id": "sroie_X51005568895", "field": "company", "value": "VIVOPAC MARKETING SDN BHD (1070687-M)", "truth": ["VIVOPAC MARKETING SDN BHD"], "score": 0.8438, "accepted": false, "reach": 1.337}
+{"id": "cord_test_92", "field": "subtotal", "value": "240.000", "truth": [], "score": 0.8431, "accepted": false, "reach": 1.532}
+{"id": "receiptbench_3_TaxiTicket_146", "field": "invoice_no", "value": "M06CR25100327095", "truth": ["M06CR25I00327095"], "score": 0.842, "accepted": false, "reach": 1.136}
+{"id": "receiptbench_3_TrainTicket_119", "field": "seller", "value": "Indian Railways New Delhi", "truth": ["Indian Railways", "IRCTC"], "score": 0.8419, "accepted": false, "reach": 1.597}
+{"id": "receiptbench_3_BusTicket_85", "field": "invoice_no", "value": "OKDFT8", "truth": ["70130994-822394"], "score": 0.8414, "accepted": false, "reach": 0.292}
+{"id": "receiptbench_2_FuelFee_34", "field": "seller", "value": "ALOK TRADING COMPNY", "truth": ["IndianOil"], "score": 0.8409, "accepted": false, "reach": 1.306}
+{"id": "sroie_X51005447844", "field": "company", "value": "RESTAURANT JIAWEI", "truth": ["RESTAURANT JIAWEI JIAWEI HOUSE"], "score": 0.8409, "accepted": false, "reach": 1.435}
+{"id": "receiptbench_2_FuelFee_54", "field": "seller", "value": "IndianOil", "truth": ["Leo Filling Station"], "score": 0.8388, "accepted": false, "reach": 1.61}
+{"id": "receiptbench_2_FlightTicket_592", "field": "seller", "value": "HappyFares", "truth": ["Akasa Air"], "score": 0.8374, "accepted": false, "reach": 0.714}
+{"id": "sroie_X51007231364", "field": "date", "value": "26/05/2016", "truth": ["26/05/2018"], "score": 0.837, "accepted": false, "reach": 1.541}
+{"id": "receiptbench_3_BusTicket_38", "field": "seller", "value": "paytm travel", "truth": ["Pawan Travels Balaghat", "paym travel"], "score": 0.8363, "accepted": false, "reach": 1.002}
+{"id": "cord_test_5", "field": "service", "value": "1.00", "truth": [], "score": 0.8362, "accepted": false, "reach": 1.545}
+{"id": "receiptbench_3_HotelBill_03", "field": "invoice_no", "value": "M05HL25112469386", "truth": ["M05HL25I12469386"], "score": 0.8289, "accepted": false, "reach": 0.563}
+{"id": "receiptbench_2_HotelBill_299", "field": "seller", "value": "ibiboGroup Private Limited", "truth": ["Hotel Archit"], "score": 0.8287, "accepted": false, "reach": 1.65}
+{"id": "receiptbench_3_TaxiTicket_25", "field": "tax_no", "value": "AACCV3807BST001", "truth": [], "score": 0.8279, "accepted": false, "reach": 0.527}
+{"id": "receiptbench_3_FlightItinerary_166", "field": "date", "value": "Sat, 05 JUNE 2025", "truth": ["05 July 2025"], "score": 0.8277, "accepted": false, "reach": 1.63}
+{"id": "receiptbench_3_FlightItinerary_992", "field": "invoice_no", "value": "25042334664", "truth": ["S1M1NI D38ZDS"], "score": 0.8261, "accepted": false, "reach": 1.401}
+{"id": "receiptbench_3_HotelBill_22", "field": "tax_no", "value": "44KQNSQ4148W1Z7", "truth": ["33DGHP57897P1Z4"], "score": 0.8254, "accepted": false, "reach": 1.687}
+{"id": "receiptbench_2_TollFee_01", "field": "seller", "value": "National Highway Authority Of India. IRB TCBOT Tollways Pvt.Ltd.", "truth": ["Karjeevanhally Plaza"], "score": 0.8254, "accepted": false, "reach": 1.639}
+{"id": "receiptbench_3_BusTicket_30", "field": "invoice_no", "value": "24175037470", "truth": ["TS241006013546339738HWNB"], "score": 0.8251, "accepted": false, "reach": 1.689}
+{"id": "receiptbench_3_FlightItinerary_706", "field": "tax_no", "value": "29AAACS5269A1ZF/33AAACS5269A1ZQ", "truth": [], "score": 0.8244, "accepted": false, "reach": 1.004}
+{"id": "receiptbench_3_FlightItinerary_447", "field": "invoice_no", "value": "G06AI26103693222", "truth": ["G06AI26I03693222"], "score": 0.8238, "accepted": false, "reach": 1.696}
+{"id": "receiptbench_3_FlightItinerary_494", "field": "invoice_no", "value": "RW01CK1767", "truth": ["RW01CK17671-1"], "score": 0.8226, "accepted": false, "reach": 1.578}
+{"id": "receiptbench_3_FlightItinerary_992", "field": "seller", "value": "cleartrip", "truth": ["Air India Express"], "score": 0.822, "accepted": false, "reach": 0.66}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "flight_to", "value": "3/28/20", "truth": ["03/29/20"], "score": 0.8219, "accepted": false, "reach": 1.517}
+{"id": "receiptbench_3_BusTicket_71", "field": "invoice_no", "value": "M06BS26105325032", "truth": ["M06BS26I05325032"], "score": 0.8218, "accepted": false, "reach": 1.7}
+{"id": "receiptbench_3_TrainTicket_109", "field": "seller", "value": "Indian Railways New Delhi", "truth": ["Indian Railways", "IRCTC"], "score": 0.8216, "accepted": false, "reach": 1.654}
+{"id": "sroie_X51005568892", "field": "address", "value": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, EELANGOR", "truth": ["NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, BELANGOR"], "score": 0.8214, "accepted": false, "reach": 1.361}
+{"id": "receiptbench_3_FlightItinerary_07", "field": "seller", "value": "Go Airlines (India) Ltd.", "truth": ["GoAir"], "score": 0.8213, "accepted": false, "reach": 1.656}
+{"id": "vrdu_5d8fb479-8a50-0bd7-467a-9491fd80fa60", "field": "advertiser", "value": "Williams/Democrat/Governor", "truth": ["Williams/Democrat/Govenor"], "score": 0.8212, "accepted": false, "reach": 1.57}
+{"id": "receiptbench_1_DiningTicket_28", "field": "seller", "value": "Nahabelly", "truth": ["Mahabelly"], "score": 0.8212, "accepted": false, "reach": 1.703}
+{"id": "receiptbench_3_FlightItinerary_675", "field": "invoice_no", "value": "250206794952", "truth": ["J882PA"], "score": 0.8204, "accepted": false, "reach": 1.282}
+{"id": "sroie_X51006619507", "field": "address", "value": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39,47400 Petaling Jaya Selangor", "truth": ["NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR"], "score": 0.8195, "accepted": false, "reach": 1.105}
+{"id": "receiptbench_3_DiningPurchaseTicket_17", "field": "total", "value": "992.42", "truth": ["992.00"], "score": 0.8191, "accepted": false, "reach": 1.66}
+{"id": "receiptbench_3_TaxiTicket_297", "field": "seller", "value": "MAKEMYTRIP (INDIA) PRIVATE LIMITED", "truth": ["Wise Travel India Private Limited"], "score": 0.8183, "accepted": false, "reach": 1.648}
+{"id": "receiptbench_2_HotelBill_295", "field": "seller", "value": "FabHotels", "truth": ["FabHotel Prime Royal Castle"], "score": 0.8174, "accepted": false, "reach": 1.001}
+{"id": "receiptbench_2_HotelBill_288", "field": "seller", "value": "yatra.com", "truth": ["Hotel Ambrosia Sarovar Protico"], "score": 0.817, "accepted": false, "reach": 1.449}
+{"id": "receiptbench_3_FlightItinerary_675", "field": "seller", "value": "cleartrip", "truth": ["Air India Express"], "score": 0.8165, "accepted": false, "reach": 0.991}
+{"id": "receiptbench_3_FlightItinerary_326", "field": "total", "value": "3720", "truth": ["3570"], "score": 0.8158, "accepted": false, "reach": 1.67}
+{"id": "vrdu_6d885030-9db6-64c0-1601-3e0ce1525b6c", "field": "property", "value": "KDTV", "truth": ["Univision Receivables Co LLC"], "score": 0.8144, "accepted": false, "reach": 1.496}
+{"id": "receiptbench_2_HotelBill_844", "field": "tax_no", "value": "29AAACZ7344R1ZD", "truth": ["29AADCM5146R1ZR"], "score": 0.8141, "accepted": false, "reach": 1.723}
+{"id": "receiptbench_3_FlightItinerary_791", "field": "invoice_no", "value": "RW23CL1131", "truth": ["RW23CL113111"], "score": 0.8108, "accepted": false, "reach": 1.4}
+{"id": "receiptbench_3_BusTicket_99", "field": "seller", "value": "Shivbaba Tours and Travels", "truth": ["redBus"], "score": 0.8102, "accepted": false, "reach": 1.679}
+{"id": "sroie_X51005745298", "field": "company", "value": "99 SPEED MART S/B (519537-X)", "truth": ["99 SPEED MART S/B"], "score": 0.8086, "accepted": false, "reach": 0.82}
+{"id": "receiptbench_3_TaxiTicket_81", "field": "seller", "value": "ANI Technologies Private Limited", "truth": ["Ola Prime Sedan"], "score": 0.8073, "accepted": false, "reach": 1.599}
+{"id": "receiptbench_3_FlightItinerary_1100", "field": "seller", "value": "cleartrip", "truth": ["Air India Express"], "score": 0.8069, "accepted": false, "reach": 0.87}
+{"id": "receiptbench_3_FlightItinerary_769", "field": "invoice_no", "value": "250429908034", "truth": ["N22CTV"], "score": 0.8063, "accepted": false, "reach": 1.686}
+{"id": "sroie_X51006311714", "field": "address", "value": "NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5", "truth": ["SOLARIS MOUNT KIARA NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5"], "score": 0.8061, "accepted": false, "reach": 1.571}
+{"id": "receiptbench_2_HotelBill_627", "field": "tax_no", "value": "37AAACV7371C1ZC", "truth": ["FM0560BIL0017145"], "score": 0.8045, "accepted": false, "reach": 1.691}
+{"id": "sroie_X51006414600", "field": "company", "value": "AEON CO. (M) BHD", "truth": ["AEON CO. (M) SDN BHD"], "score": 0.8024, "accepted": false, "reach": 1.405}
+{"id": "receiptbench_3_TaxiTicket_533", "field": "seller", "value": "ANI Technologies Private Limited", "truth": ["ANL Technologies Private Limited"], "score": 0.8022, "accepted": false, "reach": 1.557}
+{"id": "receiptbench_2_TrainTicket_112", "field": "seller", "value": "Indian Railways New Delhi", "truth": ["Electronic Reservation Slip(ERS"], "score": 0.802, "accepted": false, "reach": 1.699}
+{"id": "receiptbench_3_FlightItinerary_821", "field": "seller", "value": "cleartrip", "truth": ["Air India"], "score": 0.7998, "accepted": false, "reach": 0.928}
+{"id": "receiptbench_2_HotelBill_701", "field": "tax_no", "value": "27AAJCS4306F1ZG", "truth": ["27AA0CA7042D1ZQ"], "score": 0.7982, "accepted": false, "reach": 1.709}
+{"id": "receiptbench_3_FlightItinerary_528", "field": "trip_date", "value": "02 Jul", "truth": ["02 Jul 2025"], "score": 0.7971, "accepted": false, "reach": 0.523}
+{"id": "vrdu_f9889d44-900c-57fd-ec6d-c0e9b75f465f", "field": "property", "value": "Des Moines (KDSM)", "truth": ["REMIT TO Sinclair Broadcast c/o KDSM"], "score": 0.7955, "accepted": false, "reach": 1.536}
+{"id": "receiptbench_3_FlightItinerary_353", "field": "invoice_no", "value": "B10FB69HPL", "truth": ["VY9WPF9DI0", "VY9WPF9DI1", "VY9WPF9DI2", "VY9WPF9DI3"], "score": 0.7939, "accepted": false, "reach": 0.896}
+{"id": "receiptbench_3_TrainTicket_68", "field": "seller", "value": "LE TRAVENUES TECHNOLOGY LIMITED", "truth": ["Indian Railway", "IRCTC"], "score": 0.7929, "accepted": false, "reach": 1.718}
+{"id": "receiptbench_2_HotelBill_292", "field": "tax_no", "value": "27AABCB5730G1ZX", "truth": ["27ABFM5683R1Z9"], "score": 0.7923, "accepted": false, "reach": 1.719}
+{"id": "receiptbench_3_FlightItinerary_380", "field": "seller", "value": "cleartrip", "truth": ["Air India"], "score": 0.7917, "accepted": false, "reach": 0.908}
+{"id": "receiptbench_2_FuelFee_105", "field": "seller", "value": "IndianOil CITY FUEL CENTER JP WISH TOWN SECTOR-133,NOIDA", "truth": ["CITY FUEL CENTER"], "score": 0.7914, "accepted": false, "reach": 1.775}
+{"id": "receiptbench_3_TrainTicket_111", "field": "invoice_no", "value": "PS2365264891111", "truth": ["PS23652648911111"], "score": 0.7902, "accepted": false, "reach": 1.722}
+{"id": "cord_test_33", "field": "discount", "value": "-67,000", "truth": [], "score": 0.7896, "accepted": false, "reach": 1.249}
+{"id": "receiptbench_3_FlightItinerary_166", "field": "trip_date", "value": "Sat, 05 JUNE 2025", "truth": ["Sat, 05 July 2025"], "score": 0.7891, "accepted": false, "reach": 1.724}
+{"id": "vrdu_34e3acdc-2c6b-1d50-ebc1-973d2ff6ca09", "field": "property", "value": "KESE", "truth": ["Telemundo3 KESE35/KECY-DT 9.4 (KESE)"], "score": 0.7888, "accepted": false, "reach": 1.607}
+{"id": "cord_test_21", "field": "service", "value": "Rp3.000", "truth": [], "score": 0.7885, "accepted": false, "reach": 0.942}
+{"id": "receiptbench_1_DiningTicket_66", "field": "seller", "value": "ITC HOTEL", "truth": ["ITC MAURYA"], "score": 0.7869, "accepted": false, "reach": 1.247}
+{"id": "receiptbench_3_BusTicket_104", "field": "seller", "value": "LION Travels", "truth": ["redBus"], "score": 0.7857, "accepted": false, "reach": 1.732}
+{"id": "receiptbench_2_CarBusTicket_20", "field": "seller", "value": "Madurai Radha Travels", "truth": ["India-Chennai"], "score": 0.7852, "accepted": false, "reach": 1.733}
+{"id": "receiptbench_3_FlightItinerary_543", "field": "invoice_no", "value": "NF21174267641788", "truth": ["Z649TD"], "score": 0.7835, "accepted": false, "reach": 1.736}
+{"id": "receiptbench_1_PurchaseTicket_49", "field": "seller", "value": "ITC HOTEL", "truth": ["ITC Maurya"], "score": 0.7823, "accepted": false, "reach": 0.952}
+{"id": "receiptbench_3_FlightItinerary_168", "field": "invoice_no", "value": "IF250720402134", "truth": ["0982867352494"], "score": 0.7822, "accepted": false, "reach": 0.806}
+{"id": "receiptbench_3_TaxiTicket_446", "field": "total", "value": "276.01", "truth": ["2572.01"], "score": 0.7818, "accepted": false, "reach": 1.74}
+{"id": "receiptbench_3_FlightItinerary_479", "field": "seller", "value": "Go Airlines (India) Ltd.", "truth": ["Go Air"], "score": 0.7806, "accepted": false, "reach": 1.795}
+{"id": "sroie_X51006857126", "field": "address", "value": "69G, JALAN SS21/80, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR.", "truth": ["69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR."], "score": 0.7791, "accepted": false, "reach": 1.492}
+{"id": "receiptbench_3_FlightItinerary_412", "field": "seller", "value": "cleartrip", "truth": ["IndiGo"], "score": 0.7772, "accepted": false, "reach": 1.052}
+{"id": "receiptbench_2_InternetFee_30", "field": "seller", "value": "JUWERIYAH NETWORKS PVT.LTD.", "truth": ["JUWERIAH NETWORKS PVT.LTD."], "score": 0.7768, "accepted": false, "reach": 1.747}
+{"id": "vrdu_1291762d-c6ac-1154-8ea5-b4e15468ab8f", "field": "property", "value": "Salt Lake City (KUTV)", "truth": ["KUTV"], "score": 0.7767, "accepted": false, "reach": 1.367}
+{"id": "receiptbench_2_HotelBill_237", "field": "total", "value": "40053.00", "truth": [], "score": 0.776, "accepted": false, "reach": 1.733}
+{"id": "receiptbench_2_HotelBill_898", "field": "seller", "value": "goibibo", "truth": ["Hotel Sai Miracle"], "score": 0.7726, "accepted": false, "reach": 1.271}
+{"id": "receiptbench_2_HotelBill_819", "field": "invoice_no", "value": "LIL02-1658", "truth": ["LIL02-1858"], "score": 0.7709, "accepted": false, "reach": 1.26}
+{"id": "receiptbench_3_BusTicket_26", "field": "invoice_no", "value": "101970411", "truth": ["9416401013"], "score": 0.7703, "accepted": false, "reach": 1.813}
+{"id": "receiptbench_2_FuelFee_101", "field": "total", "value": "0009981193.040", "truth": ["929.37"], "score": 0.7695, "accepted": false, "reach": 1.757}
+{"id": "vrdu_6d6cea51-8199-a297-5c73-87608b4cebb0", "field": "property", "value": "Chattanooga (ETVC)", "truth": ["ETVC"], "score": 0.7684, "accepted": false, "reach": 1.629}
+{"id": "receiptbench_3_FlightItinerary_696", "field": "seller", "value": "INTERGLOBE AVIATION LTD.(INDIGO)", "truth": ["IndiGo"], "score": 0.7678, "accepted": false, "reach": 1.759}
+{"id": "receiptbench_3_FlightItinerary_503", "field": "trip_date", "value": "29 Jul", "truth": ["29 Jul 2025"], "score": 0.7654, "accepted": false, "reach": 0.677}
+{"id": "receiptbench_3_FlightItinerary_816", "field": "seller", "value": "make my trip", "truth": ["IndiGo"], "score": 0.7616, "accepted": false, "reach": 1.461}
+{"id": "receiptbench_3_TaxiTicket_297", "field": "invoice_no", "value": "M06CR26100222513", "truth": ["M06CR26I00222513"], "score": 0.7609, "accepted": false, "reach": 1.831}
+{"id": "receiptbench_3_FlightItinerary_696", "field": "invoice_no", "value": "023630273517", "truth": ["S96NRI"], "score": 0.7605, "accepted": false, "reach": 1.581}
+{"id": "receiptbench_3_FlightItinerary_495", "field": "invoice_no", "value": "TJ1010108471888", "truth": ["W51K4A"], "score": 0.7605, "accepted": false, "reach": 1.771}
+{"id": "vrdu_d49f6141-1d25-745e-f566-51351944f320", "field": "property", "value": "Charleston SC (WCIV)", "truth": ["REMIT TO Sinclair Broadcast c/o WCIV"], "score": 0.7601, "accepted": false, "reach": 1.558}
+{"id": "receiptbench_2_HotelBill_615", "field": "tax_no", "value": "GSTIN-27AADCG7459F1ZE", "truth": ["0717MEX00085UN9"], "score": 0.7597, "accepted": false, "reach": 1.758}
+{"id": "receiptbench_3_TaxiTicket_853", "field": "total", "value": "₹ 617.0", "truth": ["618.00"], "score": 0.7596, "accepted": false, "reach": 1.833}
+{"id": "receiptbench_2_CarBusTicket_31", "field": "seller", "value": "Rathimeena Travels A", "truth": ["Rahimsenra Travels A"], "score": 0.7585, "accepted": false, "reach": 1.774}
+{"id": "receiptbench_3_FlightItinerary_460", "field": "tax_no", "value": "14399965", "truth": [], "score": 0.7568, "accepted": false, "reach": 0.416}
+{"id": "receiptbench_3_BusTicket_87", "field": "seller", "value": "Roadlink India Travels", "truth": ["redBus"], "score": 0.7548, "accepted": false, "reach": 1.778}
+{"id": "receiptbench_3_BusTicket_27", "field": "invoice_no", "value": "11557", "truth": ["8097413653"], "score": 0.7507, "accepted": false, "reach": 1.765}
+{"id": "receiptbench_3_FlightItinerary_382", "field": "invoice_no", "value": "G06AI26102675950", "truth": ["G06AI26I02675950"], "score": 0.7504, "accepted": false, "reach": 1.849}
+{"id": "receiptbench_2_FuelFee_08", "field": "seller", "value": "K.K.RAJEEV FUELS", "truth": ["IndianOil"], "score": 0.7503, "accepted": false, "reach": 1.787}
+{"id": "receiptbench_3_FlightItinerary_590", "field": "trip_date", "value": "02 Oct", "truth": ["02 Oct 2024"], "score": 0.7483, "accepted": false, "reach": 0.43}
+{"id": "receiptbench_3_BusTicket_111", "field": "seller", "value": "redBus", "truth": ["Lucky travels (lucky kitta),Gmail"], "score": 0.7483, "accepted": false, "reach": 1.204}
+{"id": "receiptbench_2_FuelFee_29", "field": "tax_no", "value": "888888888888888888888888", "truth": ["8888888888888888888"], "score": 0.7482, "accepted": false, "reach": 1.854}
+{"id": "receiptbench_3_FlightItinerary_550", "field": "tax_no", "value": "14095291", "truth": [], "score": 0.7469, "accepted": false, "reach": 0.444}
+{"id": "receiptbench_3_FlightItinerary_964", "field": "invoice_no", "value": "M06AI23115418927", "truth": ["M06AI23I15418927"], "score": 0.7465, "accepted": false, "reach": 1.631}
+{"id": "receiptbench_2_HotelBill_152", "field": "invoice_no", "value": "5572", "truth": ["19929"], "score": 0.7462, "accepted": false, "reach": 1.793}
+{"id": "receiptbench_2_HotelBill_485", "field": "date", "value": "24/03/22", "truth": ["26/03/22"], "score": 0.7458, "accepted": false, "reach": 1.443}
+{"id": "receiptbench_2_HotelBill_443", "field": "tax_no", "value": "23AABFH6030L1ZN", "truth": ["2B854001136"], "score": 0.7435, "accepted": false, "reach": 1.867}
+{"id": "receiptbench_3_FlightItinerary_783", "field": "tax_no", "value": "27AAVCS9305A1Z5", "truth": ["56KJASB6794N1ZA"], "score": 0.7431, "accepted": false, "reach": 1.869}
+{"id": "sroie_X51005447844", "field": "address", "value": "13, JLN IASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL", "truth": ["13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI"], "score": 0.7429, "accepted": false, "reach": 1.517}
+{"id": "receiptbench_3_BusTicket_26", "field": "seller", "value": "Shree Ramkrupa Travels", "truth": ["paytm BUS"], "score": 0.7428, "accepted": false, "reach": 1.871}
+{"id": "receiptbench_3_BusTicket_38", "field": "invoice_no", "value": "106067", "truth": ["TS250615210054623782ELXO"], "score": 0.7424, "accepted": false, "reach": 1.36}
+{"id": "receiptbench_3_TrainTicket_178", "field": "seller", "value": "Indian Railways New Delhi", "truth": ["Indian Railways"], "score": 0.7374, "accepted": false, "reach": 1.803}
+{"id": "sroie_X51005444044", "field": "company", "value": "99 SPEED MART S/B (519537-X)", "truth": ["99 SPEED MART S/B"], "score": 0.7355, "accepted": false, "reach": 1.064}
+{"id": "receiptbench_3_BusTicket_40", "field": "tax_no", "value": "223553465", "truth": [], "score": 0.7337, "accepted": false, "reach": 1.341}
+{"id": "receiptbench_3_FlightItinerary_518", "field": "trip_date", "value": "19 Jan", "truth": ["19 Jan 2025"], "score": 0.7337, "accepted": false, "reach": 0.523}
+{"id": "cord_test_21", "field": "subtotal", "value": "Rp35.000", "truth": [], "score": 0.7317, "accepted": false, "reach": 1.669}
+{"id": "receiptbench_3_FlightItinerary_87", "field": "total", "value": "₹4703", "truth": ["4303"], "score": 0.7312, "accepted": false, "reach": 1.345}
+{"id": "receiptbench_2_HotelBill_298", "field": "invoice_no", "value": "M06HL23I07380614", "truth": ["M06H12107380614"], "score": 0.7304, "accepted": false, "reach": 1.262}
+{"id": "sroie_X51005746203", "field": "address", "value": "PASARAYA BORONG SUPER SEVEN NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buloh Seksyen U3 Shah Alam,40150", "truth": ["NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150"], "score": 0.73, "accepted": false, "reach": 1.541}
+{"id": "sroie_X51006619345", "field": "company", "value": "THE STORE (MALAYSIA) SDN. BHD. (8199-K)", "truth": ["THE STORE (MALAYSIA) SDN. BHD."], "score": 0.7298, "accepted": false, "reach": 1.201}
+{"id": "receiptbench_2_HotelBill_297", "field": "seller", "value": "FabHotels", "truth": ["Hotel Royal Castle Inn"], "score": 0.7287, "accepted": false, "reach": 1.215}
+{"id": "receiptbench_2_HotelBill_287", "field": "invoice_no", "value": "0055462209", "truth": ["HDAR000033631815"], "score": 0.7283, "accepted": false, "reach": 1.79}
+{"id": "receiptbench_3_FlightItinerary_816", "field": "invoice_no", "value": "NF785040049F82PD0680", "truth": ["GSRLMN"], "score": 0.7283, "accepted": false, "reach": 1.815}
+{"id": "receiptbench_3_FlightItinerary_854", "field": "invoice_no", "value": "R19AF3332", "truth": ["R19AF33321-1"], "score": 0.7256, "accepted": false, "reach": 1.458}
+{"id": "receiptbench_3_FlightItinerary_780", "field": "seller", "value": "CARATLANE", "truth": ["IndiGo"], "score": 0.7251, "accepted": false, "reach": 0.899}
+{"id": "receiptbench_3_TrainTicket_106", "field": "seller", "value": "Indian Railways", "truth": ["MakeMyTrip"], "score": 0.7244, "accepted": false, "reach": 1.903}
+{"id": "sroie_X51006554841", "field": "company", "value": "NSK TRADE CITY-SELAYANG (626470-P)", "truth": ["NSK TRADE CITY-SELAYANG"], "score": 0.7199, "accepted": false, "reach": 1.562}
+{"id": "receiptbench_3_FlightItinerary_69", "field": "seller", "value": "cleartrip", "truth": ["Air India"], "score": 0.7197, "accepted": false, "reach": 1.155}
+{"id": "sroie_X51005577191", "field": "address", "value": "NO. 42, JALAN PRS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR", "truth": ["NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR"], "score": 0.7184, "accepted": false, "reach": 1.3}
+{"id": "receiptbench_2_PostageFee_17", "field": "total", "value": "47.60", "truth": ["41.30"], "score": 0.7183, "accepted": false, "reach": 1.83}
+{"id": "sroie_X51005442334", "field": "address", "value": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor", "truth": ["12, JALAN TAMPOI 7/4,KAWASAN PARINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR"], "score": 0.7167, "accepted": false, "reach": 1.244}
+{"id": "receiptbench_3_BusTicket_109", "field": "total", "value": "Rs. 180", "truth": ["130"], "score": 0.7149, "accepted": false, "reach": 1.553}
+{"id": "receiptbench_1_PurchaseTicket_1493", "field": "seller", "value": "GIANT ICECREAM", "truth": ["GIANI ICECREAM"], "score": 0.7136, "accepted": false, "reach": 1.836}
+{"id": "receiptbench_2_DiningTicket_233", "field": "invoice_no", "value": "HQ34211", "truth": ["H034211"], "score": 0.7133, "accepted": false, "reach": 1.157}
+{"id": "receiptbench_3_BusTicket_101", "field": "seller", "value": "A1 Travels", "truth": ["redBus"], "score": 0.7132, "accepted": false, "reach": 1.294}
+{"id": "cord_test_40", "field": "subtotal", "value": "68,000", "truth": [], "score": 0.711, "accepted": false, "reach": 1.684}
+{"id": "receiptbench_3_BusTicket_85", "field": "seller", "value": "Supreme Travels", "truth": ["Paytm Bus Ticket"], "score": 0.7107, "accepted": false, "reach": 1.912}
+{"id": "vrdu_463900-kovr-afscme-d-issue-ord33778-fed-natl-invoice", "field": "flight_from", "value": "09/24/2012", "truth": ["09/25/2012-10"], "score": 0.7078, "accepted": false, "reach": 1.688}
+{"id": "vrdu_673c18b9-1a12-c5d3-d108-1e2d142225fd", "field": "product", "value": "ORDER", "truth": ["ORDR"], "score": 0.7072, "accepted": false, "reach": 0.922}
+{"id": "sroie_X51006388089", "field": "address", "value": "8, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR.", "truth": ["9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR."], "score": 0.7063, "accepted": false, "reach": 1.624}
+{"id": "sroie_X51007846321", "field": "date", "value": "05/06/2016", "truth": ["05/06/2018"], "score": 0.7053, "accepted": false, "reach": 1.692}
+{"id": "receiptbench_3_HotelBill_19", "field": "invoice_no", "value": "M06HL25108431295", "truth": ["M06HL25I08431295"], "score": 0.7012, "accepted": false, "reach": 1.613}
+{"id": "receiptbench_2_FuelFee_65", "field": "seller", "value": "AUTO WORKS INDIA", "truth": ["IndianOil"], "score": 0.6997, "accepted": false, "reach": 0.707}
+{"id": "receiptbench_3_BusTicket_25", "field": "seller", "value": "Patel Tours & Travels", "truth": ["Patel tm BUS"], "score": 0.6995, "accepted": false, "reach": 1.409}
+{"id": "receiptbench_3_BusTicket_33", "field": "invoice_no", "value": "3064864", "truth": ["24701509221"], "score": 0.699, "accepted": false, "reach": 1.924}
+{"id": "receiptbench_3_HotelBill_02", "field": "invoice_no", "value": "G06HL21101330354", "truth": ["G06HL21I01330354"], "score": 0.6977, "accepted": false, "reach": 1.703}
+{"id": "sroie_X51006857137", "field": "company", "value": "99 SPEED MART S/B (519537-X)", "truth": ["99 SPEED MART S/B"], "score": 0.6967, "accepted": false, "reach": 0.934}
+{"id": "receiptbench_1_DiningTicket_34", "field": "tax_no", "value": "07AAACW0629C2ZQ", "truth": ["07AACW0629C2ZQ"], "score": 0.6939, "accepted": false, "reach": 1.854}
+{"id": "cord_test_85", "field": "discount", "value": "20.000", "truth": [], "score": 0.6936, "accepted": false, "reach": 1.006}
+{"id": "sroie_X51006557208", "field": "address", "value": "1 of 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.", "truth": ["LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR."], "score": 0.6918, "accepted": false, "reach": 1.526}
+{"id": "receiptbench_2_HotelBill_141", "field": "date", "value": "19/10/2021", "truth": ["2021-10-20"], "score": 0.6896, "accepted": false, "reach": 1.857}
+{"id": "receiptbench_2_HotelBill_826", "field": "tax_no", "value": "57KQXSS9262D1ZI", "truth": ["57KQXSS9262NZ1ZU"], "score": 0.6856, "accepted": false, "reach": 1.859}
+{"id": "receiptbench_3_FlightItinerary_492", "field": "invoice_no", "value": "NF7ADK4771849269542", "truth": ["X5TJ3D"], "score": 0.6854, "accepted": false, "reach": 1.769}
+{"id": "receiptbench_3_TaxiTicket_696", "field": "tax_no", "value": "29AAFC D7582C1ZH", "truth": ["29AAFC7582C1ZH"], "score": 0.6824, "accepted": false, "reach": 1.783}
+{"id": "receiptbench_3_TaxiTicket_544", "field": "tax_no", "value": "HR55AM9894", "truth": [], "score": 0.6821, "accepted": false, "reach": 1.707}
+{"id": "receiptbench_1_DiningTicket_57", "field": "tax_no", "value": "27310853232", "truth": ["AAHCM1171GSD001"], "score": 0.6815, "accepted": false, "reach": 1.867}
+{"id": "receiptbench_2_HotelBill_295", "field": "invoice_no", "value": "6230O/2021/00747", "truth": ["623000/2021/00747"], "score": 0.6808, "accepted": false, "reach": 1.532}
+{"id": "cord_test_13", "field": "discount", "value": "46,636", "truth": [], "score": 0.6796, "accepted": false, "reach": 1.525}
+{"id": "receiptbench_2_HotelBill_627", "field": "seller", "value": "FORTUNE KENCES TIRUPATI", "truth": ["FRTUNE KENCES"], "score": 0.6792, "accepted": false, "reach": 1.727}
+{"id": "receiptbench_3_FlightItinerary_892", "field": "invoice_no", "value": "Y97GK", "truth": ["098-2102476554"], "score": 0.6769, "accepted": false, "reach": 1.15}
+{"id": "receiptbench_3_FlightItinerary_738", "field": "seller", "value": "BHARAMAN HOLIDAYS", "truth": ["BHRAMAN HOLIDAYS", "IndiGo"], "score": 0.6759, "accepted": false, "reach": 1.878}
+{"id": "receiptbench_3_BusTicket_37", "field": "invoice_no", "value": "TS250710100506750575IRRJ", "truth": ["25568470228"], "score": 0.6722, "accepted": false, "reach": 1.95}
+{"id": "vrdu_4a299a7d-62bb-0861-a4e2-70060c7f5fed", "field": "contract_num", "value": "WOC12389203 [00.00]", "truth": ["91395"], "score": 0.6711, "accepted": false, "reach": 1.463}
+{"id": "receiptbench_3_FlightItinerary_782", "field": "invoice_no", "value": "RW02E13705", "truth": ["RW02EI37051-1"], "score": 0.6691, "accepted": false, "reach": 1.951}
+{"id": "receiptbench_2_TaxiTicket_119", "field": "seller", "value": "HatchbackAC", "truth": ["Taxi For Sure"], "score": 0.6688, "accepted": false, "reach": 1.955}
+{"id": "receiptbench_3_FlightItinerary_730", "field": "seller", "value": "make my trip", "truth": ["AIR INDIA"], "score": 0.6657, "accepted": false, "reach": 1.889}
+{"id": "receiptbench_1_DiningTicket_39", "field": "seller", "value": "F-320 , 3rd Floor Ambience Mall Gurugram-122001", "truth": ["Ambience Mall"], "score": 0.6654, "accepted": false, "reach": 1.89}
+{"id": "receiptbench_4_MLFlightTicket_61", "field": "invoice_no", "value": "147 2865203987", "truth": ["47 2865203987"], "score": 0.6652, "accepted": false, "reach": 1.891}
+{"id": "sroie_X51006857137", "field": "address", "value": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1056-UTOWN", "truth": ["LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1056-UPTOWN"], "score": 0.6645, "accepted": false, "reach": 1.612}
+{"id": "receiptbench_3_FlightItinerary_253", "field": "invoice_no", "value": "NF7AGWX651880497494", "truth": ["R5S16J"], "score": 0.664, "accepted": false, "reach": 1.667}
+{"id": "receiptbench_3_TaxiTicket_553", "field": "tax_no", "value": "UP14GT0927", "truth": [], "score": 0.6633, "accepted": false, "reach": 1.694}
+{"id": "receiptbench_3_TaxiTicket_371", "field": "tax_no", "value": "AAPCS4079PSD002", "truth": [], "score": 0.6608, "accepted": false, "reach": 1.246}
+{"id": "receiptbench_2_HotelBill_438", "field": "tax_no", "value": "GSTIN-27AADCG7459F1ZE", "truth": ["27AAECM0766GIZH"], "score": 0.6595, "accepted": false, "reach": 1.898}
+{"id": "receiptbench_2_HotelBill_293", "field": "seller", "value": "Interlobe Hotels Pvt. Ltd. - ibis Navi Mumbai", "truth": ["Interglobe Hotels Pvt. Ltd. - ibis Navi Mumbai"], "score": 0.6593, "accepted": false, "reach": 1.959}
+{"id": "receiptbench_1_PurchaseTicket_647", "field": "seller", "value": "JAVED HABIB Hair and Beauty", "truth": ["JAWED HABIB"], "score": 0.6593, "accepted": false, "reach": 1.402}
+{"id": "receiptbench_3_TrainTicket_114", "field": "invoice_no", "value": "PS2385011158311", "truth": ["PS23850101158311"], "score": 0.656, "accepted": false, "reach": 1.901}
+{"id": "receiptbench_3_FlightItinerary_230", "field": "seller", "value": "INTERGLOBE AVIATION LTD.(INDIGO)", "truth": ["INDIGO"], "score": 0.6556, "accepted": false, "reach": 1.89}
+{"id": "sroie_X51006349083", "field": "address", "value": "1-1, CENTRAL PARK , JALAN PJUS/13, DATAPAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR", "truth": ["1-1, CENTRAL PARK , JALAN PJU5/13, DATARAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR"], "score": 0.6528, "accepted": false, "reach": 1.595}
+{"id": "receiptbench_3_TaxiTicket_550", "field": "seller", "value": "BABLOO SINGH", "truth": ["Ola"], "score": 0.6514, "accepted": false, "reach": 1.906}
+{"id": "receiptbench_2_HotelBill_287", "field": "seller", "value": "goibibo", "truth": ["Oyo 22841 Hotel Prime Inn"], "score": 0.6493, "accepted": false, "reach": 1.219}
+{"id": "cord_test_31", "field": "service", "value": "18,126", "truth": ["10,260"], "score": 0.6491, "accepted": false, "reach": 0.724}
+{"id": "receiptbench_3_BusTicket_100", "field": "seller", "value": "Tranz king travels", "truth": ["redBus"], "score": 0.6441, "accepted": false, "reach": 1.821}
+{"id": "receiptbench_3_FlightItinerary_217", "field": "seller", "value": "make my trip", "truth": ["SpiceJet"], "score": 0.6419, "accepted": false, "reach": 1.982}
+{"id": "receiptbench_3_TaxiTicket_550", "field": "tax_no", "value": "UP81ET2695", "truth": [], "score": 0.6419, "accepted": false, "reach": 1.912}
+{"id": "sroie_X51006414600", "field": "address", "value": "3RD FLR, AEON TAMAN MALURI SC JLN JELAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR", "truth": ["3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR"], "score": 0.6402, "accepted": false, "reach": 1.559}
+{"id": "receiptbench_3_FlightItinerary_820", "field": "invoice_no", "value": "CWLP4Y", "truth": ["CWLP4Y/1/1"], "score": 0.6398, "accepted": false, "reach": 1.446}
+{"id": "receiptbench_3_FlightItinerary_538", "field": "invoice_no", "value": "NF70151329801016", "truth": ["YHE4TL"], "score": 0.6389, "accepted": false, "reach": 1.915}
+{"id": "receiptbench_3_FlightItinerary_560", "field": "seller", "value": "Ibibo Group Private Limited", "truth": ["SpiceJet"], "score": 0.6369, "accepted": false, "reach": 1.986}
+{"id": "receiptbench_3_FlightItinerary_479", "field": "tax_no", "value": "U63013DL2004PLC217305", "truth": [], "score": 0.6338, "accepted": false, "reach": 1.38}
+{"id": "receiptbench_2_HotelBill_297", "field": "tax_no", "value": "33AAECC5529M1ZI", "truth": ["33AAGFH1001A1ZJ"], "score": 0.6303, "accepted": false, "reach": 1.993}
+{"id": "sroie_X51006401845", "field": "address", "value": "Z & 2A, Jalan Kasuarina 1/KS 7, Bandar Botanik, 41200 Klang, SELANGOR", "truth": ["2 & 2A, JALAN KASUARINA 1/KS 7, BANDAR BOTANIK, 41200 KLANG, SELANGOR"], "score": 0.6294, "accepted": false, "reach": 1.615}
+{"id": "receiptbench_2_FuelFee_53", "field": "seller", "value": "SPL PARK VIEW FILLING STATION", "truth": ["SPL PARK VIEN I ILLING STATION"], "score": 0.6289, "accepted": false, "reach": 1.76}
+{"id": "vrdu_f21fcdd1-214c-c145-29cc-362e0b0ef1e3", "field": "product", "value": "D - PA AUDITOR JUDG", "truth": ["D-PA AUDITOR JUDGE"], "score": 0.6287, "accepted": false, "reach": 1.741}
+{"id": "vrdu_d053d6ac-f4b1-0c8d-9d87-d2e75a65a09f", "field": "product", "value": "2920", "truth": ["112920"], "score": 0.6283, "accepted": false, "reach": 1.647}
+{"id": "vrdu_b4ce9201-6443-7d05-7028-46940fb409e8", "field": "property", "value": "KFPH", "truth": ["Univision Receivables Co LLC"], "score": 0.6281, "accepted": false, "reach": 1.715}
+{"id": "sroie_X51006388081", "field": "company", "value": "KING'S CONFECTIONERY S/B 273500-U (KJI)", "truth": ["KING'S CONFECTIONERY S/B"], "score": 0.6274, "accepted": false, "reach": 1.48}
+{"id": "receiptbench_3_TaxiTicket_323", "field": "seller", "value": "OLA", "truth": ["Olacabs"], "score": 0.6266, "accepted": false, "reach": 1.749}
+{"id": "receiptbench_2_HotelBill_293", "field": "tax_no", "value": "27AAJCR6636B1ZC", "truth": ["27AABC12732HZS"], "score": 0.6265, "accepted": false, "reach": 1.996}
+{"id": "receiptbench_3_BusTicket_29", "field": "invoice_no", "value": "23H2MGG", "truth": ["24989080400"], "score": 0.6261, "accepted": false, "reach": 1.371}
+{"id": "receiptbench_2_HotelBill_152", "field": "tax_no", "value": "AACCI1721MSD001", "truth": ["07120464357"], "score": 0.6259, "accepted": false, "reach": 1.924}
+{"id": "receiptbench_2_CarBusTicket_19", "field": "seller", "value": "Kallada Travels (Suresh Kallada)", "truth": ["paytm"], "score": 0.6255, "accepted": false, "reach": 2.0}
+{"id": "receiptbench_2_PhoneFee_01", "field": "seller", "value": "Vodafone Idea Limited", "truth": ["Vodafone ldea Limited"], "score": 0.6217, "accepted": false, "reach": 2.002}
+{"id": "receiptbench_3_TaxiTicket_698", "field": "tax_no", "value": "29AAFC D7582C1ZH", "truth": ["29AAFC7582C1ZH"], "score": 0.6208, "accepted": false, "reach": 1.926}
+{"id": "receiptbench_1_DiningTicket_33", "field": "tax_no", "value": "BLRG19086E", "truth": ["30190109695"], "score": 0.6188, "accepted": false, "reach": 2.009}
+{"id": "receiptbench_3_TaxiTicket_827", "field": "seller", "value": "BluSmart", "truth": ["Bluesmart"], "score": 0.6173, "accepted": false, "reach": 0.173}
+{"id": "receiptbench_1_DiningTicket_36", "field": "tax_no", "value": "07AAJCR0686F1Z8", "truth": ["07AAJCR0686F1ZB"], "score": 0.617, "accepted": false, "reach": 2.013}
+{"id": "receiptbench_3_FlightItinerary_519", "field": "trip_date", "value": "08Feb", "truth": ["08 February 2018"], "score": 0.6169, "accepted": false, "reach": 1.927}
+{"id": "receiptbench_1_PurchaseTicket_936", "field": "tax_no", "value": "07AAUFN7358L1ZB", "truth": ["07677227326"], "score": 0.6151, "accepted": false, "reach": 1.928}
+{"id": "receiptbench_3_TaxiTicket_545", "field": "tax_no", "value": "HR61E0284", "truth": [], "score": 0.6121, "accepted": false, "reach": 1.931}
+{"id": "receiptbench_3_TaxiTicket_554", "field": "invoice_no", "value": "DIEIBPTO479402", "truth": ["DIIEIBPTO479402"], "score": 0.6118, "accepted": false, "reach": 1.637}
+{"id": "vrdu_a92d2419-a484-64a7-b0e7-960e1f8641b0", "field": "property", "value": "Chattanooga (WTVC)", "truth": ["WTVC"], "score": 0.6101, "accepted": false, "reach": 1.75}
+{"id": "receiptbench_3_FlightItinerary_531", "field": "invoice_no", "value": "QRZU7H", "truth": ["NA"], "score": 0.6099, "accepted": false, "reach": 1.387}
+{"id": "receiptbench_3_TaxiTicket_897", "field": "seller", "value": "Roppen Transportation Services Private Limited", "truth": ["rapido"], "score": 0.6079, "accepted": false, "reach": 1.934}
+{"id": "receiptbench_1_AirTicket_14", "field": "invoice_no", "value": "0099", "truth": ["098286474786"], "score": 0.6075, "accepted": false, "reach": 1.725}
+{"id": "vrdu_db4ee420-c938-2ff9-ea91-a7725092488e", "field": "property", "value": "WREX NBC (WREX)", "truth": ["WREX Television LLC"], "score": 0.6039, "accepted": false, "reach": 1.636}
+{"id": "receiptbench_2_HotelBill_292", "field": "seller", "value": "Magnus Hotels And Apartments LLP", "truth": ["FabHotel Prime Magnus Square"], "score": 0.6025, "accepted": false, "reach": 1.938}
+{"id": "receiptbench_2_FuelFee_14", "field": "tax_no", "value": "0000004032215845", "truth": [], "score": 0.6022, "accepted": false, "reach": 1.784}
+{"id": "receiptbench_3_TaxiTicket_936", "field": "seller", "value": "SID", "truth": ["Uber"], "score": 0.6021, "accepted": false, "reach": 2.023}
+{"id": "receiptbench_3_DiningPurchaseTicket_1065", "field": "seller", "value": "KAVITA DEVI", "truth": ["JK Restaurant"], "score": 0.5972, "accepted": false, "reach": 2.027}
+{"id": "receiptbench_3_TaxiTicket_81", "field": "tax_no", "value": "UP16GT7325", "truth": [], "score": 0.5967, "accepted": false, "reach": 1.681}
+{"id": "receiptbench_3_FlightItinerary_34", "field": "invoice_no", "value": "NF7AAKZX38297822148", "truth": ["P6K68X"], "score": 0.5938, "accepted": false, "reach": 1.833}
+{"id": "receiptbench_3_BusTicket_32", "field": "invoice_no", "value": "488744", "truth": ["24905033867"], "score": 0.593, "accepted": false, "reach": 2.036}
+{"id": "receiptbench_3_FlightItinerary_772", "field": "invoice_no", "value": "NF2ADMTY59745921225", "truth": ["J5GHYG"], "score": 0.5895, "accepted": false, "reach": 1.423}
+{"id": "receiptbench_3_FlightItinerary_669", "field": "seller", "value": "FOREVER TRAVELSS", "truth": ["IndiGo"], "score": 0.5893, "accepted": false, "reach": 1.946}
+{"id": "receiptbench_1_DiningTicket_43", "field": "total", "value": "2,089.52", "truth": ["2,298.00"], "score": 0.5891, "accepted": false, "reach": 1.947}
+{"id": "receiptbench_3_FlightItinerary_669", "field": "invoice_no", "value": "FMNJA3S2XHBDB", "truth": ["YRU1YG"], "score": 0.5885, "accepted": false, "reach": 1.096}
+{"id": "receiptbench_2_HotelBill_290", "field": "seller", "value": "goibibo.com", "truth": ["The Arihant Palace"], "score": 0.5876, "accepted": false, "reach": 1.333}
+{"id": "receiptbench_3_TaxiTicket_271", "field": "invoice_no", "value": "HR250924V8496963 / HR250924C2345854", "truth": ["HR250924C2345854"], "score": 0.5871, "accepted": false, "reach": 1.101}
+{"id": "receiptbench_2_HotelBill_605", "field": "tax_no", "value": "19AAAC15950L1Z7", "truth": ["P19BA22100113134"], "score": 0.5869, "accepted": false, "reach": 2.04}
+{"id": "receiptbench_3_FlightItinerary_1026", "field": "invoice_no", "value": "Z2DK8 (AI)", "truth": ["AIBE52133643"], "score": 0.5857, "accepted": false, "reach": 1.473}
+{"id": "receiptbench_3_BusTicket_100", "field": "date", "value": "20, 2023", "truth": ["December 20, 2023"], "score": 0.579, "accepted": false, "reach": 1.956}
+{"id": "receiptbench_3_BusTicket_41", "field": "tax_no", "value": "873842", "truth": [], "score": 0.5785, "accepted": false, "reach": 1.238}
+{"id": "sroie_X51005442322", "field": "company", "value": "TONY ROMA'S AEON TEBRAU CITY", "truth": ["GRAND COMPANIONS SDN BHD"], "score": 0.5773, "accepted": false, "reach": 1.767}
+{"id": "receiptbench_3_TrainTicket_117", "field": "trip_date", "value": "02-Feb-02025", "truth": ["02-Feb-2025"], "score": 0.5771, "accepted": false, "reach": 1.958}
+{"id": "receiptbench_3_TrainTicket_105", "field": "seller", "value": "railyatri", "truth": ["IRCTC"], "score": 0.5771, "accepted": false, "reach": 1.635}
+{"id": "receiptbench_3_HotelBill_01", "field": "seller", "value": "goibibo", "truth": ["OYO SPOT On Hotel Residency Rourkela"], "score": 0.577, "accepted": false, "reach": 1.836}
+{"id": "cord_test_16", "field": "service", "value": "0", "truth": [], "score": 0.5742, "accepted": false, "reach": 1.285}
+{"id": "receiptbench_3_FlightItinerary_767", "field": "invoice_no", "value": "NF7ACNKD18909466723", "truth": ["098-9043506668"], "score": 0.5707, "accepted": false, "reach": 1.962}
+{"id": "receiptbench_3_HotelBill_05", "field": "seller", "value": "OYO 17206 Maanee Hospitality Services", "truth": ["OYO 17206 Maanne Hospitality Services"], "score": 0.5653, "accepted": false, "reach": 2.054}
+{"id": "receiptbench_3_BusTicket_28", "field": "invoice_no", "value": "132884", "truth": ["23445978670"], "score": 0.5644, "accepted": false, "reach": 1.819}
+{"id": "cord_test_97", "field": "subtotal", "value": "55.000", "truth": [], "score": 0.5623, "accepted": false, "reach": 1.771}
+{"id": "receiptbench_3_FlightItinerary_424", "field": "invoice_no", "value": "RW27CI0455", "truth": ["0984727174697"], "score": 0.5611, "accepted": false, "reach": 1.127}
+{"id": "receiptbench_3_FlightItinerary_522", "field": "tax_no", "value": "14399232", "truth": [], "score": 0.561, "accepted": false, "reach": 2.059}
+{"id": "receiptbench_3_FlightItinerary_547", "field": "seller", "value": "Uniglobe", "truth": ["Akasa Air"], "score": 0.5605, "accepted": false, "reach": 1.967}
+{"id": "receiptbench_3_FlightItinerary_662", "field": "invoice_no", "value": "G06AI23105308111", "truth": ["G06AI23I05308111"], "score": 0.5596, "accepted": false, "reach": 2.061}
+{"id": "receiptbench_3_FlightItinerary_555", "field": "seller", "value": "Goibibo", "truth": ["GoAir"], "score": 0.5588, "accepted": false, "reach": 1.883}
+{"id": "receiptbench_3_FlightItinerary_253", "field": "trip_date", "value": "Wed, 24 Sep", "truth": ["24 Sep 2025"], "score": 0.5588, "accepted": false, "reach": 1.968}
+{"id": "receiptbench_3_TaxiTicket_532", "field": "tax_no", "value": "MH03EG1489", "truth": [], "score": 0.5556, "accepted": false, "reach": 1.024}
+{"id": "receiptbench_1_PurchaseTicket_634", "field": "seller", "value": "ARHAN RESTAURANT LLP", "truth": ["ASHRAH RESTAURANT LLP"], "score": 0.5513, "accepted": false, "reach": 1.975}
+{"id": "receiptbench_1_PurchaseTicket_49", "field": "invoice_no", "value": "8064", "truth": ["1068200"], "score": 0.5487, "accepted": false, "reach": 1.976}
+{"id": "receiptbench_3_FlightItinerary_617", "field": "invoice_no", "value": "NN9013258419356", "truth": ["098-9041485959"], "score": 0.5455, "accepted": false, "reach": 1.979}
+{"id": "receiptbench_3_FlightItinerary_954", "field": "invoice_no", "value": "M06AI22110014422", "truth": ["M06AI22I10014422"], "score": 0.5454, "accepted": false, "reach": 2.07}
+{"id": "receiptbench_3_TrainTicket_156", "field": "tax_no", "value": "TS240903204734705589PVBP / 24411", "truth": [], "score": 0.5453, "accepted": false, "reach": 1.978}
+{"id": "receiptbench_2_FuelFee_49", "field": "tax_no", "value": "00000004032215847", "truth": [], "score": 0.5451, "accepted": false, "reach": 2.074}
+{"id": "vrdu_ea861ce4-6609-3462-cd20-ac48121b5add", "field": "property", "value": "WICU", "truth": ["WICU-DT1"], "score": 0.5449, "accepted": false, "reach": 1.658}
+{"id": "vrdu_315cf871-07a1-baf8-6e20-0d4d8791d871", "field": "property", "value": "Tri Cities (WCYB)", "truth": ["WCYB"], "score": 0.5438, "accepted": false, "reach": 1.721}
+{"id": "receiptbench_3_BusTicket_109", "field": "tax_no", "value": "8D7E8FN", "truth": [], "score": 0.5417, "accepted": false, "reach": 0.945}
+{"id": "receiptbench_3_DiningPurchaseTicket_1007", "field": "tax_no", "value": "11524005000451", "truth": [], "score": 0.5392, "accepted": false, "reach": 1.768}
+{"id": "receiptbench_2_TrainTicket_122", "field": "invoice_no", "value": "2145189107", "truth": ["100005742041748"], "score": 0.5379, "accepted": false, "reach": 2.081}
+{"id": "receiptbench_3_TaxiTicket_926", "field": "seller", "value": "Roppen Transportation Services Private Limited", "truth": ["rapio"], "score": 0.5309, "accepted": false, "reach": 2.083}
+{"id": "cord_test_84", "field": "service", "value": "Rp 39.600", "truth": [], "score": 0.53, "accepted": false, "reach": 1.175}
+{"id": "receiptbench_1_PurchaseTicket_48", "field": "invoice_no", "value": "F001948", "truth": ["FOO1948"], "score": 0.5276, "accepted": false, "reach": 1.984}
+{"id": "receiptbench_2_TollFee_23", "field": "invoice_no", "value": "PSP.2000/CR-106(II)/Road-8 dt,09/08/04", "truth": ["170909020500400"], "score": 0.5269, "accepted": false, "reach": 1.729}
+{"id": "receiptbench_3_BusTicket_34", "field": "invoice_no", "value": "23HMVE6", "truth": ["25080641959"], "score": 0.5248, "accepted": false, "reach": 1.646}
+{"id": "receiptbench_2_PurchaseTicket_10", "field": "total", "value": "13.01", "truth": ["20.00"], "score": 0.5236, "accepted": false, "reach": 1.944}
+{"id": "vrdu_463974-kovr-nrcc-r-multi-ord33720-fed-natl-contract", "field": "product", "value": "1300", "truth": ["#233167"], "score": 0.5236, "accepted": false, "reach": 1.018}
+{"id": "receiptbench_1_PurchaseTicket_755", "field": "invoice_no", "value": "8005848", "truth": ["B005848"], "score": 0.5211, "accepted": false, "reach": 1.99}
+{"id": "receiptbench_3_DiningPurchaseTicket_776", "field": "total", "value": "956.00", "truth": ["955.50"], "score": 0.5201, "accepted": false, "reach": 1.552}
+{"id": "receiptbench_3_FlightItinerary_934", "field": "invoice_no", "value": "FMNJA3VLL838Y", "truth": ["HSGGMW"], "score": 0.5168, "accepted": false, "reach": 1.993}
+{"id": "vrdu_eabf486e-2ff6-c060-68b7-fcf5363bde66", "field": "property", "value": "KECI+KCFW Combo (KECI+KCFW)", "truth": ["REMIT TO Sinclair Broadcast c/o KECI"], "score": 0.5151, "accepted": false, "reach": 1.787}
+{"id": "receiptbench_3_FlightItinerary_1075", "field": "seller", "value": "make my trip", "truth": ["IndiGo"], "score": 0.5147, "accepted": false, "reach": 1.703}
+{"id": "receiptbench_3_TrainTicket_82", "field": "seller", "value": "Indian Railways", "truth": ["Confirmtkt"], "score": 0.5142, "accepted": false, "reach": 2.09}
+{"id": "receiptbench_3_TaxiTicket_895", "field": "seller", "value": "Rapid", "truth": ["Rapido"], "score": 0.5127, "accepted": false, "reach": 1.996}
+{"id": "receiptbench_2_PurchaseTicket_10", "field": "invoice_no", "value": "3260-4-8121-119998-18.7.2", "truth": ["A000000028"], "score": 0.5123, "accepted": false, "reach": 1.997}
+{"id": "receiptbench_1_DiningTicket_15", "field": "tax_no", "value": "07796943605", "truth": ["AAKFD4293JSD001"], "score": 0.5123, "accepted": false, "reach": 2.092}
+{"id": "vrdu_11a90e7c-9513-e122-d156-76862b5a2c6e", "field": "product", "value": "HOUSE MAJ PAC SKED", "truth": ["HOUSE MAJ PAC SKED8176"], "score": 0.5106, "accepted": false, "reach": 1.606}
+{"id": "receiptbench_3_TaxiTicket_539", "field": "seller", "value": "S RATHINAM", "truth": ["ANI Technologies Private Limited"], "score": 0.51, "accepted": false, "reach": 1.94}
+{"id": "receiptbench_3_TrainTicket_81", "field": "seller", "value": "Indian Railways", "truth": ["ConfirmTKT\nIRCTC"], "score": 0.5098, "accepted": false, "reach": 2.094}
+{"id": "receiptbench_3_TaxiTicket_323", "field": "tax_no", "value": "AAJCA1389GSD001", "truth": [], "score": 0.5069, "accepted": false, "reach": 1.759}
+{"id": "receiptbench_3_BusTicket_106", "field": "trip_date", "value": "05 April", "truth": ["April 6th, 2019"], "score": 0.5068, "accepted": false, "reach": 2.095}
+{"id": "receiptbench_2_HotelBill_819", "field": "tax_no", "value": "29AAACCT3052C1ZN", "truth": ["29AACCT3052C1ZN"], "score": 0.5049, "accepted": false, "reach": 2.099}
+{"id": "receiptbench_3_FlightItinerary_1075", "field": "invoice_no", "value": "NF7229SNIL8QSM4X0032", "truth": ["FSF9FP"], "score": 0.5023, "accepted": false, "reach": 1.986}
+{"id": "receiptbench_2_HotelBill_78", "field": "tax_no", "value": "AACCI1721MSD001", "truth": ["07120464357"], "score": 0.5004, "accepted": false, "reach": 2.005}
+{"id": "receiptbench_1_PurchaseTicket_98", "field": "tax_no", "value": "XXXPX0001XSD001", "truth": ["-07860407399"], "score": 0.4994, "accepted": false, "reach": 1.394}
+{"id": "vrdu_0179ed96-6b64-eb8b-07c1-3214262dec0c", "field": "property", "value": "KBJR CBS (NBJR)", "truth": ["KBJR Television Inc"], "score": 0.495, "accepted": false, "reach": 1.762}
+{"id": "receiptbench_3_TaxiTicket_532", "field": "seller", "value": "VAKEEL NA", "truth": ["Transport Service Provider.ANI Technologies Private Limited"], "score": 0.4941, "accepted": false, "reach": 2.009}
+{"id": "receiptbench_3_FlightItinerary_23", "field": "invoice_no", "value": "MQZ64RAPAD17760285228", "truth": ["228-2400917501"], "score": 0.4934, "accepted": false, "reach": 2.101}
+{"id": "vrdu_0d77fcc6-44b3-29e2-1214-1c34f1dac5d8", "field": "contract_num", "value": "WOC12518668", "truth": ["1639523"], "score": 0.4922, "accepted": false, "reach": 1.735}
+{"id": "receiptbench_4_MLFlightTicket_71", "field": "tax_no", "value": "14094636", "truth": [], "score": 0.4908, "accepted": false, "reach": 1.553}
+{"id": "receiptbench_3_BusTicket_25", "field": "invoice_no", "value": "88967570", "truth": ["7416977781"], "score": 0.4891, "accepted": false, "reach": 2.012}
+{"id": "receiptbench_3_BusTicket_108", "field": "tax_no", "value": "CAB003/VL130", "truth": [], "score": 0.4889, "accepted": false, "reach": 1.687}
+{"id": "receiptbench_3_BusTicket_84", "field": "invoice_no", "value": "1507334", "truth": ["TS190725194151257694DKCU"], "score": 0.4875, "accepted": false, "reach": 1.806}
+{"id": "vrdu_50fa7ae3-acd8-e3bb-83f6-5133d83f4fc8", "field": "contract_num", "value": "140020105", "truth": ["273721"], "score": 0.4871, "accepted": false, "reach": 1.795}
+{"id": "receiptbench_3_FlightItinerary_363", "field": "invoice_no", "value": "VTTB65AU2", "truth": ["86NWLF"], "score": 0.4849, "accepted": false, "reach": 2.019}
+{"id": "receiptbench_3_TaxiTicket_677", "field": "trip_date", "value": "26 May", "truth": ["25 May 25"], "score": 0.4846, "accepted": false, "reach": 2.11}
+{"id": "receiptbench_3_TaxiTicket_541", "field": "seller", "value": "Ola Prime Sedan Rental - White Dzire Tour", "truth": ["ANI Technologies Private Limited"], "score": 0.4834, "accepted": false, "reach": 2.016}
+{"id": "receiptbench_2_TollFee_05", "field": "invoice_no", "value": "442885047Z1", "truth": ["442865047Z1"], "score": 0.4725, "accepted": false, "reach": 2.021}
+{"id": "receiptbench_3_FlightItinerary_629", "field": "invoice_no", "value": "HBB8ZWE3", "truth": ["TS4DQWWE31"], "score": 0.4722, "accepted": false, "reach": 2.022}
+{"id": "receiptbench_3_FlightItinerary_947", "field": "invoice_no", "value": "FMNAA3ASMCUMM", "truth": ["DFQ9MS"], "score": 0.4708, "accepted": false, "reach": 1.264}
+{"id": "receiptbench_3_FlightItinerary_1024", "field": "invoice_no", "value": "Y1F5K", "truth": ["098-2117022761"], "score": 0.4685, "accepted": false, "reach": 1.961}
+{"id": "receiptbench_3_DiningPurchaseTicket_1008", "field": "tax_no", "value": "133180020000327", "truth": [], "score": 0.4684, "accepted": false, "reach": 2.121}
+{"id": "receiptbench_3_BusTicket_15", "field": "seller", "value": "Flix SE", "truth": ["FLiXBUS"], "score": 0.4683, "accepted": false, "reach": 2.122}
+{"id": "receiptbench_3_TaxiTicket_522", "field": "seller", "value": "MOHD.JISHAN NA", "truth": ["ANI Technologies Private Limited"], "score": 0.4639, "accepted": false, "reach": 2.026}
+{"id": "cord_test_31", "field": "tax", "value": "10,260", "truth": ["18,126"], "score": 0.4629, "accepted": false, "reach": 1.797}
+{"id": "receiptbench_2_TollFee_16", "field": "tax_no", "value": "GST-27AAFCP3222N1ZB,SAC-996749", "truth": ["27AAFCP3222M1ZB"], "score": 0.4618, "accepted": false, "reach": 2.029}
+{"id": "receiptbench_3_TaxiTicket_541", "field": "tax_no", "value": "HR55AG4767", "truth": [], "score": 0.4616, "accepted": false, "reach": 1.464}
+{"id": "vrdu_416294-collect-files-52527-political-file-2012-non", "field": "property", "value": "West Palm Beach (WPEC)", "truth": ["WPEC"], "score": 0.4596, "accepted": false, "reach": 1.745}
+{"id": "cord_test_66", "field": "tax", "value": "10.000%", "truth": ["3,636"], "score": 0.4581, "accepted": false, "reach": 1.796}
+{"id": "cord_test_38", "field": "cash", "value": "730,455", "truth": [], "score": 0.4574, "accepted": false, "reach": 1.801}
+{"id": "receiptbench_2_FuelFee_60", "field": "tax_no", "value": "57KKKHSE8126J1Z4", "truth": ["57KKHS8126J1Z4"], "score": 0.457, "accepted": false, "reach": 2.126}
+{"id": "vrdu_c0aae421-020d-0251-6d9f-772823594e3d", "field": "property", "value": "WBTV", "truth": ["WBTW"], "score": 0.454, "accepted": false, "reach": 1.306}
+{"id": "vrdu_2c14e0a4-a6bb-6ee5-e0a5-3c34e0ec55c7", "field": "property", "value": "Beaumont (KBTV)", "truth": ["REMIT TO Sinclair Broadcast Gro c/o KBTV"], "score": 0.4532, "accepted": false, "reach": 1.778}
+{"id": "receiptbench_2_HotelBill_255", "field": "tax_no", "value": "AACCI1721MSD001", "truth": [], "score": 0.4518, "accepted": false, "reach": 2.035}
+{"id": "receiptbench_3_TaxiTicket_522", "field": "tax_no", "value": "MH01EW2782", "truth": [], "score": 0.4512, "accepted": false, "reach": 1.308}
+{"id": "receiptbench_1_PurchaseTicket_1239", "field": "tax_no", "value": "07AACCV3123G1EN", "truth": ["07AACCV3123G1ZN"], "score": 0.4507, "accepted": false, "reach": 1.301}
+{"id": "receiptbench_3_DiningPurchaseTicket_1012", "field": "tax_no", "value": "21521005000060", "truth": [], "score": 0.45, "accepted": false, "reach": 2.039}
+{"id": "receiptbench_3_BusTicket_103", "field": "invoice_no", "value": "TU3T50894833", "truth": ["SM7IYWJPP"], "score": 0.4493, "accepted": false, "reach": 2.04}
+{"id": "receiptbench_2_HotelBill_141", "field": "seller", "value": "DOUBLETREE BY HILTON GURGAON - NEW DELHI", "truth": ["U/O Central Park Infrastructure Dev.Pvt.Ltd."], "score": 0.4469, "accepted": false, "reach": 2.042}
+{"id": "cord_test_9", "field": "total", "value": "50000", "truth": [], "score": 0.4402, "accepted": false, "reach": 1.807}
+{"id": "receiptbench_2_HotelBill_155", "field": "tax_no", "value": "AACCI1721MSD001", "truth": ["07120464357"], "score": 0.4371, "accepted": false, "reach": 2.043}
+{"id": "receiptbench_2_FuelFee_54", "field": "invoice_no", "value": "10858123005", "truth": ["1085812300518"], "score": 0.4356, "accepted": false, "reach": 2.002}
+{"id": "receiptbench_3_BusTicket_43", "field": "invoice_no", "value": "TDF8579589", "truth": ["TFD8579589"], "score": 0.4338, "accepted": false, "reach": 2.008}
+{"id": "receiptbench_2_HotelBill_745", "field": "tax_no", "value": "27AAOCA7042D1ZS", "truth": ["27AAOCA7042DIZS"], "score": 0.4281, "accepted": false, "reach": 1.556}
+{"id": "receiptbench_2_HotelBill_295", "field": "tax_no", "value": "33AAECC5529M1Z1", "truth": ["33AAGFH1001A1ZJ"], "score": 0.4261, "accepted": false, "reach": 1.715}
+{"id": "receiptbench_3_FlightItinerary_730", "field": "invoice_no", "value": "NF7AAKHB91911396334", "truth": ["098-3421006634"], "score": 0.4228, "accepted": false, "reach": 2.047}
+{"id": "receiptbench_1_DiningTicket_43", "field": "seller", "value": "Khan Market Laduree", "truth": ["Laduree"], "score": 0.4218, "accepted": false, "reach": 2.049}
+{"id": "receiptbench_3_FlightItinerary_07", "field": "tax_no", "value": "U63013DL2004PLC217305", "truth": [], "score": 0.4186, "accepted": false, "reach": 2.082}
+{"id": "vrdu_3bbc5269-ccf6-3f6b-6aaf-1c61a646535c", "field": "property", "value": "Madison (WMSN)", "truth": ["REMIT TO Sinclair Broadcast c/o WMSN"], "score": 0.4156, "accepted": false, "reach": 1.781}
+{"id": "receiptbench_2_FuelFee_49", "field": "invoice_no", "value": "599861-ORGNL", "truth": ["Mar-599861-ORGNL"], "score": 0.4137, "accepted": false, "reach": 2.146}
+{"id": "receiptbench_3_TrainTicket_120", "field": "trip_date", "value": "11-Jun-02024", "truth": ["11-Jun-2024"], "score": 0.4131, "accepted": false, "reach": 2.053}
+{"id": "receiptbench_3_FlightItinerary_253", "field": "seller", "value": "my", "truth": ["IndiGo"], "score": 0.4119, "accepted": false, "reach": 2.054}
+{"id": "receiptbench_1_DiningTicket_47", "field": "tax_no", "value": "AKWPG126ESD002", "truth": ["07436993952"], "score": 0.4088, "accepted": false, "reach": 1.998}
+{"id": "receiptbench_3_BusTicket_36", "field": "invoice_no", "value": "IC138207857979", "truth": ["RY_TBjTwubICaWS4"], "score": 0.4078, "accepted": false, "reach": 2.151}
+{"id": "receiptbench_1_PurchaseTicket_1085", "field": "seller", "value": "P & M Mall, Plot No-C20P, C21 Patliputra Industrial Area Patna, Bihar 800013", "truth": ["C. PATNA"], "score": 0.4047, "accepted": false, "reach": 2.153}
+{"id": "cord_test_39", "field": "total", "value": "3.112.800", "truth": [], "score": 0.4029, "accepted": false, "reach": 1.811}
+{"id": "receiptbench_3_TaxiTicket_676", "field": "seller", "value": "Make My Trip", "truth": ["ｍｙ　TICKET"], "score": 0.402, "accepted": false, "reach": 2.155}
+{"id": "receiptbench_2_FuelFee_97", "field": "invoice_no", "value": "27221353", "truth": ["3174509250817"], "score": 0.4007, "accepted": false, "reach": 2.058}
+{"id": "receiptbench_3_TaxiTicket_562", "field": "seller", "value": "rapid", "truth": ["rapido"], "score": 0.4004, "accepted": false, "reach": 1.655}
+{"id": "vrdu_434082-collect-files-35823-political-file-2012-non", "field": "property", "value": "KUTV", "truth": ["KUTV, L.P."], "score": 0.3997, "accepted": false, "reach": 1.812}
+{"id": "receiptbench_2_CarBusTicket_20", "field": "tax_no", "value": "MRT931766505", "truth": ["33ABAFM3706A1Z2"], "score": 0.3993, "accepted": false, "reach": 2.061}
+{"id": "receiptbench_3_FlightItinerary_697", "field": "invoice_no", "value": "F89KNA", "truth": ["DHB8BP9K"], "score": 0.396, "accepted": false, "reach": 2.063}
+{"id": "receiptbench_3_FlightItinerary_646", "field": "seller", "value": "MANPOWERGROUP SERVICES INDIA PRIVAT", "truth": ["AIR INDIA"], "score": 0.3942, "accepted": false, "reach": 2.065}
+{"id": "receiptbench_3_DiningPurchaseTicket_1014", "field": "tax_no", "value": "10824003000494", "truth": [], "score": 0.3936, "accepted": false, "reach": 2.066}
+{"id": "receiptbench_2_TollFee_36", "field": "invoice_no", "value": "E01/B3/L3/S3/AS/0653607", "truth": ["E03/B10/L10/S3/PATH/025752"], "score": 0.3918, "accepted": false, "reach": 1.878}
+{"id": "receiptbench_1_DiningTicket_52", "field": "invoice_no", "value": "MND/24-25/-2435", "truth": ["MNDB/24-25/-2435"], "score": 0.3891, "accepted": false, "reach": 1.359}
+{"id": "receiptbench_1_DiningTicket_56", "field": "invoice_no", "value": "01 (Pax - 2)", "truth": ["460"], "score": 0.3871, "accepted": false, "reach": 1.729}
+{"id": "receiptbench_3_TaxiTicket_304", "field": "tax_no", "value": "04567890", "truth": [], "score": 0.3869, "accepted": false, "reach": 2.07}
+{"id": "sroie_X51007339638", "field": "address", "value": "NO. 17-G, JALAN SETIA INGAM (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,", "truth": ["NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,"], "score": 0.3867, "accepted": false, "reach": 1.682}
+{"id": "receiptbench_2_CarBusTicket_31", "field": "tax_no", "value": "RMTNCVC57Z358", "truth": [], "score": 0.3862, "accepted": false, "reach": 2.071}
+{"id": "vrdu_717f24ba-51d7-3daa-89bc-d811e5be1f3a", "field": "property", "value": "Macon (WGXA)", "truth": ["REMIT TO Sinclair Broadcast Gro c/o WGXA"], "score": 0.386, "accepted": false, "reach": 1.815}
+{"id": "receiptbench_3_FlightItinerary_617", "field": "trip_date", "value": "Wed, 29 Jan", "truth": ["29 Jan 2025"], "score": 0.3856, "accepted": false, "reach": 1.692}
+{"id": "receiptbench_2_PurchaseTicket_61", "field": "invoice_no", "value": "1362", "truth": ["1352"], "score": 0.3855, "accepted": false, "reach": 2.073}
+{"id": "receiptbench_3_FlightItinerary_346", "field": "invoice_no", "value": "FBB6W79I", "truth": ["FBB6W791"], "score": 0.3853, "accepted": false, "reach": 1.879}
+{"id": "receiptbench_3_BusTicket_112", "field": "invoice_no", "value": "NU710371098499708", "truth": ["TS241031163609376680DIQC/307574/COIMBATORE TODAHIWADI (Operator PNR:B93K78BS)"], "score": 0.3824, "accepted": false, "reach": 1.545}
+{"id": "receiptbench_3_BusTicket_105", "field": "invoice_no", "value": "3624335", "truth": ["IC504885284736"], "score": 0.382, "accepted": false, "reach": 2.167}
+{"id": "vrdu_6ff39a98-05d4-3e05-1434-72ba4b754086", "field": "gross_amount", "value": "$2,770.00", "truth": ["$3,205.00"], "score": 0.382, "accepted": false, "reach": 1.816}
+{"id": "receiptbench_3_TaxiTicket_547", "field": "tax_no", "value": "UP16FT2798", "truth": [], "score": 0.3801, "accepted": false, "reach": 1.677}
+{"id": "receiptbench_3_TaxiTicket_301", "field": "seller", "value": "ExactoMeter", "truth": ["MERU"], "score": 0.3761, "accepted": false, "reach": 2.171}
+{"id": "receiptbench_2_LuggageConsignment_22", "field": "invoice_no", "value": "0087JK", "truth": ["14091674"], "score": 0.3759, "accepted": false, "reach": 1.938}
+{"id": "receiptbench_3_PassTollFee_05", "field": "seller", "value": "paytm payments bank", "truth": ["Mulbagal Toll Plaza"], "score": 0.3718, "accepted": false, "reach": 1.713}
+{"id": "receiptbench_3_BusTicket_43", "field": "tax_no", "value": "1300036", "truth": [], "score": 0.3718, "accepted": false, "reach": 2.034}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "flight_from", "value": "03/15", "truth": ["03/15/20"], "score": 0.3717, "accepted": false, "reach": 1.819}
+{"id": "cord_test_56", "field": "cash", "value": "1,001", "truth": ["10,000"], "score": 0.3703, "accepted": false, "reach": 1.82}
+{"id": "receiptbench_3_TaxiTicket_675", "field": "seller", "value": "MMT", "truth": ["MakeMyTrip"], "score": 0.37, "accepted": false, "reach": 2.174}
+{"id": "receiptbench_3_BusTicket_39", "field": "tax_no", "value": "D3VKTU48", "truth": [], "score": 0.3695, "accepted": false, "reach": 1.675}
+{"id": "receiptbench_2_TollFee_51", "field": "tax_no", "value": "27AABCN356H1ZE", "truth": ["27AABCN3565H1ZE"], "score": 0.3676, "accepted": false, "reach": 1.594}
+{"id": "receiptbench_3_TaxiTicket_691", "field": "seller", "value": "my TICKET", "truth": ["MakeMyTrip"], "score": 0.3578, "accepted": false, "reach": 2.18}
+{"id": "receiptbench_3_TrainTicket_113", "field": "invoice_no", "value": "PS232848943939511", "truth": ["PS23284943939511"], "score": 0.3551, "accepted": false, "reach": 2.08}
+{"id": "vrdu_416294-collect-files-52527-political-file-2012-non", "field": "advertiser", "value": "Defended Divided Alliance (73545)", "truth": ["Defend Divided Alliance (73545)"], "score": 0.3513, "accepted": false, "reach": 1.823}
+{"id": "receiptbench_2_TollFee_02", "field": "seller", "value": "JAS TOLL ROAD CO.LTD", "truth": ["National Highways Authority of India/JAS TOLL ROAD CO.LTD"], "score": 0.3464, "accepted": false, "reach": 2.05}
+{"id": "receiptbench_3_TaxiTicket_545", "field": "seller", "value": "MANOJ NA", "truth": ["ANI Technologies Private Limited"], "score": 0.3445, "accepted": false, "reach": 2.084}
+{"id": "receiptbench_3_TaxiTicket_684", "field": "seller", "value": "MMT", "truth": ["MakeMyTrip"], "score": 0.3365, "accepted": false, "reach": 2.175}
+{"id": "receiptbench_2_CarBusTicket_31", "field": "invoice_no", "value": "TSdT83331413", "truth": ["T63T03331413"], "score": 0.3321, "accepted": false, "reach": 1.921}
+{"id": "receiptbench_2_HotelBill_557", "field": "tax_no", "value": "29AAFC58869M1Z9", "truth": ["29AAFCS8869M1Z9"], "score": 0.3306, "accepted": false, "reach": 2.087}
+{"id": "cord_test_83", "field": "service", "value": "25.000", "truth": [], "score": 0.3286, "accepted": false, "reach": 1.699}
+{"id": "receiptbench_1_PurchaseTicket_49", "field": "tax_no", "value": "AAACI 5950LST004", "truth": ["07350024966"], "score": 0.327, "accepted": false, "reach": 2.089}
+{"id": "receiptbench_3_BusTicket_86", "field": "invoice_no", "value": "PNR no: 84TTY4HG", "truth": ["TS9K2254512"], "score": 0.326, "accepted": false, "reach": 2.09}
+{"id": "receiptbench_1_DiningTicket_218", "field": "invoice_no", "value": "B00006266", "truth": ["K00024585"], "score": 0.3256, "accepted": false, "reach": 2.191}
+{"id": "receiptbench_3_TaxiTicket_539", "field": "invoice_no", "value": "DIJXPJMV0441234", "truth": ["DIJXPJMVO441234"], "score": 0.3247, "accepted": false, "reach": 1.99}
+{"id": "receiptbench_2_HotelBill_657", "field": "invoice_no", "value": "G06HL22I03659439", "truth": ["Go6HL22103659439"], "score": 0.3242, "accepted": false, "reach": 2.192}
+{"id": "receiptbench_2_HotelBill_161", "field": "tax_no", "value": "37AAVCA580H1Z5", "truth": ["37AAVCA4580H1Z5"], "score": 0.3194, "accepted": false, "reach": 2.194}
+{"id": "vrdu_d2bbcfb2-5161-3095-6498-ee67f5346032", "field": "property", "value": "WAOE", "truth": ["WAOE-TV"], "score": 0.3166, "accepted": false, "reach": 1.826}
+{"id": "receiptbench_3_TrainTicket_64", "field": "seller", "value": "Indian Railways", "truth": ["IRCTC"], "score": 0.3151, "accepted": false, "reach": 2.092}
+{"id": "receiptbench_3_TaxiTicket_523", "field": "tax_no", "value": "996412", "truth": [], "score": 0.3142, "accepted": false, "reach": 2.093}
+{"id": "receiptbench_2_TollFee_45", "field": "invoice_no", "value": "TC40143", "truth": ["42101704859"], "score": 0.3139, "accepted": false, "reach": 1.948}
+{"id": "receiptbench_3_FlightItinerary_646", "field": "invoice_no", "value": "NN9012456422914", "truth": ["098-3424694786"], "score": 0.313, "accepted": false, "reach": 2.095}
+{"id": "receiptbench_1_PurchaseTicket_1404", "field": "invoice_no", "value": "DB00002483", "truth": ["0P00002483"], "score": 0.3123, "accepted": false, "reach": 2.2}
+{"id": "receiptbench_2_SubwayTicket_122", "field": "total", "value": "₹ 0", "truth": [], "score": 0.3014, "accepted": false, "reach": 1.9}
+{"id": "receiptbench_3_FlightItinerary_519", "field": "invoice_no", "value": "PEMM07", "truth": ["589-5128820564"], "score": 0.2943, "accepted": false, "reach": 1.429}
+{"id": "receiptbench_3_BusTicket_34", "field": "seller", "value": "SBM Traansport", "truth": ["paytm travel"], "score": 0.293, "accepted": false, "reach": 1.812}
+{"id": "receiptbench_3_FlightItinerary_29", "field": "seller", "value": "IndiGo", "truth": ["Cleartrip"], "score": 0.2917, "accepted": false, "reach": 2.101}
+{"id": "receiptbench_3_TrainTicket_01", "field": "date", "value": "08/2015", "truth": ["02/04/2016"], "score": 0.2876, "accepted": false, "reach": 2.102}
+{"id": "receiptbench_3_TaxiTicket_682", "field": "seller", "value": "my TICKET", "truth": ["my"], "score": 0.2853, "accepted": false, "reach": 1.846}
+{"id": "receiptbench_3_TaxiTicket_419", "field": "tax_no", "value": "UP92BT0731", "truth": [], "score": 0.2849, "accepted": false, "reach": 1.907}
+{"id": "receiptbench_3_DiningPurchaseTicket_1002", "field": "tax_no", "value": "AAECT3668ASD003", "truth": ["06AAECT3668A1ZJ"], "score": 0.2832, "accepted": false, "reach": 2.106}
+{"id": "receiptbench_1_DiningTicket_67", "field": "invoice_no", "value": "001703", "truth": ["0017503"], "score": 0.2825, "accepted": false, "reach": 2.214}
+{"id": "cord_test_85", "field": "service", "value": "159.500", "truth": [], "score": 0.282, "accepted": false, "reach": 1.831}
+{"id": "receiptbench_3_BusTicket_99", "field": "invoice_no", "value": "T56P17895836", "truth": ["T S6 P17 895836"], "score": 0.2802, "accepted": false, "reach": 2.107}
+{"id": "receiptbench_2_HotelBill_794", "field": "tax_no", "value": "09AARFPJ76B1Z1", "truth": ["09AARFP3176B1Z1"], "score": 0.2789, "accepted": false, "reach": 2.034}
+{"id": "receiptbench_3_BusTicket_113", "field": "invoice_no", "value": "TS250515191123737805ONEK/897756/Nagpur To Pune 8.30 PM(Operator PNR: 6ACDK2UB)", "truth": ["TS250515191123737805ONEK"], "score": 0.2767, "accepted": false, "reach": 2.215}
+{"id": "receiptbench_3_FlightItinerary_41", "field": "invoice_no", "value": "232 24", "truth": ["232 2465211448"], "score": 0.2757, "accepted": false, "reach": 2.218}
+{"id": "receiptbench_3_TaxiTicket_539", "field": "tax_no", "value": "TN11AH7367", "truth": [], "score": 0.2753, "accepted": false, "reach": 2.11}
+{"id": "receiptbench_2_HotelBill_290", "field": "total", "value": "Rs. 1586", "truth": ["1318"], "score": 0.2723, "accepted": false, "reach": 2.112}
+{"id": "receiptbench_2_PurchaseTicket_61", "field": "tax_no", "value": "XXXPX0002XS0001", "truth": ["07220137412"], "score": 0.272, "accepted": false, "reach": 2.113}
+{"id": "receiptbench_2_LuggageConsignment_25", "field": "invoice_no", "value": "9I606", "truth": ["489184"], "score": 0.2708, "accepted": false, "reach": 2.044}
+{"id": "receiptbench_3_FlightItinerary_214", "field": "trip_date", "value": "Mon, 14 Nov", "truth": ["14 Nov 2022"], "score": 0.264, "accepted": false, "reach": 2.221}
+{"id": "receiptbench_3_FlightItinerary_1114", "field": "seller", "value": "MANPOWERGROUP SERVICES INDIA PRIVATE", "truth": ["myBiz"], "score": 0.2623, "accepted": false, "reach": 2.223}
+{"id": "receiptbench_3_TaxiTicket_309", "field": "invoice_no", "value": "IN04-e2REgg-rgNo", "truth": ["IN04-e2REgq-rgNo"], "score": 0.262, "accepted": false, "reach": 1.977}
+{"id": "receiptbench_1_PurchaseTicket_48", "field": "seller", "value": "dzuokou", "truth": ["dzukou"], "score": 0.261, "accepted": false, "reach": 2.115}
+{"id": "receiptbench_1_DiningTicket_133", "field": "total", "value": "34.96", "truth": ["734.00"], "score": 0.2606, "accepted": false, "reach": 2.196}
+{"id": "receiptbench_3_TaxiTicket_369", "field": "seller", "value": "Taxiforsure", "truth": ["VISHAL BEDE"], "score": 0.2583, "accepted": false, "reach": 2.228}
+{"id": "vrdu_416294-collect-files-52527-political-file-2012-non", "field": "gross_amount", "value": "$1,800.00", "truth": ["$6,150.00"], "score": 0.2582, "accepted": false, "reach": 1.833}
+{"id": "sroie_X51006912998", "field": "company", "value": "BHPetrol", "truth": ["BHPETROL PERMAS JAYA 2"], "score": 0.2571, "accepted": false, "reach": 1.834}
+{"id": "receiptbench_2_HotelBill_443", "field": "seller", "value": "Hapamer Palace", "truth": ["Hotel Palace"], "score": 0.2553, "accepted": false, "reach": 2.232}
+{"id": "receiptbench_1_PurchaseTicket_879", "field": "tax_no", "value": "48566566", "truth": [], "score": 0.2481, "accepted": false, "reach": 2.234}
+{"id": "cord_test_58", "field": "total", "value": "100,000", "truth": ["60,500"], "score": 0.2468, "accepted": false, "reach": 1.649}
+{"id": "receiptbench_3_TaxiTicket_569", "field": "seller", "value": "Rapid", "truth": ["rapido"], "score": 0.2454, "accepted": false, "reach": 2.117}
+{"id": "cord_test_91", "field": "change", "value": "8,000", "truth": ["9.000"], "score": 0.2433, "accepted": false, "reach": 1.763}
+{"id": "receiptbench_3_FlightItinerary_249", "field": "invoice_no", "value": "IN3Y7S", "truth": ["FBB7G9T2"], "score": 0.2417, "accepted": false, "reach": 1.618}
+{"id": "receiptbench_3_FlightItinerary_190", "field": "seller", "value": "Air India", "truth": ["Paytm Flights"], "score": 0.2411, "accepted": false, "reach": 2.237}
+{"id": "cord_test_38", "field": "change", "value": "66,126", "truth": [], "score": 0.2371, "accepted": false, "reach": 1.838}
+{"id": "receiptbench_3_TaxiTicket_674", "field": "seller", "value": "Indica, Swift or similar Diesel", "truth": ["MakeMyTrip"], "score": 0.232, "accepted": false, "reach": 2.239}
+{"id": "receiptbench_2_HotelBill_287", "field": "total", "value": "Rs. 881", "truth": ["659"], "score": 0.2294, "accepted": false, "reach": 2.241}
+{"id": "receiptbench_3_TaxiTicket_689", "field": "seller", "value": "my TICKET", "truth": ["MakeMyTrip"], "score": 0.2287, "accepted": false, "reach": 2.243}
+{"id": "receiptbench_3_BusTicket_97", "field": "invoice_no", "value": "TRA54539400", "truth": ["TRAA54539400"], "score": 0.2262, "accepted": false, "reach": 2.123}
+{"id": "receiptbench_3_TaxiTicket_79", "field": "seller", "value": "K RATNA SHEKAR REDDY (HDFC Bank)", "truth": ["KATAPALLI BANDAYYA"], "score": 0.2198, "accepted": false, "reach": 2.126}
+{"id": "receiptbench_3_FlightItinerary_210", "field": "trip_date", "value": "13-Nov", "truth": ["14 Nov'22"], "score": 0.2129, "accepted": false, "reach": 2.127}
+{"id": "receiptbench_3_FlightItinerary_145", "field": "invoice_no", "value": "UFIQVS", "truth": ["098 2163354427"], "score": 0.2086, "accepted": false, "reach": 2.128}
+{"id": "vrdu_50e20ed6-1232-4272-a28a-4632d68679fc", "field": "property", "value": "MFD/KF", "truth": ["MFD/KF MFD_KF"], "score": 0.2072, "accepted": false, "reach": 1.839}
+{"id": "receiptbench_3_DiningPurchaseTicket_1018", "field": "total", "value": "220", "truth": [], "score": 0.2067, "accepted": false, "reach": 2.13}
+{"id": "receiptbench_3_FlightItinerary_217", "field": "invoice_no", "value": "NF7L0EDZPAM9DA601839", "truth": ["MF3E4Q", "TDE5TZ"], "score": 0.206, "accepted": false, "reach": 2.246}
+{"id": "sroie_X51006619842", "field": "address", "value": "NO.2., JALAN UDANG SIAR 2, TAMAN SRI SEGAMPUT, 52000 KUALA LUMPUR.", "truth": ["NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR."], "score": 0.2047, "accepted": false, "reach": 1.729}
+{"id": "receiptbench_3_TaxiTicket_942", "field": "total", "value": "₹3425", "truth": ["3440"], "score": 0.1982, "accepted": false, "reach": 2.132}
+{"id": "receiptbench_3_TaxiTicket_407", "field": "tax_no", "value": "HR56B2160", "truth": [], "score": 0.1978, "accepted": false, "reach": 2.133}
+{"id": "receiptbench_3_FlightItinerary_185", "field": "invoice_no", "value": "GOFLDMTANDAC4F9", "truth": ["CEKD8Y"], "score": 0.1933, "accepted": false, "reach": 2.134}
+{"id": "receiptbench_3_PostageFee_05", "field": "tax_no", "value": "36AABBCA9743R1ZX", "truth": ["36AAGCR8772D1Z3"], "score": 0.1871, "accepted": false, "reach": 2.248}
+{"id": "cord_test_95", "field": "service", "value": "61,799", "truth": [], "score": 0.1824, "accepted": false, "reach": 1.843}
+{"id": "vrdu_15262983-7227-5abf-803b-1089dfad4494", "field": "property", "value": "HOUSE-JOHNSTOWN, WJAC/EJAC (3508)", "truth": ["(WJAC", "REMIT TO Sinclair Broadcast c/o WJAC"], "score": 0.1824, "accepted": false, "reach": 1.844}
+{"id": "receiptbench_3_BusTicket_41", "field": "invoice_no", "value": "TUT74858566", "truth": ["TU7T44858566"], "score": 0.1788, "accepted": false, "reach": 2.136}
+{"id": "receiptbench_3_FlightItinerary_185", "field": "trip_date", "value": "10 Feb", "truth": ["10 FEB '21"], "score": 0.1783, "accepted": false, "reach": 2.137}
+{"id": "receiptbench_3_TaxiTicket_554", "field": "tax_no", "value": "DL1RTA5026", "truth": [], "score": 0.1738, "accepted": false, "reach": 1.922}
+{"id": "receiptbench_1_DiningTicket_38", "field": "tax_no", "value": "06J1VSH5933W5ZC", "truth": ["06JCVSH5933W5ZV"], "score": 0.1732, "accepted": false, "reach": 1.973}
+{"id": "receiptbench_2_HotelBill_141", "field": "tax_no", "value": "06AACCB4653P1ZD", "truth": ["0 6441830394"], "score": 0.1698, "accepted": false, "reach": 2.139}
+{"id": "receiptbench_1_DiningTicket_06", "field": "total", "value": "139.49", "truth": ["3324"], "score": 0.1688, "accepted": false, "reach": 2.259}
+{"id": "receiptbench_2_TollFee_11", "field": "seller", "value": "NAHAI", "truth": ["NHAI"], "score": 0.1665, "accepted": false, "reach": 1.835}
+{"id": "receiptbench_3_TaxiTicket_812", "field": "total", "value": "1062.0", "truth": ["1063.00"], "score": 0.162, "accepted": false, "reach": 2.263}
+{"id": "receiptbench_3_TaxiTicket_690", "field": "seller", "value": "Swift", "truth": ["Make My Trip"], "score": 0.1601, "accepted": false, "reach": 2.26}
+{"id": "vrdu_6ff39a98-05d4-3e05-1434-72ba4b754086", "field": "property", "value": "KTTC CW (NTTC)", "truth": ["KTTC Television Inc"], "score": 0.1473, "accepted": false, "reach": 1.845}
+{"id": "receiptbench_2_HotelBill_161", "field": "invoice_no", "value": "7978FMBIL0000082", "truth": ["82"], "score": 0.1467, "accepted": false, "reach": 2.266}
+{"id": "receiptbench_2_HotelBill_749", "field": "total", "value": "1,537.01", "truth": ["1538.00"], "score": 0.1465, "accepted": false, "reach": 2.268}
+{"id": "receiptbench_3_FlightItinerary_203", "field": "trip_date", "value": "Thu, Mar: 30, 2023", "truth": ["Apr. 08, 2023"], "score": 0.1446, "accepted": false, "reach": 2.27}
+{"id": "receiptbench_2_FuelFee_99", "field": "tax_no", "value": "MH98BH7656", "truth": ["7761395712V"], "score": 0.1438, "accepted": false, "reach": 2.141}
+{"id": "receiptbench_3_BusTicket_16", "field": "invoice_no", "value": "#fbim-3000963070", "truth": ["fbin-3000963070"], "score": 0.1429, "accepted": false, "reach": 2.272}
+{"id": "receiptbench_2_FuelFee_68", "field": "tax_no", "value": "470000099177565", "truth": [], "score": 0.1424, "accepted": false, "reach": 2.142}
+{"id": "receiptbench_1_PurchaseTicket_587", "field": "tax_no", "value": "34AAAYFA4506B1Z0", "truth": ["34AAYFA4506B1Z0"], "score": 0.1385, "accepted": false, "reach": 2.143}
+{"id": "cord_test_83", "field": "discount", "value": "2.000", "truth": [], "score": 0.1376, "accepted": false, "reach": 1.756}
+{"id": "receiptbench_3_TrainTicket_147", "field": "seller", "value": "Indian Railways", "truth": ["Paytm"], "score": 0.1372, "accepted": false, "reach": 2.273}
+{"id": "cord_test_91", "field": "discount", "value": "8,000", "truth": [], "score": 0.1349, "accepted": false, "reach": 1.848}
+{"id": "receiptbench_3_DiningPurchaseTicket_148", "field": "tax_no", "value": "TIN No: 29480345596", "truth": ["29490345598"], "score": 0.1293, "accepted": false, "reach": 2.146}
+{"id": "receiptbench_3_FlightItinerary_629", "field": "tax_no", "value": "13KLBSI4574L1ZL", "truth": ["13KLBSM4574L1ZI"], "score": 0.1285, "accepted": false, "reach": 2.147}
+{"id": "receiptbench_3_FlightItinerary_738", "field": "invoice_no", "value": "FMNJA40C1FM24", "truth": ["V8HLHH"], "score": 0.1281, "accepted": false, "reach": 2.148}
+{"id": "receiptbench_3_TaxiTicket_286", "field": "tax_no", "value": "KA06BD41510", "truth": [], "score": 0.1217, "accepted": false, "reach": 1.95}
+{"id": "receiptbench_2_PostageFee_14", "field": "tax_no", "value": "19AAALB12E", "truth": ["19AAALB12587C1ZG"], "score": 0.1201, "accepted": false, "reach": 2.15}
+{"id": "cord_test_56", "field": "service", "value": "8,999", "truth": [], "score": 0.1185, "accepted": false, "reach": 1.849}
+{"id": "receiptbench_1_DiningTicket_02", "field": "invoice_no", "value": "Tbl 23/1", "truth": ["7171"], "score": 0.1122, "accepted": false, "reach": 2.14}
+{"id": "receiptbench_1_PurchaseTicket_1293", "field": "tax_no", "value": "AABF02933RST001 E & O.E", "truth": ["27080974172V"], "score": 0.1116, "accepted": false, "reach": 2.152}
+{"id": "receiptbench_2_HotelBill_158", "field": "tax_no", "value": "32AAACA4495N12H", "truth": ["32AAACA4495N1ZH"], "score": 0.1109, "accepted": false, "reach": 2.153}
+{"id": "receiptbench_1_PurchaseTicket_1293", "field": "invoice_no", "value": "BQOA-F-5460", "truth": ["BBQA-F-5460"], "score": 0.1109, "accepted": false, "reach": 2.154}
+{"id": "receiptbench_3_FlightItinerary_428", "field": "tax_no", "value": "09AAACD4007A173", "truth": ["09AAAC04007A1Z3"], "score": 0.1097, "accepted": false, "reach": 2.277}
+{"id": "receiptbench_1_DiningTicket_54", "field": "tax_no", "value": "07AALCM1589Q12K", "truth": ["07AALCM1589Q1ZK"], "score": 0.1085, "accepted": false, "reach": 1.134}
+{"id": "receiptbench_3_TaxiTicket_249", "field": "tax_no", "value": "KA04AM1982", "truth": [], "score": 0.107, "accepted": false, "reach": 2.279}
+{"id": "cord_test_34", "field": "service", "value": "6.500", "truth": [], "score": 0.1007, "accepted": false, "reach": 1.792}
+{"id": "receiptbench_3_TaxiTicket_446", "field": "tax_no", "value": "33AAACS4992D1ZT", "truth": ["33AAXCS4992D1ZT"], "score": 0.1004, "accepted": false, "reach": 1.569}
+{"id": "cord_test_13", "field": "service", "value": "700", "truth": [], "score": 0.0998, "accepted": false, "reach": 1.852}
+{"id": "receiptbench_2_HotelBill_685", "field": "invoice_no", "value": "BHG222302977", "truth": ["BHG222302971"], "score": 0.0994, "accepted": false, "reach": 2.281}
+{"id": "receiptbench_1_PurchaseTicket_1072", "field": "tax_no", "value": "GST-29ADD FS0740B1BG", "truth": ["57KXXWH0690P1ZS"], "score": 0.0991, "accepted": false, "reach": 2.157}
+{"id": "receiptbench_1_PurchaseTicket_620", "field": "invoice_no", "value": "6111 No : 77", "truth": ["77"], "score": 0.0978, "accepted": false, "reach": 2.158}
+{"id": "receiptbench_1_DiningTicket_66", "field": "tax_no", "value": "AAACI 5950L", "truth": [], "score": 0.0975, "accepted": false, "reach": 2.159}
+{"id": "receiptbench_3_FlightItinerary_263", "field": "seller", "value": "Trinelinda", "truth": ["Trinusa Travelindo", "traveloka"], "score": 0.0954, "accepted": false, "reach": 2.16}
+{"id": "receiptbench_3_FlightItinerary_214", "field": "seller", "value": "Go First", "truth": ["goibibo"], "score": 0.0884, "accepted": false, "reach": 2.282}
+{"id": "cord_test_95", "field": "total", "value": "201", "truth": ["61,799"], "score": 0.0876, "accepted": false, "reach": 1.854}
+{"id": "receiptbench_1_DiningTicket_133", "field": "tax_no", "value": "32ABCF44421A126", "truth": ["32ABCFA4421A1Z6"], "score": 0.081, "accepted": false, "reach": 2.284}
+{"id": "receiptbench_1_PurchaseTicket_1085", "field": "tax_no", "value": "535CNCO4", "truth": [], "score": 0.0805, "accepted": false, "reach": 2.286}
+{"id": "receiptbench_3_FlightItinerary_556", "field": "invoice_no", "value": "NFTYRGAOJ8RR9PXK4869", "truth": ["098-0985101969377"], "score": 0.0793, "accepted": false, "reach": 2.161}
+{"id": "cord_test_58", "field": "service", "value": "40,500", "truth": [], "score": 0.077, "accepted": false, "reach": 1.81}
+{"id": "receiptbench_1_PurchaseTicket_658", "field": "total", "value": "162.75", "truth": ["1115.00"], "score": 0.0755, "accepted": false, "reach": 2.162}
+{"id": "receiptbench_3_TaxiTicket_24", "field": "tax_no", "value": "49155928", "truth": [], "score": 0.0737, "accepted": false, "reach": 2.288}
+{"id": "receiptbench_2_CarBusTicket_45", "field": "trip_date", "value": "Vaishali Nagar TO Mulund Railway Station West", "truth": ["05/01/2022"], "score": 0.0688, "accepted": false, "reach": 2.29}
+{"id": "receiptbench_3_FlightItinerary_313", "field": "invoice_no", "value": "2VYYQA", "truth": ["TNPLB6XC4Z"], "score": 0.0683, "accepted": false, "reach": 2.163}
+{"id": "cord_test_56", "field": "total", "value": "10,000", "truth": ["8,999"], "score": 0.063, "accepted": false, "reach": 1.789}
+{"id": "cord_test_51", "field": "service", "value": "11", "truth": [], "score": 0.0602, "accepted": false, "reach": 1.858}
+{"id": "cord_test_95", "field": "discount", "value": "62,000", "truth": [], "score": 0.0584, "accepted": false, "reach": 1.859}
+{"id": "receiptbench_1_PurchaseTicket_537", "field": "tax_no", "value": "2552103", "truth": [], "score": 0.0566, "accepted": false, "reach": 2.164}
+{"id": "receiptbench_1_PurchaseTicket_68", "field": "invoice_no", "value": "A216000KTS-53974,53975,53981", "truth": ["A21600K0TS"], "score": 0.0536, "accepted": false, "reach": 2.165}
+{"id": "receiptbench_3_TaxiTicket_22", "field": "tax_no", "value": "AACCV3807SGT001", "truth": ["AACCV3807BST001"], "score": 0.0501, "accepted": false, "reach": 2.291}
+{"id": "receiptbench_3_TaxiTicket_936", "field": "tax_no", "value": "KA06LM8643", "truth": [], "score": 0.0455, "accepted": false, "reach": 2.293}
+{"id": "receiptbench_3_FlightItinerary_214", "field": "invoice_no", "value": "GOFOLDMTMOBF796B", "truth": ["UFKI9U"], "score": 0.0451, "accepted": false, "reach": 2.295}
+{"id": "receiptbench_1_PurchaseTicket_1336", "field": "tax_no", "value": "AAEC0455400002", "truth": ["24190104773"], "score": 0.0378, "accepted": false, "reach": 2.297}
+{"id": "cord_test_91", "field": "service", "value": "30,000", "truth": [], "score": 0.0309, "accepted": false, "reach": 1.861}
+{"id": "cord_test_91", "field": "tax", "value": "6,000", "truth": [], "score": 0.0265, "accepted": false, "reach": 1.862}
+{"id": "receiptbench_1_PurchaseTicket_620", "field": "tax_no", "value": "36AAFCD6456M225", "truth": ["36AAFCD6456M2Z5"], "score": 0.0256, "accepted": false, "reach": 2.166}
+{"id": "receiptbench_2_PhoneFee_01", "field": "invoice_no", "value": "19-09-09-0007883", "truth": ["19IRJ09916307689"], "score": 0.0253, "accepted": false, "reach": 2.299}
+{"id": "receiptbench_1_PurchaseTicket_68", "field": "tax_no", "value": "07AAEFF2441B1Z5", "truth": ["07AAEFF2441G1ZS"], "score": 0.0074, "accepted": false, "reach": 2.167}
+{"id": "receiptbench_2_PhoneFee_01", "field": "tax_no", "value": "06AAACJ1981PLC012P2", "truth": ["08AAACB2100P1ZX"], "score": 0.0041, "accepted": false, "reach": 2.3}

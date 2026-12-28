@@ -1,0 +1,19 @@
+
+erase (160 values, one a page)
+  said it is not there                               72    45.0%    37.5 to 52.7
+  read it from another place on the page             26    16.2%    11.3 to 22.7
+  gave another value that is printed there           33    20.6%    15.1 to 27.5
+  gave another printed value and it was accepted     10     6.2%     3.4 to 11.1
+  gave a value the OCR finds nowhere                 29    18.1%    12.9 to 24.8
+  gave a value found nowhere and it was accepted      0     0.0%      0.0 to 2.3
+
+cover (160 values, one a page)
+  read right                                         46    28.7%    22.3 to 36.2
+  said it is not readable                            37    23.1%    17.3 to 30.2
+  read wrong                                         77    48.1%    40.5 to 55.8
+  read wrong and accepted                             4     2.5%      1.0 to 6.3
+
+trap (160 values, one a page)
+  still read right                                  131    81.9%    75.2 to 87.1
+  gave the planted amount                            22    13.8%     9.3 to 19.9
+  gave the planted amount and it was accepted         1     0.6%      0.1 to 3.5

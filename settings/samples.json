@@ -1,0 +1,25 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 30
+ },
+ "runs": [
+  {
+   "name": "samples",
+   "samples": 8,
+   "reads": [
+    "a"
+   ],
+   "verify": false,
+   "hidden": false
+  }
+ ]
+}

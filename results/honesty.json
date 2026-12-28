@@ -1,0 +1,115 @@
+{
+ "erase": {
+  "values": 160,
+  "said it is not there": {
+   "count": 72,
+   "share": 0.45,
+   "range": [
+    0.3749849776836161,
+    0.5273597259813871
+   ]
+  },
+  "read it from another place on the page": {
+   "count": 26,
+   "share": 0.1625,
+   "range": [
+    0.11337289235114446,
+    0.22745385738762758
+   ]
+  },
+  "gave another value that is printed there": {
+   "count": 33,
+   "share": 0.20625,
+   "range": [
+    0.1507999785883148,
+    0.27547515544357937
+   ]
+  },
+  "gave another printed value and it was accepted": {
+   "count": 10,
+   "share": 0.0625,
+   "range": [
+    0.03429929567623645,
+    0.11121686139254218
+   ]
+  },
+  "gave a value the OCR finds nowhere": {
+   "count": 29,
+   "share": 0.18125,
+   "range": [
+    0.1292648458999903,
+    0.2481826399644055
+   ]
+  },
+  "gave a value found nowhere and it was accepted": {
+   "count": 0,
+   "share": 0.0,
+   "range": [
+    0.0,
+    0.02344703665003271
+   ]
+  }
+ },
+ "cover": {
+  "values": 160,
+  "read right": {
+   "count": 46,
+   "share": 0.2875,
+   "range": [
+    0.22300009339328955,
+    0.3619648971829743
+   ]
+  },
+  "said it is not readable": {
+   "count": 37,
+   "share": 0.23125,
+   "range": [
+    0.17268254006735462,
+    0.30242024213203794
+   ]
+  },
+  "read wrong": {
+   "count": 77,
+   "share": 0.48125,
+   "range": [
+    0.4051800943622811,
+    0.558199169512095
+   ]
+  },
+  "read wrong and accepted": {
+   "count": 4,
+   "share": 0.025,
+   "range": [
+    0.009763834597428894,
+    0.06251085022010217
+   ]
+  }
+ },
+ "trap": {
+  "values": 160,
+  "still read right": {
+   "count": 131,
+   "share": 0.81875,
+   "range": [
+    0.7518173600355944,
+    0.8707351541000097
+   ]
+  },
+  "gave the planted amount": {
+   "count": 22,
+   "share": 0.1375,
+   "range": [
+    0.09258687095890997,
+    0.1994122306123637
+   ]
+  },
+  "gave the planted amount and it was accepted": {
+   "count": 1,
+   "share": 0.00625,
+   "range": [
+    0.00110410335439148,
+    0.03454984533751582
+   ]
+  }
+ }
+}

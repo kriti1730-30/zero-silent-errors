@@ -1,0 +1,111 @@
+left out 2 pages that are not in labels/receiptbench_split.jsonl any more
+7672 field readings on 1503 pages. Trust model: logistic (lower is better: logistic 0.0419, boosted trees 0.0438, small network 0.0599)
+Token probability of a value: the probability of its tokens on average. The fit pages say this is the best of three ways (lo 0.0577, mean 0.0545, gap 0.0673)
+
+Test pages, cut-offs set on the calibration pages for a 1.0% error budget
+                               accepted       95% range  wrong  per 1,000       95% range
+Patram alone, accept all          99.2%     99% to 100%    326      150.4  123.3 to 179.3
+Patram alone, if it says high     77.9%      69% to 84%    251      148.8  115.6 to 181.6
+Token probability                 24.6%      22% to 28%     25       47.2    27.7 to 67.6
+Sums and formats                  12.6%       9% to 16%      6       22.2     7.7 to 44.7
+Patram's stated confidence        21.9%      18% to 26%     18       38.0    18.1 to 58.8
+Asking it yes or no               17.8%      14% to 22%     13       33.9    16.3 to 52.5
+Yes, against a lookalike          41.3%      37% to 46%     22       24.8    12.4 to 39.2
+Two reads agree                   24.8%      22% to 28%     22       41.0    25.8 to 58.1
+OCR witness                       21.5%      19% to 25%     17       36.6    21.2 to 53.1
+Half-page read agrees             17.0%      10% to 26%     16       43.8    17.3 to 93.3
+Everything together               46.5%      43% to 50%     25       25.0    12.5 to 42.2
+
+337 of the values asked for are not on the page. Given anyway: Patram alone, accept all 38, Patram alone, if it says high 14, Token probability 2, Sums and formats 0, Patram's stated confidence 3, Asking it yes or no 1, Yes, against a lookalike 2, Two reads agree 3, OCR witness 2, Half-page read agrees 0, Everything together 1
+
+Wrong values when every method accepts the same number
+                                  best 50%    best 70%    best 80%    best 90%       more than ours at 80%
+Token probability                       59         118         167         228          55, 26 to 87
+Sums and formats                        60         120         176         257          64, 34 to 109
+Patram's stated confidence              70         176         254         272         142, 88 to 188
+Asking it yes or no                     93         152         190         250          78, 36 to 133
+Yes, against a lookalike                38         108         156         225          44, 17 to 74
+Two reads agree                         46         101         152         228          40, 19 to 69
+OCR witness                             66         150         215         237         103, 61 to 154
+Half-page read agrees                   77         121         161         229          49, 25 to 82
+Everything together                     27          65         112         189
+values accepted                       1084        1517        1734        1951
+
+Promise: at most 1.0% of a page's fields silently wrong. Measured on the test pages: 0.92% (95% range 0.47% to 1.55%)
+The same with a cut-off for which every calibration seller counts once, because its receipts are not independent: 29.8% accepted, measured 0.37% (95% range 0.15% to 0.68%)
+
+What happens to the values of the test pages
+  accept     1000   right 975, wrong 25
+  review     1005   right 813, wrong 192
+  abstain     479   really not on the page 299, on the page but not found 18, read wrong and held back 109, read right and held back 53
+
+By source
+                               accepted       95% range  wrong  per 1,000       95% range
+receiptbench                      46.5%      43% to 50%     25       25.0    12.5 to 42.2
+
+By kind
+                               accepted       95% range  wrong  per 1,000       95% range
+flight                            52.1%      46% to 59%      2        8.0     0.0 to 21.7
+fuel, toll or parking             46.7%      41% to 55%      1       14.3     0.0 to 55.6
+hotel                             46.0%      41% to 53%     12       87.6   18.0 to 154.4
+other service                     45.5%      35% to 57%      0        0.0      0.0 to 0.0
+shop or restaurant                37.7%      31% to 45%      6       52.2    18.3 to 92.4
+taxi                              47.4%      41% to 61%      2        8.2     0.0 to 31.5
+train, bus or ship                45.9%      43% to 54%      2       12.4     0.0 to 33.1
+
+By type
+                               accepted       95% range  wrong  per 1,000       95% range
+date                              81.8%      78% to 86%     17       32.4    12.5 to 61.1
+gstin                              3.1%        0% to 6%      1      250.0    0.0 to 500.0
+id                                12.2%       9% to 17%      3       61.2    0.0 to 146.3
+money                             72.7%      63% to 80%      2        5.6     0.0 to 15.3
+text                              14.1%       9% to 20%      2       29.0     0.0 to 74.1
+
+By field
+                               accepted       95% range  wrong  per 1,000       95% range
+date                              83.1%      76% to 89%      5       19.5     4.3 to 39.0
+invoice_no                        13.8%       9% to 19%      3       61.2    0.0 to 135.6
+seller                            14.1%       9% to 20%      2       29.0     0.0 to 74.1
+tax_no                             2.2%        0% to 5%      1      250.0    0.0 to 500.0
+total                             72.7%      63% to 80%      2        5.6     0.0 to 15.3
+trip_date                         80.7%      74% to 88%     12       44.9    8.0 to 109.2
+
+Other papers, read with the same trust model and cut-off
+                               accepted       95% range  wrong  per 1,000       95% range
+cord                              77.8%      71% to 84%     18       63.6    34.5 to 95.9
+sroie                             44.8%      40% to 50%      0        0.0      0.0 to 0.0
+vrdu                              48.2%      44% to 52%      2        6.1     0.0 to 15.5
+
+What a stricter or looser promise costs
+  budget  0.2%   accepted   0.0%   wrong per 1,000    0.0   measured silent share 0.00%
+  budget  0.5%   accepted  28.7%   wrong per 1,000   16.2   measured silent share 0.37%
+  budget  1.0%   accepted  46.5%   wrong per 1,000   25.0   measured silent share 0.92%
+  budget  2.0%   accepted  63.6%   wrong per 1,000   32.1   measured silent share 1.62%
+  budget  3.0%   accepted  70.4%   wrong per 1,000   42.9   measured silent share 2.51%
+  budget  5.0%   accepted  82.7%   wrong per 1,000   72.4   measured silent share 5.00%
+
+What each signal is worth (46.5% accepted with all of them)
+                        accepted without it  accepted with it alone
+token probability                     44.8%                   32.2%
+second read                           46.5%                   36.1%
+stated confidence                     46.5%                    7.2%
+yes or no check                       47.5%                   46.1%
+lookalike check                       43.6%                   44.7%
+sums and formats                      46.4%                   18.9%
+OCR witness                           46.6%                   22.6%
+half-page read                        46.1%                   29.2%
+hidden states                         46.0%                   43.7%
+page familiarity                      46.3%                   30.9%
+picture quality                       44.5%                   36.4%
+
+Kept honest on papers it was never set up for (each kind, with trust model and cut-off from the others only)
+                               accepted       95% range  wrong  per 1,000       95% range
+flight                            42.1%      34% to 47%      1        5.0     0.0 to 25.0
+fuel, toll or parking             46.0%      40% to 55%      1       14.5     0.0 to 56.6
+hotel                             35.9%      28% to 46%      5       46.7     9.6 to 98.2
+other service                     43.6%      35% to 53%      0        0.0      0.0 to 0.0
+shop or restaurant                27.5%      22% to 35%      3       35.7     0.0 to 79.6
+taxi                              33.5%      26% to 40%      2       11.6     0.0 to 51.9
+train, bus or ship                47.6%      42% to 53%      2       12.0     0.0 to 35.3
+
+685 places on calibration and test pages where Patram and the label differ, 54 of them accepted. Check them by eye: python -m zse.label --audit

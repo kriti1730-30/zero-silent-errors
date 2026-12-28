@@ -1,0 +1,15 @@
+left out 2 pages that are not in labels/receiptbench_split.jsonl any more
+
+Repeated readings (120 pages, 555 values, 71 of them wrong)
+            readings  errors exposed (AUROC)     95% range  extra seconds
+                   1                   0.674  0.61 to 0.74            2.3
+                   2                   0.751  0.67 to 0.82            4.6
+                   3                   0.767  0.69 to 0.84            6.9
+                   4                   0.780  0.70 to 0.85            9.3
+                   5                   0.790  0.71 to 0.86           11.6
+                   6                   0.814  0.75 to 0.87           13.9
+                   7                   0.820  0.75 to 0.88           16.2
+                   8                   0.823  0.75 to 0.88           18.5
+   token probability                   0.794  0.73 to 0.86            0.0
+ everything together                   0.857  0.79 to 0.92            9.6
+  our score without repeats, minus all 8 repeats: +0.033 (95% range -0.032 to +0.109)

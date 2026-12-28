@@ -1,0 +1,40 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 16
+ },
+ "runs": [
+  {
+   "name": "max_crops=4",
+   "max_crops": 4
+  },
+  {
+   "name": "max_crops=8",
+   "max_crops": 8
+  },
+  {
+   "name": "max_crops=12",
+   "max_crops": 12
+  },
+  {
+   "name": "max_crops=16",
+   "max_crops": 16
+  },
+  {
+   "name": "max_crops=24",
+   "max_crops": 24
+  },
+  {
+   "name": "max_crops=36",
+   "max_crops": 36
+  }
+ ]
+}

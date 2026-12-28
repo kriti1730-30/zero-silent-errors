@@ -1,0 +1,22 @@
+{
+ "what": "The finished checker (python -m zse.decide) with the real Patram on Kaggle, two T4 cards, 28 December 2026, 17:28 to 17:34. 11 receipts of ReceiptBench and one PDF with two pages.",
+ "pages": 13,
+ "read": 12,
+ "refused": [
+  "receiptbench_2_HotelBill_892"
+ ],
+ "seconds_a_page": {
+  "mean": 19.1,
+  "least": 10.2,
+  "most": 39.9
+ },
+ "statuses": {
+  "review": 26,
+  "accept": 34,
+  "abstain": 18
+ },
+ "pages_also_in_the_base_run": 7,
+ "values_compared": 37,
+ "same_reading_and_status": 37,
+ "largest_difference_of_the_chance": 0.0287
+}

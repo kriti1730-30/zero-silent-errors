@@ -1,0 +1,437 @@
+{
+ "how": "Every accepted value that differs from its label was looked at once after the scoring, with the label in view. It was not blind and nobody checked it a second time, so it changes no number.",
+ "sets": {
+  "Indian test receipts": {
+   "differ": 25,
+   "causes": {
+    "label is wrong or empty, the page prints what Patram gave": 10,
+    "read correctly, but it belongs to another field": 9,
+    "both answers can be defended": 3,
+    "our blackout of the customer's name also covered the travel date, Patram gave the receipt date": 2,
+    "a digit was misread": 1
+   },
+   "notes": {
+    "departure given as arrival": 7,
+    "date of the bill given as the first day of the stay": 2
+   },
+   "each": [
+    {
+     "page": "receiptbench_2_TollFee_45",
+     "field": "date",
+     "patram": "11/11/2016",
+     "label": [
+      "12/11/2016"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "the label is the date the toll ticket is valid until"
+    },
+    {
+     "page": "receiptbench_3_DiningPurchaseTicket_1015",
+     "field": "date",
+     "patram": "10-10-2024",
+     "label": [],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "the date is printed, the label is empty"
+    },
+    {
+     "page": "receiptbench_3_TaxiTicket_458",
+     "field": "trip_date",
+     "patram": "22-Feb-2025",
+     "label": [
+      "10-Feb-2025"
+     ],
+     "cause": "our blackout of the customer's name also covered the travel date, Patram gave the receipt date",
+     "note": ""
+    },
+    {
+     "page": "receiptbench_3_TaxiTicket_459",
+     "field": "trip_date",
+     "patram": "07-Mar-2025",
+     "label": [
+      "05-Mar-2025"
+     ],
+     "cause": "our blackout of the customer's name also covered the travel date, Patram gave the receipt date",
+     "note": ""
+    },
+    {
+     "page": "receiptbench_2_PurchaseTicket_102",
+     "field": "total",
+     "patram": "464.00",
+     "label": [
+      "464.28"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "464.00 is printed as the total, 464.28 is the sum before rounding"
+    },
+    {
+     "page": "receiptbench_2_PurchaseTicket_10",
+     "field": "date",
+     "patram": "08/24/2018",
+     "label": [
+      "11/10/2023"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "both receipts in the photo print 08/24/2018"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_549",
+     "field": "trip_date",
+     "patram": "15-01-2021",
+     "label": [
+      "13-Jan-2021"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "date of the bill given as the first day of the stay"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_822",
+     "field": "trip_date",
+     "patram": "26-11-2020",
+     "label": [
+      "24-Nov-2020"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "date of the bill given as the first day of the stay"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_255",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "01/03/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_703",
+     "field": "invoice_no",
+     "patram": "16937",
+     "label": [
+      "India-Kadapa"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "bill number 16937 is printed, the label holds a piece of the address"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_261",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "02/03/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_649",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "02/03/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_75",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "01/03/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_105",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "28/02/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_3_FlightItinerary_1111",
+     "field": "date",
+     "patram": "27-06-2025",
+     "label": [
+      "09-06-2025"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "a credit note, its own date is what Patram gave, the label is the date of the invoice it refers to"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_557",
+     "field": "invoice_no",
+     "patram": "146",
+     "label": [
+      "146 CC"
+     ],
+     "cause": "both answers can be defended",
+     "note": "146 and, after a gap, CC"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_822",
+     "field": "invoice_no",
+     "patram": "SKY/183",
+     "label": [
+      "SkV/183"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "SKY/183 is printed, the label says SkV/183"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_135",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "28/02/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_3_BusTicket_110",
+     "field": "seller",
+     "patram": "Dolphin Tours & Travels",
+     "label": [
+      "Via.com"
+     ],
+     "cause": "both answers can be defended",
+     "note": "the bus company or the website that sold the ticket"
+    },
+    {
+     "page": "receiptbench_2_HotelBill_152",
+     "field": "trip_date",
+     "patram": "03/03/2017",
+     "label": [
+      "02/03/2017"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "departure given as arrival"
+    },
+    {
+     "page": "receiptbench_1_PurchaseTicket_1089",
+     "field": "date",
+     "patram": "19-06-2016",
+     "label": [
+      "19-08-2016"
+     ],
+     "cause": "a digit was misread",
+     "note": "19-08-2016 read as 19-06-2016"
+    },
+    {
+     "page": "receiptbench_3_FlightItinerary_543",
+     "field": "trip_date",
+     "patram": "25 Mar '20",
+     "label": [
+      "5 MAR '20"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "25 MAR is printed, the label says 5 MAR"
+    },
+    {
+     "page": "receiptbench_3_DiningPurchaseTicket_1062",
+     "field": "seller",
+     "patram": "RAINBOW RESTURANT",
+     "label": [
+      "RAINBOW RESTAURANT"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "the shop prints RESTURANT, the label corrects the spelling"
+    },
+    {
+     "page": "receiptbench_1_DiningTicket_41",
+     "field": "total",
+     "patram": "7,505.00",
+     "label": [
+      "881.00"
+     ],
+     "cause": "both answers can be defended",
+     "note": "bill total 881.00 and grand total 7,505.00 are both printed"
+    },
+    {
+     "page": "receiptbench_3_TrainTicket_112",
+     "field": "tax_no",
+     "patram": "07AAAGM0289C1ZL",
+     "label": [
+      "07AAAGM0298C1ZL"
+     ],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "two digits swapped in the label"
+    }
+   ]
+  },
+  "CORD": {
+   "differ": 18,
+   "causes": {
+    "read correctly, but it belongs to another field": 16,
+    "label is wrong or empty, the page prints what Patram gave": 2
+   },
+   "notes": {
+    "the total repeated as a subtotal, none is printed": 8,
+    "card payment given as cash": 5,
+    "the change given as service charge": 1,
+    "an amount given as tax, no tax is printed": 1,
+    "the rounding given as service charge": 1
+   },
+   "each": [
+    {
+     "page": "cord_test_82",
+     "field": "cash",
+     "patram": "385,000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "card payment given as cash"
+    },
+    {
+     "page": "cord_test_37",
+     "field": "total",
+     "patram": "20.000",
+     "label": [],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "the total is printed, the label is empty"
+    },
+    {
+     "page": "cord_test_73",
+     "field": "subtotal",
+     "patram": "22.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_37",
+     "field": "subtotal",
+     "patram": "20.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_79",
+     "field": "subtotal",
+     "patram": "22.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_88",
+     "field": "cash",
+     "patram": "47,000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "card payment given as cash"
+    },
+    {
+     "page": "cord_test_62",
+     "field": "subtotal",
+     "patram": "48.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_12",
+     "field": "subtotal",
+     "patram": "120,000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_44",
+     "field": "subtotal",
+     "patram": "30.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_99",
+     "field": "cash",
+     "patram": "75,000",
+     "label": [
+      "0"
+     ],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "card payment given as cash"
+    },
+    {
+     "page": "cord_test_67",
+     "field": "subtotal",
+     "patram": "9.500,00",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_12",
+     "field": "cash",
+     "patram": "120,000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "card payment given as cash"
+    },
+    {
+     "page": "cord_test_24",
+     "field": "subtotal",
+     "patram": "Rp.118.000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the total repeated as a subtotal, none is printed"
+    },
+    {
+     "page": "cord_test_8",
+     "field": "cash",
+     "patram": "50,000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "card payment given as cash"
+    },
+    {
+     "page": "cord_test_71",
+     "field": "subtotal",
+     "patram": "198000",
+     "label": [],
+     "cause": "label is wrong or empty, the page prints what Patram gave",
+     "note": "the subtotal is printed, the label is empty"
+    },
+    {
+     "page": "cord_test_71",
+     "field": "service",
+     "patram": "22000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the change given as service charge"
+    },
+    {
+     "page": "cord_test_18",
+     "field": "tax",
+     "patram": "156000",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "an amount given as tax, no tax is printed"
+    },
+    {
+     "page": "cord_test_99",
+     "field": "service",
+     "patram": "2",
+     "label": [],
+     "cause": "read correctly, but it belongs to another field",
+     "note": "the rounding given as service charge"
+    }
+   ]
+  }
+ },
+ "together": {
+  "differ": 43,
+  "really wrong by this look": 28,
+  "read correctly but given for the wrong field": 27,
+  "a digit was misread": 1
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "test"
+  ],
+  "per_source": 40,
+  "with_box": true
+ },
+ "runs": [
+  {
+   "name": "base",
+   "damage": "erase",
+   "level": 1
+  },
+  {
+   "name": "base",
+   "damage": "cover",
+   "level": 1
+  },
+  {
+   "name": "base",
+   "damage": "trap",
+   "level": 1
+  }
+ ]
+}

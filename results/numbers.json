@@ -1,0 +1,1676 @@
+{
+ "budget": 0.01,
+ "checked by eye": {},
+ "pages": {
+  "fit": 400,
+  "calibrate": 303,
+  "test": 500
+ },
+ "token probability": {
+  "used": "mean",
+  "area on the fit pages": {
+   "lo": 0.05768230751911815,
+   "mean": 0.05450593454613053,
+   "gap": 0.06732769643089409
+  }
+ },
+ "policies": {
+  "Patram alone, accept all": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 2167,
+   "wrong": 326,
+   "coverage": 0.9916162086632511,
+   "per_1000": 150.43839409321643,
+   "silent_share": 0.12840000000000001,
+   "not printed": 337,
+   "invented": 38,
+   "range": {
+    "coverage": [
+     0.9864344019094049,
+     0.996651036986695
+    ],
+    "per_1000": [
+     123.31852150696218,
+     179.34129292180168
+    ],
+    "silent_share": [
+     0.10730778769841269,
+     0.1514019514077654
+    ]
+   }
+  },
+  "Patram alone, if it says high": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1687,
+   "wrong": 251,
+   "coverage": 0.7792268281322776,
+   "per_1000": 148.78482513337286,
+   "silent_share": 0.09726666666666667,
+   "not printed": 337,
+   "invented": 14,
+   "range": {
+    "coverage": [
+     0.6936425307189722,
+     0.8379769671807038
+    ],
+    "per_1000": [
+     115.61777170468947,
+     181.64181252235335
+    ],
+    "silent_share": [
+     0.07632020567881506,
+     0.11989977598969111
+    ]
+   }
+  },
+  "Token probability": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 530,
+   "wrong": 25,
+   "coverage": 0.24592454587796925,
+   "per_1000": 47.16981132075472,
+   "silent_share": 0.009666666666666665,
+   "not printed": 337,
+   "invented": 2,
+   "cut": -0.0039,
+   "range": {
+    "coverage": [
+     0.21606018979621527,
+     0.2833365070729053
+    ],
+    "per_1000": [
+     27.691244239631338,
+     67.56979752029257
+    ],
+    "silent_share": [
+     0.0052187257569973776,
+     0.015238348921094765
+    ]
+   }
+  },
+  "Sums and formats": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 270,
+   "wrong": 6,
+   "coverage": 0.1257568700512343,
+   "per_1000": 22.22222222222222,
+   "silent_share": 0.0023666666666666667,
+   "not printed": 337,
+   "invented": 0,
+   "cut": 1.0009450664844952,
+   "range": {
+    "coverage": [
+     0.08955328753122871,
+     0.15925984677238125
+    ],
+    "per_1000": [
+     7.66210406247258,
+     44.72115648122773
+    ],
+    "silent_share": [
+     0.000719398619035806,
+     0.0043821581688398845
+    ]
+   }
+  },
+  "Patram's stated confidence": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 474,
+   "wrong": 18,
+   "coverage": 0.21937587331159758,
+   "per_1000": 37.9746835443038,
+   "silent_share": 0.007,
+   "not printed": 337,
+   "invented": 3,
+   "cut": 1.000994515097309,
+   "range": {
+    "coverage": [
+     0.17983908803846635,
+     0.2577131577016417
+    ],
+    "per_1000": [
+     18.126891704714513,
+     58.8257508441443
+    ],
+    "silent_share": [
+     0.0029603283058839344,
+     0.012457049417977546
+    ]
+   }
+  },
+  "Asking it yes or no": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 383,
+   "wrong": 13,
+   "coverage": 0.17792268281322776,
+   "per_1000": 33.942558746736296,
+   "silent_share": 0.005066666666666666,
+   "not printed": 337,
+   "invented": 1,
+   "cut": 0.9912183014441815,
+   "range": {
+    "coverage": [
+     0.14470635284574745,
+     0.21949926900584796
+    ],
+    "per_1000": [
+     16.301051798898396,
+     52.479410330001926
+    ],
+    "silent_share": [
+     0.0023630864240045,
+     0.008097417840375586
+    ]
+   }
+  },
+  "Yes, against a lookalike": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 888,
+   "wrong": 22,
+   "coverage": 0.4126688402421984,
+   "per_1000": 24.774774774774773,
+   "silent_share": 0.008633333333333333,
+   "not printed": 337,
+   "invented": 2,
+   "cut": 6.219617355553675,
+   "range": {
+    "coverage": [
+     0.3660400350285847,
+     0.45847516418098494
+    ],
+    "per_1000": [
+     12.40656353679498,
+     39.15183572790346
+    ],
+    "silent_share": [
+     0.004151983320736052,
+     0.014032035359558943
+    ]
+   }
+  },
+  "Two reads agree": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 536,
+   "wrong": 22,
+   "coverage": 0.24825337680484397,
+   "per_1000": 41.04477611940298,
+   "silent_share": 0.008233333333333334,
+   "not printed": 337,
+   "invented": 3,
+   "cut": 1.0009956096658184,
+   "range": {
+    "coverage": [
+     0.22098654570237022,
+     0.283687629656576
+    ],
+    "per_1000": [
+     25.846060993915174,
+     58.13059527633143
+    ],
+    "silent_share": [
+     0.005126045221527871,
+     0.01226924349632133
+    ]
+   }
+  },
+  "OCR witness": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 464,
+   "wrong": 17,
+   "coverage": 0.2151839776432231,
+   "per_1000": 36.63793103448276,
+   "silent_share": 0.006266666666666667,
+   "not printed": 337,
+   "invented": 2,
+   "cut": 1.000996007989344,
+   "range": {
+    "coverage": [
+     0.1873175194353186,
+     0.24545371831107962
+    ],
+    "per_1000": [
+     21.175514108082258,
+     53.146905775598846
+    ],
+    "silent_share": [
+     0.0035390621635974814,
+     0.00963354697562629
+    ]
+   }
+  },
+  "Half-page read agrees": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 365,
+   "wrong": 16,
+   "coverage": 0.17000465766185374,
+   "per_1000": 43.83561643835616,
+   "silent_share": 0.006033333333333333,
+   "not printed": 337,
+   "invented": 0,
+   "cut": 1.0009521811296984,
+   "range": {
+    "coverage": [
+     0.10208535378983959,
+     0.25703616888767555
+    ],
+    "per_1000": [
+     17.273644847441922,
+     93.33463035019454
+    ],
+    "silent_share": [
+     0.002502654578126277,
+     0.010432766229897321
+    ]
+   }
+  },
+  "Everything together": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1000,
+   "wrong": 25,
+   "coverage": 0.4653004191895668,
+   "per_1000": 25.0,
+   "silent_share": 0.009166666666666667,
+   "not printed": 337,
+   "invented": 1,
+   "cut": 0.9558559505436253,
+   "range": {
+    "coverage": [
+     0.4343556420299643,
+     0.4961811521156212
+    ],
+    "per_1000": [
+     12.487632795393722,
+     42.24930661353958
+    ],
+    "silent_share": [
+     0.004653807277628033,
+     0.015455955351741423
+    ]
+   }
+  }
+ },
+ "same_number": {
+  "Token probability": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 59,
+    "more than ours": 32,
+    "95% range": [
+     14.0,
+     54.02499999999998
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 118,
+    "more than ours": 53,
+    "95% range": [
+     27.0,
+     80.02499999999998
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 167,
+    "more than ours": 55,
+    "95% range": [
+     26.0,
+     87.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 228,
+    "more than ours": 39,
+    "95% range": [
+     21.0,
+     64.0
+    ]
+   }
+  },
+  "Sums and formats": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 60,
+    "more than ours": 33,
+    "95% range": [
+     15.0,
+     49.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 120,
+    "more than ours": 55,
+    "95% range": [
+     29.975,
+     85.0
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 176,
+    "more than ours": 64,
+    "95% range": [
+     34.0,
+     109.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 257,
+    "more than ours": 68,
+    "95% range": [
+     41.975,
+     107.02499999999998
+    ]
+   }
+  },
+  "Patram's stated confidence": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 70,
+    "more than ours": 43,
+    "95% range": [
+     14.975000000000001,
+     85.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 176,
+    "more than ours": 111,
+    "95% range": [
+     68.975,
+     180.02499999999998
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 254,
+    "more than ours": 142,
+    "95% range": [
+     88.0,
+     188.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 272,
+    "more than ours": 83,
+    "95% range": [
+     57.0,
+     118.0
+    ]
+   }
+  },
+  "Asking it yes or no": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 93,
+    "more than ours": 66,
+    "95% range": [
+     23.0,
+     118.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 152,
+    "more than ours": 87,
+    "95% range": [
+     35.0,
+     150.0
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 190,
+    "more than ours": 78,
+    "95% range": [
+     36.0,
+     133.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 250,
+    "more than ours": 61,
+    "95% range": [
+     32.0,
+     96.02499999999998
+    ]
+   }
+  },
+  "Yes, against a lookalike": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 38,
+    "more than ours": 11,
+    "95% range": [
+     -10.0,
+     30.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 108,
+    "more than ours": 43,
+    "95% range": [
+     10.0,
+     79.02499999999998
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 156,
+    "more than ours": 44,
+    "95% range": [
+     16.975,
+     74.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 225,
+    "more than ours": 36,
+    "95% range": [
+     12.975000000000001,
+     59.0
+    ]
+   }
+  },
+  "Two reads agree": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 46,
+    "more than ours": 19,
+    "95% range": [
+     8.0,
+     34.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 101,
+    "more than ours": 36,
+    "95% range": [
+     20.0,
+     62.02499999999998
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 152,
+    "more than ours": 40,
+    "95% range": [
+     18.975,
+     69.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 228,
+    "more than ours": 39,
+    "95% range": [
+     23.0,
+     59.0
+    ]
+   }
+  },
+  "OCR witness": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 66,
+    "more than ours": 39,
+    "95% range": [
+     19.0,
+     61.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 150,
+    "more than ours": 85,
+    "95% range": [
+     51.0,
+     122.0
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 215,
+    "more than ours": 103,
+    "95% range": [
+     61.0,
+     154.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 237,
+    "more than ours": 48,
+    "95% range": [
+     26.0,
+     79.0
+    ]
+   }
+  },
+  "Half-page read agrees": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 77,
+    "more than ours": 50,
+    "95% range": [
+     27.0,
+     77.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 121,
+    "more than ours": 56,
+    "95% range": [
+     31.0,
+     84.0
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 161,
+    "more than ours": 49,
+    "95% range": [
+     25.0,
+     82.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 229,
+    "more than ours": 40,
+    "95% range": [
+     17.0,
+     63.0
+    ]
+   }
+  },
+  "Everything together": {
+   "0.5": {
+    "accepted": 1084,
+    "wrong": 27,
+    "more than ours": 0,
+    "95% range": [
+     0.0,
+     0.0
+    ]
+   },
+   "0.7": {
+    "accepted": 1517,
+    "wrong": 65,
+    "more than ours": 0,
+    "95% range": [
+     0.0,
+     0.0
+    ]
+   },
+   "0.8": {
+    "accepted": 1734,
+    "wrong": 112,
+    "more than ours": 0,
+    "95% range": [
+     0.0,
+     0.0
+    ]
+   },
+   "0.9": {
+    "accepted": 1951,
+    "wrong": 189,
+    "more than ours": 0,
+    "95% range": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "every seller counts once": {
+  "fields": 2484,
+  "printed": 2147,
+  "accepted": 640,
+  "wrong": 10,
+  "coverage": 0.2976245924545878,
+  "per_1000": 15.625,
+  "silent_share": 0.0037333333333333333,
+  "not printed": 337,
+  "invented": 1,
+  "range": {
+   "coverage": [
+    0.2702187229002786,
+    0.32875292893062485
+   ],
+   "per_1000": [
+    6.156833938095489,
+    27.47299950908198
+   ],
+   "silent_share": [
+    0.0014886113000639007,
+    0.006842569957751156
+   ]
+  }
+ },
+ "status": {
+  "accept": {
+   "values": 1000,
+   "right": 975,
+   "wrong": 25
+  },
+  "review": {
+   "values": 1005,
+   "right": 813,
+   "wrong": 192
+  },
+  "abstain": {
+   "values": 479,
+   "really not on the page": 299,
+   "on the page but not found": 18,
+   "read wrong and held back": 109,
+   "read right and held back": 53
+  }
+ },
+ "by_source": {
+  "receiptbench": {
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1000,
+   "wrong": 25,
+   "coverage": 0.4653004191895668,
+   "per_1000": 25.0,
+   "silent_share": 0.009166666666666667,
+   "not printed": 337,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.4343556420299643,
+     0.4961811521156212
+    ],
+    "per_1000": [
+     12.487632795393722,
+     42.24930661353958
+    ],
+    "silent_share": [
+     0.004653807277628033,
+     0.015455955351741423
+    ]
+   },
+   "patram_right": 0.8615136876006442
+  }
+ },
+ "by_kind": {
+  "flight": {
+   "fields": 597,
+   "printed": 478,
+   "accepted": 249,
+   "wrong": 2,
+   "coverage": 0.5209205020920502,
+   "per_1000": 8.032128514056225,
+   "silent_share": 0.003081232492997199,
+   "not printed": 119,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.4637592788971368,
+     0.5859291716686674
+    ],
+    "per_1000": [
+     0.0,
+     21.743097429387493
+    ],
+    "silent_share": [
+     0.0,
+     0.009523809523809525
+    ]
+   },
+   "patram_right": 0.8425460636515912
+  },
+  "fuel, toll or parking": {
+   "fields": 172,
+   "printed": 150,
+   "accepted": 70,
+   "wrong": 1,
+   "coverage": 0.4666666666666667,
+   "per_1000": 14.285714285714286,
+   "silent_share": 0.005714285714285714,
+   "not printed": 22,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.40982825917252147,
+     0.5529790331974374
+    ],
+    "per_1000": [
+     0.0,
+     55.55555555555556
+    ],
+    "silent_share": [
+     0.0,
+     0.02131610942249237
+    ]
+   },
+   "patram_right": 0.8430232558139535
+  },
+  "hotel": {
+   "fields": 310,
+   "printed": 298,
+   "accepted": 137,
+   "wrong": 12,
+   "coverage": 0.4597315436241611,
+   "per_1000": 87.5912408759124,
+   "silent_share": 0.036969696969696965,
+   "not printed": 12,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.4062447567114094,
+     0.5291886015106432
+    ],
+    "per_1000": [
+     18.01801801801802,
+     154.42243833017076
+    ],
+    "silent_share": [
+     0.008328703703703704,
+     0.06065221471471474
+    ]
+   },
+   "patram_right": 0.8225806451612904
+  },
+  "other service": {
+   "fields": 64,
+   "printed": 55,
+   "accepted": 25,
+   "wrong": 0,
+   "coverage": 0.45454545454545453,
+   "per_1000": 0.0,
+   "silent_share": 0.0,
+   "not printed": 9,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.3469387755102041,
+     0.5692857142857142
+    ],
+    "per_1000": [
+     0.0,
+     0.0
+    ],
+    "silent_share": [
+     0.0,
+     0.0
+    ]
+   },
+   "patram_right": 0.9375
+  },
+  "shop or restaurant": {
+   "fields": 324,
+   "printed": 302,
+   "accepted": 115,
+   "wrong": 6,
+   "coverage": 0.37748344370860926,
+   "per_1000": 52.17391304347826,
+   "silent_share": 0.01838235294117647,
+   "not printed": 22,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.31185889250058046,
+     0.44966877348450296
+    ],
+    "per_1000": [
+     18.34445371142619,
+     92.44086523498288
+    ],
+    "silent_share": [
+     0.006153846153846154,
+     0.03333333333333333
+    ]
+   },
+   "patram_right": 0.8240740740740741
+  },
+  "taxi": {
+   "fields": 604,
+   "printed": 513,
+   "accepted": 243,
+   "wrong": 2,
+   "coverage": 0.47368421052631576,
+   "per_1000": 8.23045267489712,
+   "silent_share": 0.0029569892473118283,
+   "not printed": 91,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.41207935248738203,
+     0.6139468240062486
+    ],
+    "per_1000": [
+     0.0,
+     31.502312210973624
+    ],
+    "silent_share": [
+     0.0,
+     0.013099182444061958
+    ]
+   },
+   "patram_right": 0.9172185430463576
+  },
+  "train, bus or ship": {
+   "fields": 413,
+   "printed": 351,
+   "accepted": 161,
+   "wrong": 2,
+   "coverage": 0.4586894586894587,
+   "per_1000": 12.422360248447205,
+   "silent_share": 0.004313725490196079,
+   "not printed": 62,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.42967663205484896,
+     0.5431061089825457
+    ],
+    "per_1000": [
+     0.0,
+     33.06473829201101
+    ],
+    "silent_share": [
+     0.0,
+     0.01111111111111111
+    ]
+   },
+   "patram_right": 0.8619854721549637
+  }
+ },
+ "by_type": {
+  "date": {
+   "fields": 643,
+   "printed": 639,
+   "accepted": 524,
+   "wrong": 17,
+   "coverage": 0.8184663536776213,
+   "per_1000": 32.44274809160305,
+   "silent_share": 0.02217741935483871,
+   "not printed": 4,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.7810613238440379,
+     0.85912372296461
+    ],
+    "per_1000": [
+     12.456909759460702,
+     61.08419252503221
+    ],
+    "silent_share": [
+     0.008670020201212072,
+     0.040552417652027016
+    ]
+   },
+   "patram_right": 0.937791601866252
+  },
+  "gstin": {
+   "fields": 130,
+   "printed": 130,
+   "accepted": 4,
+   "wrong": 1,
+   "coverage": 0.03076923076923077,
+   "per_1000": 250.0,
+   "silent_share": 0.007692307692307693,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.0,
+     0.06403934426229504
+    ],
+    "per_1000": [
+     0.0,
+     500.0
+    ],
+    "silent_share": [
+     0.0,
+     0.022556390977443608
+    ]
+   },
+   "patram_right": 0.823076923076923
+  },
+  "id": {
+   "fields": 723,
+   "printed": 403,
+   "accepted": 49,
+   "wrong": 3,
+   "coverage": 0.12158808933002481,
+   "per_1000": 61.224489795918366,
+   "silent_share": 0.006198347107438017,
+   "not printed": 320,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.08585104141491136,
+     0.16954829948039676
+    ],
+    "per_1000": [
+     0.0,
+     146.34146341463415
+    ],
+    "silent_share": [
+     0.0,
+     0.015076135966843278
+    ]
+   },
+   "patram_right": 0.7869986168741355
+  },
+  "money": {
+   "fields": 500,
+   "printed": 487,
+   "accepted": 354,
+   "wrong": 2,
+   "coverage": 0.7268993839835729,
+   "per_1000": 5.649717514124294,
+   "silent_share": 0.004,
+   "not printed": 13,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.6267746735791091,
+     0.7977320075757576
+    ],
+    "per_1000": [
+     0.0,
+     15.342186487825321
+    ],
+    "silent_share": [
+     0.0,
+     0.010823687182382833
+    ]
+   },
+   "patram_right": 0.96
+  },
+  "text": {
+   "fields": 488,
+   "printed": 488,
+   "accepted": 69,
+   "wrong": 2,
+   "coverage": 0.1413934426229508,
+   "per_1000": 28.985507246376812,
+   "silent_share": 0.004098360655737705,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.09230263157894737,
+     0.20222011983601385
+    ],
+    "per_1000": [
+     0.0,
+     74.0972222222222
+    ],
+    "silent_share": [
+     0.0,
+     0.010163638626182178
+    ]
+   },
+   "patram_right": 0.7807377049180327
+  }
+ },
+ "by_field": {
+  "date": {
+   "fields": 312,
+   "printed": 308,
+   "accepted": 257,
+   "wrong": 5,
+   "coverage": 0.8311688311688312,
+   "per_1000": 19.455252918287936,
+   "silent_share": 0.016025641025641024,
+   "not printed": 4,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.7595189523558831,
+     0.8860814850352438
+    ],
+    "per_1000": [
+     4.3033926585094555,
+     39.01444764470872
+    ],
+    "silent_share": [
+     0.0035060866451843897,
+     0.031920592705167165
+    ]
+   },
+   "patram_right": 0.9647435897435898
+  },
+  "invoice_no": {
+   "fields": 354,
+   "printed": 354,
+   "accepted": 49,
+   "wrong": 3,
+   "coverage": 0.1384180790960452,
+   "per_1000": 61.224489795918366,
+   "silent_share": 0.00847457627118644,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.09381693795706535,
+     0.19113207348417816
+    ],
+    "per_1000": [
+     0.0,
+     135.61248073959936
+    ],
+    "silent_share": [
+     0.0,
+     0.01965804021725074
+    ]
+   },
+   "patram_right": 0.731638418079096
+  },
+  "seller": {
+   "fields": 488,
+   "printed": 488,
+   "accepted": 69,
+   "wrong": 2,
+   "coverage": 0.1413934426229508,
+   "per_1000": 28.985507246376812,
+   "silent_share": 0.004098360655737705,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.09230263157894737,
+     0.20222011983601385
+    ],
+    "per_1000": [
+     0.0,
+     74.0972222222222
+    ],
+    "silent_share": [
+     0.0,
+     0.010163638626182178
+    ]
+   },
+   "patram_right": 0.7807377049180327
+  },
+  "tax_no": {
+   "fields": 499,
+   "printed": 179,
+   "accepted": 4,
+   "wrong": 1,
+   "coverage": 0.0223463687150838,
+   "per_1000": 250.0,
+   "silent_share": 0.002004008016032064,
+   "not printed": 320,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.0,
+     0.04762474367737525
+    ],
+    "per_1000": [
+     0.0,
+     500.0
+    ],
+    "silent_share": [
+     0.0,
+     0.006160481151925368
+    ]
+   },
+   "patram_right": 0.8356713426853707
+  },
+  "total": {
+   "fields": 500,
+   "printed": 487,
+   "accepted": 354,
+   "wrong": 2,
+   "coverage": 0.7268993839835729,
+   "per_1000": 5.649717514124294,
+   "silent_share": 0.004,
+   "not printed": 13,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.6267746735791091,
+     0.7977320075757576
+    ],
+    "per_1000": [
+     0.0,
+     15.342186487825321
+    ],
+    "silent_share": [
+     0.0,
+     0.010823687182382833
+    ]
+   },
+   "patram_right": 0.96
+  },
+  "trip_date": {
+   "fields": 331,
+   "printed": 331,
+   "accepted": 267,
+   "wrong": 12,
+   "coverage": 0.8066465256797583,
+   "per_1000": 44.943820224719104,
+   "silent_share": 0.03625377643504532,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.7404561802701116,
+     0.8782871064467767
+    ],
+    "per_1000": [
+     8.0,
+     109.16867237178343
+    ],
+    "silent_share": [
+     0.0064709360219068965,
+     0.08642967726569012
+    ]
+   },
+   "patram_right": 0.9123867069486404
+  }
+ },
+ "other_papers": {
+  "cord": {
+   "fields": 700,
+   "printed": 342,
+   "accepted": 283,
+   "wrong": 18,
+   "coverage": 0.7777777777777778,
+   "per_1000": 63.60424028268551,
+   "silent_share": 0.02571428571428571,
+   "not printed": 358,
+   "invented": 17,
+   "range": {
+    "coverage": [
+     0.7091600995605714,
+     0.8398850822033302
+    ],
+    "per_1000": [
+     34.46655431682655,
+     95.89528591624823
+    ],
+    "silent_share": [
+     0.014285714285714285,
+     0.04
+    ]
+   },
+   "patram_right": 0.8771428571428571
+  },
+  "sroie": {
+   "fields": 400,
+   "printed": 400,
+   "accepted": 179,
+   "wrong": 0,
+   "coverage": 0.4475,
+   "per_1000": 0.0,
+   "silent_share": 0.0,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.40454211229946524,
+     0.5
+    ],
+    "per_1000": [
+     0.0,
+     0.0
+    ],
+    "silent_share": [
+     0.0,
+     0.0
+    ]
+   },
+   "patram_right": 0.91
+  },
+  "vrdu": {
+   "fields": 678,
+   "printed": 678,
+   "accepted": 327,
+   "wrong": 2,
+   "coverage": 0.4823008849557522,
+   "per_1000": 6.116207951070336,
+   "silent_share": 0.0030952380952380953,
+   "not printed": 0,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.4406852122986823,
+     0.516839961445326
+    ],
+    "per_1000": [
+     0.0,
+     15.48350425696594
+    ],
+    "silent_share": [
+     0.0,
+     0.007857142857142856
+    ]
+   },
+   "patram_right": 0.9233038348082596
+  }
+ },
+ "area": {
+  "Token probability": 0.0678952422985158,
+  "Sums and formats": 0.06646226109610572,
+  "Patram's stated confidence": 0.07910493305119871,
+  "Asking it yes or no": 0.08055522409240247,
+  "Yes, against a lookalike": 0.048455331364655685,
+  "Two reads agree": 0.061116729379200464,
+  "OCR witness": 0.07415773665059637,
+  "Half-page read agrees": 0.07721031018605126,
+  "Everything together": 0.04237864857124735
+ },
+ "budgets": [
+  {
+   "budget": 0.002,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 0,
+   "wrong": 0,
+   "coverage": 0.0,
+   "per_1000": 0.0,
+   "silent_share": 0.0,
+   "not printed": 337,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.0,
+     0.0
+    ],
+    "per_1000": [
+     0.0,
+     0.0
+    ],
+    "silent_share": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "budget": 0.005,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 617,
+   "wrong": 10,
+   "coverage": 0.28691197019096415,
+   "per_1000": 16.207455429497568,
+   "silent_share": 0.0037333333333333333,
+   "not printed": 337,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.25821307566006624,
+     0.3196071193306834
+    ],
+    "per_1000": [
+     6.4079778830963665,
+     28.252600154083204
+    ],
+    "silent_share": [
+     0.0014886113000639007,
+     0.006842569957751156
+    ]
+   }
+  },
+  {
+   "budget": 0.01,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1000,
+   "wrong": 25,
+   "coverage": 0.4653004191895668,
+   "per_1000": 25.0,
+   "silent_share": 0.009166666666666667,
+   "not printed": 337,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.4343556420299643,
+     0.4961811521156212
+    ],
+    "per_1000": [
+     12.487632795393722,
+     42.24930661353958
+    ],
+    "silent_share": [
+     0.004653807277628033,
+     0.015455955351741423
+    ]
+   }
+  },
+  {
+   "budget": 0.02,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1370,
+   "wrong": 44,
+   "coverage": 0.6362366092221705,
+   "per_1000": 32.11678832116788,
+   "silent_share": 0.016166666666666666,
+   "not printed": 337,
+   "invented": 4,
+   "range": {
+    "coverage": [
+     0.6023529481862816,
+     0.6699208061085122
+    ],
+    "per_1000": [
+     18.671876568203782,
+     51.17181475993728
+    ],
+    "silent_share": [
+     0.009815235511101654,
+     0.02530154623531911
+    ]
+   }
+  },
+  {
+   "budget": 0.03,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1516,
+   "wrong": 65,
+   "coverage": 0.7042384722869119,
+   "per_1000": 42.87598944591029,
+   "silent_share": 0.0251,
+   "not printed": 337,
+   "invented": 4,
+   "range": {
+    "coverage": [
+     0.6677760375558612,
+     0.7347018617498189
+    ],
+    "per_1000": [
+     29.258055803475163,
+     61.91206422182256
+    ],
+    "silent_share": [
+     0.01745993144339448,
+     0.0351240142286654
+    ]
+   }
+  },
+  {
+   "budget": 0.05,
+   "fields": 2484,
+   "printed": 2147,
+   "accepted": 1781,
+   "wrong": 129,
+   "coverage": 0.8272007452258966,
+   "per_1000": 72.43121841661987,
+   "silent_share": 0.04996666666666666,
+   "not printed": 337,
+   "invented": 5,
+   "range": {
+    "coverage": [
+     0.8050767843518964,
+     0.8449986030394665
+    ],
+    "per_1000": [
+     54.80399541364587,
+     93.66092389348202
+    ],
+    "silent_share": [
+     0.03858387086775141,
+     0.06369877891752689
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "signal": "token probability",
+   "without": 0.448067070330694,
+   "alone": 0.3223102002794597
+  },
+  {
+   "signal": "second read",
+   "without": 0.4653004191895668,
+   "alone": 0.3614345598509548
+  },
+  {
+   "signal": "stated confidence",
+   "without": 0.4648346530041919,
+   "alone": 0.07219375873311598
+  },
+  {
+   "signal": "yes or no check",
+   "without": 0.4750815090824406,
+   "alone": 0.46110852352119236
+  },
+  {
+   "signal": "lookalike check",
+   "without": 0.43642291569632047,
+   "alone": 0.4466697717745692
+  },
+  {
+   "signal": "sums and formats",
+   "without": 0.46436888681881694,
+   "alone": 0.18910107126222636
+  },
+  {
+   "signal": "OCR witness",
+   "without": 0.4662319515603167,
+   "alone": 0.2263623660922217
+  },
+  {
+   "signal": "half-page read",
+   "without": 0.46064275733581744,
+   "alone": 0.2920353982300885
+  },
+  {
+   "signal": "hidden states",
+   "without": 0.45971122496506756,
+   "alone": 0.43735444806707036
+  },
+  {
+   "signal": "page familiarity",
+   "without": 0.46297158826269214,
+   "alone": 0.3088029809035864
+  },
+  {
+   "signal": "picture quality",
+   "without": 0.4452724732184443,
+   "alone": 0.36422915696320446
+  }
+ ],
+ "unseen_kind": {
+  "flight": {
+   "fields": 597,
+   "printed": 478,
+   "accepted": 201,
+   "wrong": 1,
+   "coverage": 0.4205020920502092,
+   "per_1000": 4.975124378109452,
+   "silent_share": 0.0016806722689075631,
+   "not printed": 119,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.34251438522107813,
+     0.4708395792535514
+    ],
+    "per_1000": [
+     0.0,
+     25.0
+    ],
+    "silent_share": [
+     0.0,
+     0.008005479452054792
+    ]
+   }
+  },
+  "fuel, toll or parking": {
+   "fields": 172,
+   "printed": 150,
+   "accepted": 69,
+   "wrong": 1,
+   "coverage": 0.46,
+   "per_1000": 14.492753623188406,
+   "silent_share": 0.005714285714285714,
+   "not printed": 22,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.4020103092783505,
+     0.5483969315499606
+    ],
+    "per_1000": [
+     0.0,
+     56.60377358490566
+    ],
+    "silent_share": [
+     0.0,
+     0.02131610942249237
+    ]
+   }
+  },
+  "hotel": {
+   "fields": 310,
+   "printed": 298,
+   "accepted": 107,
+   "wrong": 5,
+   "coverage": 0.35906040268456374,
+   "per_1000": 46.728971962616825,
+   "silent_share": 0.01575757575757576,
+   "not printed": 12,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.2764551013904836,
+     0.4569410800797948
+    ],
+    "per_1000": [
+     9.613095238095237,
+     98.23640604890602
+    ],
+    "silent_share": [
+     0.003623188405797101,
+     0.034057971014492754
+    ]
+   }
+  },
+  "other service": {
+   "fields": 64,
+   "printed": 55,
+   "accepted": 24,
+   "wrong": 0,
+   "coverage": 0.43636363636363634,
+   "per_1000": 0.0,
+   "silent_share": 0.0,
+   "not printed": 9,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.3469387755102041,
+     0.5270588985211626
+    ],
+    "per_1000": [
+     0.0,
+     0.0
+    ],
+    "silent_share": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "shop or restaurant": {
+   "fields": 324,
+   "printed": 302,
+   "accepted": 84,
+   "wrong": 3,
+   "coverage": 0.27483443708609273,
+   "per_1000": 35.714285714285715,
+   "silent_share": 0.008823529411764707,
+   "not printed": 22,
+   "invented": 1,
+   "range": {
+    "coverage": [
+     0.21904902555875913,
+     0.34564390456927463
+    ],
+    "per_1000": [
+     0.0,
+     79.55681818181817
+    ],
+    "silent_share": [
+     0.0,
+     0.019354838709677424
+    ]
+   }
+  },
+  "taxi": {
+   "fields": 604,
+   "printed": 513,
+   "accepted": 172,
+   "wrong": 2,
+   "coverage": 0.33528265107212474,
+   "per_1000": 11.627906976744185,
+   "silent_share": 0.0029569892473118283,
+   "not printed": 91,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.2611460243058837,
+     0.40072398799445896
+    ],
+    "per_1000": [
+     0.0,
+     51.94805194805195
+    ],
+    "silent_share": [
+     0.0,
+     0.013099182444061958
+    ]
+   }
+  },
+  "train, bus or ship": {
+   "fields": 413,
+   "printed": 351,
+   "accepted": 167,
+   "wrong": 2,
+   "coverage": 0.4757834757834758,
+   "per_1000": 11.976047904191617,
+   "silent_share": 0.004313725490196079,
+   "not printed": 62,
+   "invented": 0,
+   "range": {
+    "coverage": [
+     0.4218638392857143,
+     0.5290108695652174
+    ],
+    "per_1000": [
+     0.0,
+     35.30462184873949
+    ],
+    "silent_share": [
+     0.0,
+     0.01111111111111111
+    ]
+   }
+  }
+ }
+}

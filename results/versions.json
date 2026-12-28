@@ -1,0 +1,130 @@
+{
+ "what": "python -m zse.evaluate runs/base --budget 0.01 --quick on the 500 Indian test pages, on two machines and with two sets of library versions. 28 December 2026.",
+ "runs": [
+  {
+   "machine": "Windows 11, Python 3.11",
+   "versions": "numpy 2.4.6, pandas 3.1.2, scipy 1.17.1, scikit-learn 1.9.1 (requirements-laptop.txt)",
+   "budgets": [
+    {
+     "budget": 0.005,
+     "accepted": 617,
+     "wrong": 10
+    },
+    {
+     "budget": 0.01,
+     "accepted": 1000,
+     "wrong": 25
+    },
+    {
+     "budget": 0.02,
+     "accepted": 1370,
+     "wrong": 44
+    },
+    {
+     "budget": 0.03,
+     "accepted": 1516,
+     "wrong": 65
+    },
+    {
+     "budget": 0.05,
+     "accepted": 1781,
+     "wrong": 129
+    }
+   ],
+   "note": "the numbers in all documents"
+  },
+  {
+   "machine": "Linux on Kaggle, Python 3.13",
+   "versions": "numpy 2.4.6, pandas 3.1.2, scipy 1.17.1, scikit-learn 1.9.1 (requirements-laptop.txt)",
+   "budgets": [
+    {
+     "budget": 0.005,
+     "accepted": 616,
+     "wrong": 10
+    },
+    {
+     "budget": 0.01,
+     "accepted": 1001,
+     "wrong": 25
+    },
+    {
+     "budget": 0.02,
+     "accepted": 1370,
+     "wrong": 44
+    },
+    {
+     "budget": 0.03,
+     "accepted": 1516,
+     "wrong": 65
+    },
+    {
+     "budget": 0.05,
+     "accepted": 1781,
+     "wrong": 129
+    }
+   ]
+  },
+  {
+   "machine": "Windows 11, Python 3.11",
+   "versions": "numpy 2.0.2, pandas 2.2.3, scikit-learn 1.6.1",
+   "budgets": [
+    {
+     "budget": 0.005,
+     "accepted": 607,
+     "wrong": 10
+    },
+    {
+     "budget": 0.01,
+     "accepted": 996,
+     "wrong": 23
+    },
+    {
+     "budget": 0.02,
+     "accepted": 1363,
+     "wrong": 43
+    },
+    {
+     "budget": 0.03,
+     "accepted": 1508,
+     "wrong": 62
+    },
+    {
+     "budget": 0.05,
+     "accepted": 1776,
+     "wrong": 127
+    }
+   ]
+  },
+  {
+   "machine": "Linux on Kaggle, Python 3.13",
+   "versions": "as installed by Kaggle: numpy 2.1.3, pandas 2.3.3, scikit-learn 1.6.1",
+   "budgets": [
+    {
+     "budget": 0.005,
+     "accepted": 619,
+     "wrong": 10
+    },
+    {
+     "budget": 0.01,
+     "accepted": 1002,
+     "wrong": 24
+    },
+    {
+     "budget": 0.02,
+     "accepted": 1362,
+     "wrong": 43
+    },
+    {
+     "budget": 0.03,
+     "accepted": 1478,
+     "wrong": 56
+    },
+    {
+     "budget": 0.05,
+     "accepted": 1782,
+     "wrong": 129
+    }
+   ]
+  }
+ ]
+}

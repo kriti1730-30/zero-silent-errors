@@ -1,0 +1,16 @@
+{
+ "pages": {
+  "sources": [
+   "indian"
+  ],
+  "splits": [
+   "test"
+  ]
+ },
+ "runs": [
+  {
+   "name": "base",
+   "halves": true
+  }
+ ]
+}

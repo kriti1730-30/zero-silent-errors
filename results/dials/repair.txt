@@ -1,0 +1,18 @@
+
+repair on blur (56 pages, 963 values)
+                                       0.0       1.0       2.0    change         95% range
+read right                            76.4      75.6      77.1      +0.8      -2.0 to +3.4
+accepted                              37.6      36.8      38.8      +1.2      -1.3 to +4.0
+wrong per 1,000 accepted              58.3      59.4      56.6      -1.6      -6.2 to +2.0
+silent errors per 1,000 values        18.7      18.7      18.7      +0.0      +0.0 to +0.0
+seconds a page                        15.9      15.5      15.7      -0.2      -0.7 to +0.2
+  Turning up repair on blur changes nothing that this many pages can show.
+
+repair on dark (56 pages, 963 values)
+                                       0.0       1.0       2.0    change         95% range
+read right                            87.2      88.0      88.4      +1.2      -2.1 to +4.3
+accepted                              43.4      50.4      50.4      +7.0     +2.7 to +11.6
+wrong per 1,000 accepted              26.1      51.5      58.4     +32.3     +1.6 to +76.4
+silent errors per 1,000 values         9.3      21.8      24.9     +15.6     +2.9 to +33.7
+seconds a page                        16.2      15.5      15.4      -0.8      -1.2 to -0.5
+  TRADE-OFF. Turning up repair on dark improves accepted, seconds a page and worsens wrong per 1,000 accepted, silent errors per 1,000 values.

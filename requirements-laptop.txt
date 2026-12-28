@@ -1,0 +1,15 @@
+# Python 3.11 or newer. These versions made the numbers in results/, and results/trust.joblib was saved with them.
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+faiss-cpu==1.16.1
+pyarrow==27.0.0
+matplotlib==3.11.2
+pillow==13.0.0
+opencv-python==5.1.0.95
+pypdfium2==5.16.1
+pytesseract==0.3.13
+huggingface_hub==0.36.2
+pytest==9.2.0

@@ -1,0 +1,62 @@
+{
+ "pages": 40,
+ "split": "fit",
+ "t0": {
+  "totals right": 28,
+  "totals": 40,
+  "of these hotels right": 15,
+  "hotels": 26,
+  "wrong totals": {
+   "zero": 9,
+   "another amount": 3
+  },
+  "other fields right": 137,
+  "other fields": 157
+ },
+ "t1": {
+  "totals right": 31,
+  "totals": 40,
+  "of these hotels right": 18,
+  "hotels": 26,
+  "wrong totals": {
+   "zero": 1,
+   "not there": 1,
+   "another amount": 7
+  },
+  "other fields right": 137,
+  "other fields": 157,
+  "total: gain over t0": [
+   3,
+   -1.0,
+   8.0
+  ],
+  "other fields: gain over t0": [
+   0,
+   0.0,
+   0.0
+  ]
+ },
+ "t2": {
+  "totals right": 31,
+  "totals": 40,
+  "of these hotels right": 18,
+  "hotels": 26,
+  "wrong totals": {
+   "zero": 2,
+   "not there": 1,
+   "another amount": 6
+  },
+  "other fields right": 137,
+  "other fields": 157,
+  "total: gain over t0": [
+   3,
+   -1.0,
+   8.0
+  ],
+  "other fields: gain over t0": [
+   0,
+   0.0,
+   0.0
+  ]
+ }
+}

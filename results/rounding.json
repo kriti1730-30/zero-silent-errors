@@ -1,0 +1,72 @@
+{
+ "pages": 46,
+ "splits": {
+  "fit": 13,
+  "train": 33
+ },
+ "receipts that round their total": 34,
+ "hotel bills": 12,
+ "t2": {
+  "rounded totals right": 29,
+  "what it gives": {
+   "right": 29,
+   "another amount": 3,
+   "the label writes the point as a colon": 2
+  },
+  "hotel totals right": 9,
+  "other fields right": 143,
+  "other fields": 175
+ },
+ "t3": {
+  "rounded totals right": 29,
+  "what it gives": {
+   "right": 29,
+   "another amount": 3,
+   "the label writes the point as a colon": 2
+  },
+  "hotel totals right": 9,
+  "other fields right": 143,
+  "other fields": 175,
+  "rounded totals: gain over t2": [
+   0,
+   0.0,
+   0.0
+  ],
+  "hotel totals: gain over t2": [
+   0,
+   0.0,
+   0.0
+  ],
+  "other fields: gain over t2": [
+   0,
+   0.0,
+   0.0
+  ]
+ },
+ "t4": {
+  "rounded totals right": 30,
+  "what it gives": {
+   "right": 30,
+   "another amount": 2,
+   "the label writes the point as a colon": 2
+  },
+  "hotel totals right": 7,
+  "other fields right": 143,
+  "other fields": 175,
+  "rounded totals: gain over t2": [
+   1,
+   0.0,
+   3.0
+  ],
+  "hotel totals: gain over t2": [
+   -2,
+   -5.0,
+   0.0
+  ],
+  "other fields: gain over t2": [
+   0,
+   0.0,
+   0.0
+  ]
+ }
+}

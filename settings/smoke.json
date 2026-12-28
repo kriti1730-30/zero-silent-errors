@@ -1,0 +1,18 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench"
+  ],
+  "splits": [
+   "fit",
+   "calibrate"
+  ],
+  "per_source": 12
+ },
+ "runs": [
+  {
+   "name": "base",
+   "halves": true
+  }
+ ]
+}

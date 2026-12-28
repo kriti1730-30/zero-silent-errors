@@ -1,0 +1,21 @@
+{
+ "pages": {
+  "sources": [
+   "receiptbench",
+   "sroie",
+   "cord",
+   "vrdu"
+  ],
+  "splits": [
+   "fit",
+   "calibrate",
+   "test"
+  ]
+ },
+ "runs": [
+  {
+   "name": "base",
+   "halves": true
+  }
+ ]
+}
