@@ -65,7 +65,7 @@ The reports of the five tests, each after `evaluate`:
 
 This needs a graphics card, and access to Patram 1.5, which has to be requested on Hugging Face first ([bharatgenai/Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B)). A page takes about 20 seconds.
 
-**Free, on Kaggle.** Import [kaggle/your_bills.ipynb](kaggle/your_bills.ipynb) as a new notebook, choose GPU T4 x2, add your Hugging Face token as the secret `HF_TOKEN`, upload pictures or PDFs of your bills as an input, and run all. Every page is shown with its values and their statuses.
+**Free, on Kaggle.** Import [kaggle/your_bills.ipynb](kaggle/your_bills.ipynb) as a new notebook, choose GPU T4 x2, add your Hugging Face token as the secret `HF_TOKEN`, upload pictures or PDFs of your bills as an input, and run all. Every page is shown with its values and their statuses. Without an upload it reads three public receipts. In our trial that took less than five minutes, fetching Patram included.
 
 **On your own machine**, with `HF_TOKEN` set. We used two cards of 16 GB. One card of 20 GB or more should do as well, but we have not tried it.
 
@@ -154,7 +154,7 @@ These pages come from all four data sets, a quarter of them Indian. Pictures are
 | `labels/` | Which receipt is in which split, file names only |
 | `docs/` | Data, methods, experiments, the task, and the log |
 
-To repeat the readings themselves on Kaggle: `python kaggle/build.py weights --user NAME`, then `looks`, `data` and `base --shard 0/2` in the same way. Each command writes one notebook that fetches the public data, builds the pages or reads them. The whole project used 23 of the 30 free GPU hours of one week.
+To repeat the readings themselves on Kaggle: `python kaggle/build.py weights --user NAME`, then `looks`, `data` and `base --shard 0/2` in the same way. Each command writes one notebook that fetches the public data, builds the pages or reads them. The whole project used 23.6 of the 30 free GPU hours of one week.
 
 ## Data and licences
 

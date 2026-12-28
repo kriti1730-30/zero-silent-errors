@@ -18,5 +18,39 @@
  "pages_also_in_the_base_run": 7,
  "values_compared": 37,
  "same_reading_and_status": 37,
- "largest_difference_of_the_chance": 0.0287
+ "largest_difference_of_the_chance": 0.0287,
+ "notebook": {
+  "what": "kaggle/your_bills.ipynb run as a whole on Kaggle with the public repository from GitHub, two T4 cards, 28 December 2026. No bill was uploaded, so it read its three public receipts.",
+  "pages": 3,
+  "statuses": {
+   "accept": 9,
+   "review": 7,
+   "abstain": 2
+  },
+  "values_also_in_the_base_run": 15,
+  "same_reading_and_status": 15,
+  "runs": [
+   {
+    "time": "18:53 to 18:56",
+    "patram": "attached as an input",
+    "seconds_with_loading": 134,
+    "seconds_a_page": [
+     33,
+     12,
+     11
+    ]
+   },
+   {
+    "time": "19:01 to 19:05",
+    "patram": "fetched from Hugging Face with the token, as in the instructions",
+    "seconds_with_loading": 234,
+    "seconds_a_page": [
+     35,
+     11,
+     11
+    ],
+    "whole_notebook": "less than 5 minutes, installing included"
+   }
+  ]
+ }
 }
